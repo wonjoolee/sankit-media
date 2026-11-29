@@ -14,7 +14,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-05,slot1,reel,KIT 017 · HAGLÖFS × POLARTEC STANDARD IS,,,,,,,,,,09:04
 2026-11-05,slot2,carousel,SANKIT WEEKLY 01 · THIS WEEK,,,,,2,0,,,,17:27
 2026-11-05,slot2,reel,SANKIT WEEKLY 01 · THIS WEEK,,,,,,,,,,17:27
-2026-11-05,slot4,carousel,KIT 018 · 단신,,,,,1,0,,,,09:59
+2026-11-05,slot4,carousel,KIT 018 · 단신,,,,,,,,,,09:59
 2026-11-05,slot5,carousel,KIT 019 · 단신,,,,,,,,,,18:13
 2026-11-06,slot1,carousel,KIT 025 · WHY NOT KOREA? DURSTON X-MID,whynot,,,number,,,,,,08:14
 2026-11-06,slot3,carousel,KIT 024 · SANKIT GUIDE,guide,,,number,2,0,,,,20:59
@@ -35,7 +35,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-08,slot3,reel,KIT 031 · THE SHRINKING KOREAN SKI SEASO,news,,,number,2,0,,,,20:59
 2026-11-09,slot1,carousel,KIT 033 · GARMIN FĒNIX 9,product,narrow,,question,3,0,,,,07:29
 2026-11-09,slot1,reel,KIT 033 · GARMIN FĒNIX 9,product,narrow,,question,2,0,,,,07:29
-2026-11-09,slot2,carousel,SANKIT · START HERE,guide,broad,,statement,67,0,,,,09:43
+2026-11-09,slot2,carousel,SANKIT · START HERE,guide,broad,,statement,68,0,,,,09:43
 2026-11-09,slot2,reel,SANKIT · START HERE,guide,broad,,statement,3,0,,,,09:43
 2026-11-09,slot3,carousel,KIT 034 · SHIFFRIN'S EXPLORATION SEASON,news,broad,,question,2,0,,,,20:59
 2026-11-09,slot3,reel,KIT 034 · SHIFFRIN'S EXPLORATION SEASON,news,broad,,question,0,0,,,,20:59
@@ -65,7 +65,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-14,slot1,reel,"월요일 설악산에 눈 예보, 낮 최고 3℃ (KIT 046)",news,broad,E,number,4,0,,,,07:29
 2026-11-14,slot3,carousel,"11월 20일 휘닉스부터, 올겨울 스키 달력 (KIT 047)",guide,broad,E,number,5,0,,,,20:59
 2026-11-14,slot3,reel,"11월 20일 휘닉스부터, 올겨울 스키 달력 (KIT 047)",guide,broad,E,number,3,0,,,,20:59
-2026-11-15,slot1,carousel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,12,0,,,,07:29
+2026-11-15,slot1,carousel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,13,0,,,,07:29
 2026-11-15,slot1,reel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,13,0,,,,07:29
 2026-11-15,slot2,carousel,주말 어디 다녀오셨어요 #1 — 첫 스키는 11월? 12월?,weekly,broad,E,question,10,0,,,,12:09
 2026-11-15,slot2,reel,주말 어디 다녀오셨어요 #1 — 첫 스키는 11월? 12월?,weekly,broad,E,question,3,0,,,,12:09
@@ -96,20 +96,20 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-21,slot1,carousel,시즌이 열렸습니다 — 레비 (KIT 061),news,narrow,D,statement,16,0,,,,07:29
 2026-11-21,slot2,carousel,"하이원, 화요일 연다 종일권 2,000원 (KIT 064)",news,broad,E,number,12,0,,,,12:09
 2026-11-21,slot3,carousel,한라산 성판악은 오전 11시 30분에 닫힌다 (KIT 065),guide,broad,E,number,31,0,,,,20:59
-2026-11-21,slot3,reel,한라산 성판악은 오전 11시 30분에 닫힌다 (KIT 065),guide,broad,E,number,9,0,,,,20:59
+2026-11-21,slot3,reel,한라산 성판악은 오전 11시 30분에 닫힌다 (KIT 065),guide,broad,E,number,10,0,,,,20:59
 2026-11-22,slot1,carousel,손님 540만 명이 주인이던 가게 (KIT 066),,,,,22,2,,,,10:54
 2026-11-24,slot3,carousel,이 산은 스위스에만 있는 게 아닙니다 (KIT 067),,broad,E,,13,1,,,,19:30
 2026-11-25,slot1,carousel,이탈리아에선 헬멧이 법입니다 (KIT 068),,broad,E,,10,1,,,,07:49
-2026-11-25,slot2,carousel,KIT 016 · SANKIT GUIDE,,broad,E,,11,1,,,,13:46
+2026-11-25,slot2,carousel,KIT 016 · SANKIT GUIDE,,broad,E,,12,1,,,,13:46
 2026-11-25,slot2,reel,KIT 016 · SANKIT GUIDE,,broad,E,,4,0,,,,13:46
 2026-11-25,slot3,carousel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,19,1,,,,21:50
 2026-11-25,slot3,reel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,26,0,,,,21:50
 2026-11-25,slot4,carousel,산킷 뉴스 11월 25일 수요일 ⛰️,,broad,E,,11,0,,,,08:19
 2026-11-26,slot1,carousel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,8,0,,,,09:38
 2026-11-26,slot1,reel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,7,0,,,,09:38
-2026-11-26,slot2,carousel,KIT 020 · SANKIT GUIDE,,broad,E,,9,0,,,,12:57
+2026-11-26,slot2,carousel,KIT 020 · SANKIT GUIDE,,broad,E,,10,1,,,,12:57
 2026-11-26,slot2,reel,KIT 020 · SANKIT GUIDE,,broad,E,,4,0,,,,12:57
-2026-11-26,slot3,carousel,두꺼운 양말이 더 따뜻하지 않습니다 (KIT 071),,broad,E,,13,1,,,,20:42
+2026-11-26,slot3,carousel,두꺼운 양말이 더 따뜻하지 않습니다 (KIT 071),,broad,E,,14,1,,,,20:42
 2026-11-26,slot4,carousel,"올해 마지막 캠핑 페스티벌, 할인은 오늘까지 (KIT 070)",,broad,E,,,,,,,09:41
 2026-11-26,slot5,carousel,"고카프, 내일 10시에 엽니다 — 그리고 정정합니다 (KIT 073)",,broad,E,,12,0,,,,16:03
 2026-11-27,slot1,carousel,산킷 뉴스 11월 27일 금요일 ⛰️,,broad,E,,,,,,,07:29
@@ -118,5 +118,6 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-27,slot3,carousel,"주말 정상 날씨 #3 — 일요일 태백산, 맑음에 -10℃ (KIT 074",weekly,broad,E,number,,,,,,13:21
 2026-11-28,slot1,carousel,산킷 뉴스 11월 28일 토요일 ⛰️,,broad,E,,9,0,,,,07:32
 2026-11-28,slot1,reel,산킷 뉴스 11월 28일 토요일 ⛰️,,broad,E,,10,0,,,,07:32
-2026-11-29,slot1,carousel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,3,0,,,,07:29
-2026-11-29,slot1,reel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,4,0,,,,07:29
+2026-11-29,slot1,carousel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,7,0,,,,07:29
+2026-11-29,slot1,reel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,7,0,,,,07:29
+2026-11-29,slot5,carousel,"설악산 정상은 -8℃, 월출산 들머리는 +3℃였습니다 (KIT 077)",,broad,E,,0,0,,,,17:59
