@@ -64,7 +64,7 @@ jobs:
         run: |
           git config user.name "SANKIT bot"
           git config user.email "sankit-bot@users.noreply.github.com"
-          git add data queue
+          git add data queue research/news_used.csv
           git diff --cached --quiet && exit 0
           git commit -m "news ${{ steps.g.outputs.d }}"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep $((i*7)); done
