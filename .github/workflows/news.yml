@@ -4,14 +4,14 @@ name: SANKIT NEWS build
 # 새벽에 미리 만들어 두고, 실패하면 07:28 전에 두 번 더 시도한다.
 on:
   schedule:
-    # GitHub 예약은 자주 늦거나 빠진다(11/28에는 세 번 다 안 왔다).
-    # 그래서 04:30~06:40 사이에 여러 번 건다. 이미 만들어졌으면 즉시 빠져나온다.
-    - cron: "30 19 * * *"   # 04:30 KST
-    - cron: "5 20 * * *"    # 05:05 KST — 매일 제작 작업(05:23)보다 먼저 슬롯1을 잡는다
-    - cron: "25 20 * * *"   # 05:25 KST
+    # 2026-11-29 운영자 지시: 모자란 채로 내지 않는다(EDITORIAL 40-2절).
+    # 매일 제작 세션(05:23)이 새 소식 7줄 이상을 넣고 이 워크플로를 직접 부른다.
+    # 아래 예약은 그게 안 왔을 때의 대비다. 06:40 전에는 확인한 새 줄이 7개 미만이면 기다린다.
     - cron: "50 20 * * *"   # 05:50 KST
-    - cron: "15 21 * * *"   # 06:15 KST
-    - cron: "40 21 * * *"   # 06:40 KST
+    - cron: "10 21 * * *"   # 06:10 KST
+    - cron: "30 21 * * *"   # 06:30 KST
+    - cron: "45 21 * * *"   # 06:45 KST — 마지막. 모자라면 자동 수집 기사로 채워서 만든다
+    - cron: "58 21 * * *"   # 06:58 KST — 예약이 빠졌을 때 한 번 더
   workflow_dispatch:
     inputs:
       selftest:
@@ -49,7 +49,16 @@ jobs:
           if [ -f "queue/$D/slot1/post.json" ]; then
             echo "go=0" >> $GITHUB_OUTPUT; echo "$D 뉴스 이미 있음 - 건너뜀"
           else
-            echo "go=1" >> $GITHUB_OUTPUT
+            # 새 소식이 충분한지 본다(손으로 확인한 줄만 센다). 06:40 KST 전이고 7줄 미만이면 다음 예약을 기다린다.
+            # 제작 세션이 직접 부른 실행(workflow_dispatch)은 기다리지 않는다.
+            N=$(NEWS_NO_FEED=1 python pipeline/news.py --count "$D" 2>/dev/null || echo 0)
+            HM=$(TZ=Asia/Seoul date +%H%M)
+            echo "확인한 새 업계 줄: $N개 (KST $HM)"
+            if [ "${{ github.event_name }}" = "schedule" ] && [ "$N" -lt 7 ] && [ "$HM" -lt 0640 ]; then
+              echo "go=0" >> $GITHUB_OUTPUT; echo "새 소식이 모자란다 — 제작 세션을 기다린다"
+            else
+              echo "go=1" >> $GITHUB_OUTPUT
+            fi
           fi
 
       - name: 뉴스 제작

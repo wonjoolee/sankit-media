@@ -259,6 +259,16 @@ def build(d0):
     if _peak:
         wx = _peak + [l for l in wx if l not in _peak]
         wx = wx[1:2] + wx[0:1] + wx[2:]      # 1순위는 변화(급등·비), 정상 기온은 2순위
+    # 2026-11-29 운영자 지시: 모자란 채로 내지 않는다 — 자료를 더 찾아 채운다(EDITORIAL 40-2절).
+    # 손으로 확인한 줄(news_industry.csv)이 모자라면, 자동 수집 풀(news_feed.csv)의
+    # 최근 48시간 국내 기사 제목으로 채운다. 출처는 기사 링크. 이미 나간 기사·제목은 뺀다.
+    industry = locals().get('industry', [])
+    _need = ETC_N - len(urgent) - len(industry)
+    if _need > 0 and not os.environ.get('NEWS_NO_FEED'):
+        for l, src in feed_fill(d0, _need, set(industry)):
+            industry.append(l); SOURCES[l] = src
+            print('   자동 수집 기사로 채움:', l[:50], file=sys.stderr)
+
     # 일정·행사 줄(캘린더·축제)도 한 번 나갔으면 다시 싣지 않는다(EDITORIAL 40절).
     _keys, _srcs = news_seen.used_before(d0)
     urgent = [l for l in urgent if news_seen.key(l) not in _keys]
@@ -267,7 +277,63 @@ def build(d0):
     out = wx[:WX_N] + ['## 업계 · 행사'] + (urgent + industry + etc)[:ETC_N]
     return out, base
 
+def feed_fill(d0, n, have=()):
+    """자동 수집 풀에서 최근 48시간 국내 기사 제목 n개를 줄로 만든다. [(줄, 출처 링크)]"""
+    import csv, re as _re
+    try:
+        feed = list(csv.DictReader(open('research/news_feed.csv', encoding='utf-8')))
+    except FileNotFoundError:
+        return []
+    keys, srcs = news_seen.used_before(d0)
+    lo = (d0 - timedelta(days=2)).isoformat()
+    rank = {'스키': 0, '하이킹': 1, '자전거': 2}
+    cand = [r for r in feed if r.get('지역') == '한국' and lo <= (r.get('발행일') or '') <= d0.isoformat()]
+    cand.sort(key=lambda r: (rank.get(r.get('분야'), 3), r.get('발행일', '')), reverse=False)
+    cand.sort(key=lambda r: r.get('발행일', ''), reverse=True)
+    cand.sort(key=lambda r: rank.get(r.get('분야'), 3))
+    out, seen = [], {news_seen.key(h) for h in have}
+    grams = [{h[i:i+2] for i in range(len(h) - 1)} for h in (_re.sub(r'<[^>]+>', '', x) for x in have)]
+    for r in cand:
+        t = _re.sub(r'^\s*(\[[^\]]{1,20}\]|<[^>]{1,20}>|【[^】]{1,20}】)\s*', '', r['제목']).strip()
+        t = _re.sub(r'^[①-⑳❶-❿]\s*', '', t)
+        t = _re.sub(r'\s*[\[(【<][^\])】>]{1,12}[\])】>]\s*$', '', t)      # [자막뉴스] (종합) 등
+        t = t.replace('…', ' — ').replace('...', ' — ')
+        t = _re.sub(r'\s+', ' ', t).strip(' —')
+        if not (12 <= len(t) <= 60):
+            continue
+        # 구체적인 것만: 숫자나 고유한 장소·이름이 있어야 한다("고민은 깊어" 같은 제목은 뺀다)
+        if not (_re.search(r'\d', t) or any(w in t for w in SKI + MTN + ['국립공원', '리조트', '케이블카', '탐방로', '자전거길'])):
+            continue
+        # 같은 주제 겹침: 두 글자 조각이 절반 이상 같으면 같은 소식으로 본다
+        bg = {t[i:i+2] for i in range(len(t) - 1)}
+        if any(len(bg & b2) / max(1, min(len(bg), len(b2))) > 0.5 for b2 in grams):
+            continue
+        line = '🇰🇷 ' + t
+        k = news_seen.key(line)
+        if k in seen or news_seen.is_used(line, r['링크'], keys, srcs) or news_seen.past_dated(line, d0):
+            continue
+        if any(w in t for w in ('렌탈샵', '패키지', '할인', '이벤트', '특가', '프로모션', '기념 ', '증정', '[광고]', '협찬')):
+            continue                                   # 홍보성 기사
+        if any(w in t for w in ('오늘', '내일', '모레', '어제', '이번 주', '이번주')):
+            continue
+        seen.add(k); grams.append(bg); out.append((line, r['링크']))
+        if len(out) >= n:
+            break
+    return out
+
+def usable_count(d0):
+    """카드에 실을 수 있는 업계·행사 줄 수(뉴스 제작 시작 조건 확인용)."""
+    import io, contextlib
+    with contextlib.redirect_stderr(io.StringIO()):
+        lines, _ = build(d0)
+    i = lines.index('## 업계 · 행사') if '## 업계 · 행사' in lines else len(lines)
+    return len(lines) - i - 1
+
 if __name__ == '__main__':
+    if '--count' in sys.argv:
+        _d = [a for a in sys.argv[1:] if a[:2] == '20']
+        _d0 = date.fromisoformat(_d[0]) if _d else datetime.now(timezone(timedelta(hours=9))).date()
+        print(usable_count(_d0)); sys.exit(0)
     d0 = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else date.today()
     lines, base = build(d0)
     print(f"# 산킷 뉴스 {d0:%-m월 %-d일}  (기상청 발표 {base})")
