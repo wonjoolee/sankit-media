@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-23T09:27:54.612636+09:00",
+ "fetched_at": "2026-11-30T03:31:51.355961+09:00",
  "data": [
   {
    "crsKorNm": "남파랑길 1코스",
@@ -420,6 +420,17 @@
    "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2026/10/9b900195f15d44f3ba9d031b367d1891.gpx"
   },
   {
+   "crsKorNm": "남파랑길 63코스",
+   "crsDstnc": "21",
+   "crsTotlRqrmHour": "420",
+   "crsLevel": "1",
+   "sigun": "전남 보성군",
+   "brdDiv": "DNWW",
+   "crsSummary": "- 보성군의 기 조성길인 ‘태백산맥 문학길’을 따라 걷는 구간으로 소설 태백산맥에 등장하는 보성여관, 홍교, 채동선 생가 등의 자원을 두루 체험하며 걷기여행을 즐길 수 있는 코스<br>- 벌교꼬막거리, 시장 등이 형성되어 있어 먹거리, 살거리가 풍부함  ",
+   "crsTourInfo": "- 소설 태백 산맥의 배경이 된 벌교 읍내를 일주하는 태백산맥 문학기행길<br>- 다양한 역사문화적 스토리를 보유하고 있는 보성여관, 벌교 홍교<br>- 벌교갯벌습지와 여자만 풍광",
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2026/11/98693df8432c4c31bba92c6f53baaa31.gpx"
+  },
+  {
    "crsKorNm": "남파랑길 64코스",
    "crsDstnc": "12",
    "crsTotlRqrmHour": "240",
@@ -572,17 +583,6 @@
    "crsSummary": "- 울창한 갈대숲과 비상하는 새들의 모습을 감상할 수 있는 길<br>- 오천년 세월을 품고 있는 바다와 갯벌을 지나 돌담이 예쁜 마을길을 지나는 길",
    "crsTourInfo": "- 국내 최대의 갈대 군락지로 겨울 철새 떼가 장관을 이루는 '고천암철새도래지'<br>- 갯벌 체험, 통발체험 등 체험 운영과 숙박시설을 갖춘 '산소어촌체험마을'<br>- 용이 살고 있어 불을 내뿜는다는 전설이 전해지는 '관두산'",
    "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005277.gpx"
-  },
-  {
-   "crsKorNm": "서해랑길 52코스",
-   "crsDstnc": "19",
-   "crsTotlRqrmHour": "360",
-   "crsLevel": "2",
-   "sigun": "전북 김제시",
-   "brdDiv": "DNWW",
-   "crsSummary": "- 자연을 품은 만경강과 끝이 닿지 않는 탁 트인 김제평야를 따라 걷는 길<br>- 백제의 역사와 서해의 낙조를 마주할 수 있는 코스",
-   "crsTourInfo": "- 만경강과 동진강이 서해로 흘러드는 곳에 자리한 포구 '심포항'<br>- 백제 의자왕 때 지어진 사찰로 '망해사'<br>- 3층 높이 전망대로 서해의 일품 낙조를 볼 수 있는 '망해대' ",
-   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005326.gpx"
   },
   {
    "crsKorNm": "서해랑길 26코스",
@@ -935,6 +935,17 @@
    "crsSummary": "- 칠산타워에서 설도항을 지나 해변을 따라 걷는 농촌과 어촌의 모습을 두루 살필 수 있는 코스",
    "crsTourInfo": "- 무안과 영광을 연결하는 약 1.82km 길이의 '칠산대교'<br>- 전남에서 가장 높은 전망대로 일몰명소로 유명한 '영광칠산타워'<br>- 영광 염산면에 위치한 작은 어항 '설도항'",
    "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005309.gpx"
+  },
+  {
+   "crsKorNm": "서해랑길 39코스",
+   "crsDstnc": "16",
+   "crsTotlRqrmHour": "390",
+   "crsLevel": "3",
+   "sigun": "전남 영광군",
+   "brdDiv": "DNWW",
+   "crsSummary": "- 영광의 대표적인 포구 법성포로 이어지는 와탄천의 물돌이를 따라 돌아 걷는 코스<br>- 법성포 굴비와 맛깔나는 남도 음식을 즐길 수 있는 코스",
+   "crsTourInfo": "- 영광대교 아래 펼쳐진 소담한 '모래미해변'<br>- 아름다운 야경을 자랑하는 '영광대교'<br>- 백제시대부터 자리 잡은 항구로 불교문화 도래지 '법성포'",
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005312.gpx"
   },
   {
    "crsKorNm": "서해랑길 46코스",
@@ -1517,7 +1528,7 @@
    "brdDiv": "DNWW",
    "crsSummary": "- 일산해변에서 출발해 정자항까지 구간<br>- 자연과 산업화된 도시가 어우러진 울산의 모습을 감상할 수 있는 대표 코스",
    "crsTourInfo": "- 울산의 대표적인 기업인 현대중공업이 만든 현대예술공원<br>- 봉수대를 복원해 놓은 봉대산 주전봉수대<br>- 울산 12경 중 하나인 주전몽돌해변<br>- 울산광역시기념물 제18호로 지정되어 있는 남목마성",
-   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000004192.gpx"
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2026/11/e08ac53ee6944db7ab46d17049f34aff.gpx"
   },
   {
    "crsKorNm": "해파랑길 11코스",

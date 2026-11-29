@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-23T09:27:54.612636+09:00",
+ "fetched_at": "2026-11-30T03:31:51.355961+09:00",
  "data": [
   {
    "title": "가경 터미널시장",
@@ -247,6 +247,13 @@
    "contenttypeid": "32"
   },
   {
+   "title": "가온빌리지",
+   "addr1": "경상남도 밀양시 산외면 산외강변로 309",
+   "areacode": "",
+   "contentid": "2726667",
+   "contenttypeid": "28"
+  },
+  {
    "title": "가우도 출렁다리",
    "addr1": "전남광주통합특별시 강진군 도암면 신기리",
    "areacode": "",
@@ -301,13 +308,6 @@
    "areacode": "",
    "contentid": "2768173",
    "contenttypeid": "38"
-  },
-  {
-   "title": "가쯔야",
-   "addr1": "서울특별시 중구 다동길 46",
-   "areacode": "",
-   "contentid": "2652903",
-   "contenttypeid": "39"
   },
   {
    "title": "가창 찐빵 골목",
@@ -548,6 +548,13 @@
    "contenttypeid": "14"
   },
   {
+   "title": "감자유원지",
+   "addr1": "강원특별자치도 강릉시 경강로2115번길 7",
+   "areacode": "",
+   "contentid": "2941250",
+   "contenttypeid": "39"
+  },
+  {
    "title": "감자적본부",
    "addr1": "강원특별자치도 강릉시 공항길30번길 5 (병산동)",
    "areacode": "",
@@ -595,13 +602,6 @@
    "areacode": "",
    "contentid": "126828",
    "contenttypeid": "12"
-  },
-  {
-   "title": "강강술래 전수관",
-   "addr1": "전남광주통합특별시 해남군 문내면 관광레저로 12",
-   "areacode": "",
-   "contentid": "1623934",
-   "contenttypeid": "14"
   },
   {
    "title": "강경대흥시장",
@@ -857,7 +857,7 @@
   },
   {
    "title": "강릉 선교장",
-   "addr1": "강원특별자치도 강릉시 운정길 63",
+   "addr1": "강원특별자치도 강릉시 운정길 63 (운정동)",
    "areacode": "",
    "contentid": "125800",
    "contenttypeid": "12"
@@ -1260,6 +1260,13 @@
    "areacode": "",
    "contentid": "3547638",
    "contenttypeid": "12"
+  },
+  {
+   "title": "강릉풍년갈비",
+   "addr1": "강원특별자치도 강릉시 강릉대로587번길 10-5",
+   "areacode": "",
+   "contentid": "2845698",
+   "contenttypeid": "39"
   },
   {
    "title": "강릉한복문화창작소",
@@ -1689,6 +1696,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "강화 홍릉",
+   "addr1": "인천광역시 강화군 강화읍 국화리",
+   "areacode": "",
+   "contentid": "125566",
+   "contenttypeid": "12"
+  },
+  {
    "title": "강화 화개산 모노레일",
    "addr1": "인천광역시 강화군 교동면 교동동로471번길 6-60",
    "areacode": "",
@@ -1812,6 +1826,13 @@
    "addr1": "인천광역시 강화군 내가면 해안서로 855",
    "areacode": "",
    "contentid": "3340348",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "강화향교",
+   "addr1": "인천광역시 강화군 강화읍 향교길 58",
+   "areacode": "",
+   "contentid": "125563",
    "contenttypeid": "12"
   },
   {
@@ -2079,13 +2100,6 @@
    "areacode": "",
    "contentid": "2925236",
    "contenttypeid": "39"
-  },
-  {
-   "title": "거례리 수목공원&반지교",
-   "addr1": "강원특별자치도 화천군 하남면 거례리 514-1",
-   "areacode": "",
-   "contentid": "2570295",
-   "contenttypeid": "12"
   },
   {
    "title": "거목장민박",
@@ -2746,13 +2760,6 @@
    "contenttypeid": "14"
   },
   {
-   "title": "경산서당",
-   "addr1": "경상북도 경주시 강동면 양동마을안길 55-1",
-   "areacode": "",
-   "contentid": "1957965",
-   "contenttypeid": "12"
-  },
-  {
    "title": "경산시립박물관",
    "addr1": "경상북도 경산시 박물관로 46",
    "areacode": "",
@@ -2779,6 +2786,13 @@
    "areacode": "",
    "contentid": "126133",
    "contenttypeid": "12"
+  },
+  {
+   "title": "경상남도 수산자원연구소 민물고기전시관",
+   "addr1": "경상남도 밀양시 산외면 산외남로 28-27",
+   "areacode": "",
+   "contentid": "2656739",
+   "contenttypeid": "14"
   },
   {
    "title": "경상남도교육청 과학교육원",
@@ -2968,6 +2982,13 @@
    "areacode": "",
    "contentid": "128116",
    "contenttypeid": "12"
+  },
+  {
+   "title": "경주 교동한옥집",
+   "addr1": "경상북도 경주시 천원안길 21-6",
+   "areacode": "",
+   "contentid": "2604602",
+   "contenttypeid": "32"
   },
   {
    "title": "경주 교촌마을",
@@ -3285,6 +3306,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "경주읍성",
+   "addr1": "경상북도 경주시 동문로 31",
+   "areacode": "",
+   "contentid": "2756611",
+   "contenttypeid": "12"
+  },
+  {
    "title": "경주읍성한옥",
    "addr1": "경상북도 경주시 봉황로116번길 14-3",
    "areacode": "",
@@ -3402,6 +3430,13 @@
    "areacode": "",
    "contentid": "3536121",
    "contenttypeid": "39"
+  },
+  {
+   "title": "경포비치관광호텔",
+   "addr1": "강원특별자치도 강릉시 해안로406번길 17 (강문동)",
+   "areacode": "",
+   "contentid": "142816",
+   "contenttypeid": "32"
   },
   {
    "title": "경포비치호텔",
@@ -3692,7 +3727,7 @@
   },
   {
    "title": "고금기객잔",
-   "addr1": "경기도 화성시 동탄지성로 221 (병점동)",
+   "addr1": "경기도 화성시 병점구 동탄지성로 221 (병점동)",
    "areacode": "",
    "contentid": "2751496",
    "contenttypeid": "39"
@@ -3717,13 +3752,6 @@
    "areacode": "32",
    "contentid": "3533380",
    "contenttypeid": "39"
-  },
-  {
-   "title": "고대산캠핑리조트",
-   "addr1": "경기도 연천군 신서면 대광리",
-   "areacode": "31",
-   "contentid": "2036061",
-   "contenttypeid": "28"
   },
   {
    "title": "고대지구근린공원",
@@ -4055,6 +4083,13 @@
    "contenttypeid": "14"
   },
   {
+   "title": "고성생선찜",
+   "addr1": "강원특별자치도 강릉시 성덕포남로 56",
+   "areacode": "",
+   "contentid": "2871151",
+   "contenttypeid": "39"
+  },
+  {
    "title": "고성생태학습관",
    "addr1": "경상남도 고성군 고성읍 동해로 115",
    "areacode": "",
@@ -4088,6 +4123,13 @@
    "areacode": "",
    "contentid": "130906",
    "contenttypeid": "14"
+  },
+  {
+   "title": "고성펜션캠핑장",
+   "addr1": "강원특별자치도 고성군 간성읍 꽃내마루길 54-1",
+   "areacode": "",
+   "contentid": "4173774",
+   "contenttypeid": "32"
   },
   {
    "title": "고스락",
@@ -4129,6 +4171,13 @@
    "addr1": "강원특별자치도 강릉시 창해로350번길 25 (강문동)",
    "areacode": "",
    "contentid": "3535266",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "고씨네동해막국수&순두부칼국수 본점",
+   "addr1": "강원특별자치도 강릉시 창해로350번길 25 (강문동)",
+   "areacode": "",
+   "contentid": "3468980",
    "contenttypeid": "39"
   },
   {
@@ -4398,6 +4447,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "고천암호(철새도래지)",
+   "addr1": "전남광주통합특별시 해남군 황산면 고천암로 752-14",
+   "areacode": "",
+   "contentid": "128807",
+   "contenttypeid": "12"
+  },
+  {
    "title": "고촌이종근기념관",
    "addr1": "서울특별시 서대문구 충정로 8",
    "areacode": "",
@@ -4559,6 +4615,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "곡성가든",
+   "addr1": "전남광주통합특별시 곡성군 배감길 16-19",
+   "areacode": "",
+   "contentid": "2901768",
+   "contenttypeid": "39"
+  },
+  {
    "title": "곡성기차마을 생태학습관",
    "addr1": "전남광주통합특별시 곡성군 오곡면 기차마을로 252-16",
    "areacode": "",
@@ -4627,6 +4690,13 @@
    "areacode": "",
    "contentid": "129549",
    "contenttypeid": "12"
+  },
+  {
+   "title": "골드원호텔앤스위트",
+   "addr1": "제주특별자치도 서귀포시 이어도로 1032 (서호동)",
+   "areacode": "",
+   "contentid": "3076375",
+   "contenttypeid": "32"
   },
   {
    "title": "골든구스 신세계사이먼프리미엄아울렛 제주점",
@@ -4993,6 +5063,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "곽옥자삼대곰탕",
+   "addr1": "대구광역시 수성구 들안로 64 (두산동)",
+   "areacode": "",
+   "contentid": "2846272",
+   "contenttypeid": "39"
+  },
+  {
    "title": "곽지해수욕장",
    "addr1": "제주특별자치도 제주시 애월읍 곽지리 1565",
    "areacode": "",
@@ -5126,6 +5203,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "관악산자연공원",
+   "addr1": "서울특별시 관악구 신림동 산27-1",
+   "areacode": "",
+   "contentid": "3081140",
+   "contenttypeid": "12"
+  },
+  {
    "title": "관악신사시장",
    "addr1": "서울특별시 관악구 신사로14길 57 (신림동)",
    "areacode": "",
@@ -5138,6 +5222,13 @@
    "areacode": "",
    "contentid": "3539614",
    "contenttypeid": "38"
+  },
+  {
+   "title": "관음사(제주)",
+   "addr1": "제주특별자치도 제주시 산록북로 660",
+   "areacode": "",
+   "contentid": "126456",
+   "contenttypeid": "12"
   },
   {
    "title": "관촉사(논산)",
@@ -5308,6 +5399,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "광안 아카이브",
+   "addr1": "부산광역시 수영구 수영로624번길 32-8 (광안동)",
+   "areacode": "",
+   "contentid": "4173850",
+   "contenttypeid": "32"
+  },
+  {
    "title": "광안리해변 테마거리",
    "addr1": "부산광역시 수영구 민락동",
    "areacode": "",
@@ -5334,13 +5432,6 @@
    "areacode": "",
    "contentid": "1976858",
    "contenttypeid": "38"
-  },
-  {
-   "title": "광양만권 경제자유구역홍보관",
-   "addr1": "전남광주통합특별시 광양시 광양읍 인덕로 1100",
-   "areacode": "",
-   "contentid": "2469406",
-   "contenttypeid": "12"
   },
   {
    "title": "광양매화문화관",
@@ -5560,6 +5651,13 @@
    "contenttypeid": "14"
   },
   {
+   "title": "광주비엔날레전시관",
+   "addr1": "전남광주통합특별시 북구 비엔날레로 111",
+   "areacode": "",
+   "contentid": "2779116",
+   "contenttypeid": "14"
+  },
+  {
    "title": "광주시 호국보훈공원",
    "addr1": "경기도 광주시 경안로98번길 30 (경안동)",
    "areacode": "",
@@ -5694,7 +5792,7 @@
   },
   {
    "title": "광천선굴어드벤처테마파크",
-   "addr1": "강원특별자치도 평창군 고대동길 119",
+   "addr1": "강원특별자치도 평창군 대화면 고대동길 119",
    "areacode": "",
    "contentid": "2987914",
    "contenttypeid": "12"
@@ -5705,6 +5803,13 @@
    "areacode": "",
    "contentid": "132042",
    "contenttypeid": "38"
+  },
+  {
+   "title": "광치기해변",
+   "addr1": "제주특별자치도 서귀포시 성산읍 고성리",
+   "areacode": "",
+   "contentid": "2564158",
+   "contenttypeid": "12"
   },
   {
    "title": "광한루",
@@ -5872,6 +5977,20 @@
    "addr1": "인천광역시 제물포구 제물량로 183",
    "areacode": "",
    "contentid": "1619608",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "구 일본우선주식회사 인천지점",
+   "addr1": "인천광역시 제물포구 제물량로218번길 3 (해안동1가)",
+   "areacode": "",
+   "contentid": "945420",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "구강서원",
+   "addr1": "울산광역시 중구 서원11길 45 (반구동)",
+   "areacode": "",
+   "contentid": "1624480",
    "contenttypeid": "12"
   },
   {
@@ -6239,13 +6358,6 @@
    "contenttypeid": "14"
   },
   {
-   "title": "구성공원",
-   "addr1": "경상북도 영주시 중앙로63번길 41-32 (영주동)",
-   "areacode": "35",
-   "contentid": "126124",
-   "contenttypeid": "12"
-  },
-  {
    "title": "구성폭포",
    "addr1": "강원특별자치도 춘천시 북산면 청평리",
    "areacode": "",
@@ -6264,6 +6376,13 @@
    "addr1": "경상북도 울진군 십이령로 2721 구수곡자연휴양림",
    "areacode": "",
    "contentid": "128051",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "구수골 봉동계곡",
+   "addr1": "전남광주통합특별시 해남군 현산면 황산리",
+   "areacode": "",
+   "contentid": "3077120",
    "contenttypeid": "12"
   },
   {
@@ -6827,18 +6946,18 @@
    "contenttypeid": "14"
   },
   {
+   "title": "국립민속박물관",
+   "addr1": "서울특별시 종로구 삼청로 37 (세종로)",
+   "areacode": "",
+   "contentid": "2608977",
+   "contenttypeid": "12"
+  },
+  {
    "title": "국립민속박물관 파주",
    "addr1": "경기도 파주시 탄현면 헤이리로 30",
    "areacode": "",
    "contentid": "2738515",
    "contenttypeid": "14"
-  },
-  {
-   "title": "국립민속박물관과 국립민속박물관 어린이박물관",
-   "addr1": "서울특별시 종로구 삼청로 37 (세종로)",
-   "areacode": "",
-   "contentid": "2608977",
-   "contenttypeid": "12"
   },
   {
    "title": "국립밀양기상과학관",
@@ -7352,6 +7471,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "국수바다 본점",
+   "addr1": "제주특별자치도 서귀포시 일주서로 580 (대포동)",
+   "areacode": "",
+   "contentid": "2753021",
+   "contenttypeid": "39"
+  },
+  {
    "title": "국시랑만두",
    "addr1": "서울특별시 종로구 자하문로 276 부원빌딩",
    "areacode": "",
@@ -7772,6 +7898,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "그라벨호텔",
+   "addr1": "제주특별자치도 제주시 일주서로 7316 (외도일동)",
+   "areacode": "",
+   "contentid": "2917270",
+   "contenttypeid": "32"
+  },
+  {
    "title": "그라스원",
    "addr1": "경상북도 안동시 운흥동",
    "areacode": "",
@@ -7863,13 +7996,6 @@
    "contenttypeid": "32"
   },
   {
-   "title": "그랜드메르호텔",
-   "addr1": "제주특별자치도 서귀포시 논짓물로 45 (하예동)",
-   "areacode": "",
-   "contentid": "3076360",
-   "contenttypeid": "32"
-  },
-  {
    "title": "그랜드컨트리클럽",
    "addr1": "충청북도 청주시 청원구 오창읍 꽃화산길 51-20",
    "areacode": "33",
@@ -7889,6 +8015,20 @@
    "areacode": "",
    "contentid": "2862201",
    "contenttypeid": "39"
+  },
+  {
+   "title": "그레이하우스",
+   "addr1": "부산광역시 수영구 광안로21번가길 12-8 (광안동)",
+   "areacode": "",
+   "contentid": "4173892",
+   "contenttypeid": "32"
+  },
+  {
+   "title": "그레이호텔",
+   "addr1": "강원특별자치도 강릉시 하슬라로192번길 6 (교동)",
+   "areacode": "",
+   "contentid": "2902806",
+   "contenttypeid": "32"
   },
   {
    "title": "그루브라임 모다아울렛 구리남양주점",
@@ -7924,6 +8064,13 @@
    "areacode": "",
    "contentid": "2009575",
    "contenttypeid": "39"
+  },
+  {
+   "title": "그린도어스테이",
+   "addr1": "대구광역시 동구 동부로30길 51-6 (신천동)",
+   "areacode": "",
+   "contentid": "4173851",
+   "contenttypeid": "32"
   },
   {
    "title": "그린망고",
@@ -7987,6 +8134,20 @@
    "areacode": "",
    "contentid": "2535347",
    "contenttypeid": "14"
+  },
+  {
+   "title": "글래드 강남 코엑스센터",
+   "addr1": "서울특별시 강남구 테헤란로 610 (대치동)",
+   "areacode": "",
+   "contentid": "3514681",
+   "contenttypeid": "32"
+  },
+  {
+   "title": "글래드 마포",
+   "addr1": "서울특별시 마포구 마포대로 92 (도화동)",
+   "areacode": "",
+   "contentid": "3465927",
+   "contenttypeid": "32"
   },
   {
    "title": "글래드 호텔 여의도",
@@ -8057,6 +8218,13 @@
    "areacode": "",
    "contentid": "2913032",
    "contenttypeid": "12"
+  },
+  {
+   "title": "금강만두",
+   "addr1": "부산광역시 동래구 사직북로5번길 11",
+   "areacode": "",
+   "contentid": "2852685",
+   "contenttypeid": "39"
   },
   {
    "title": "금강민물장어",
@@ -8302,6 +8470,13 @@
    "areacode": "",
    "contentid": "125431",
    "contenttypeid": "12"
+  },
+  {
+   "title": "금산삼계탕",
+   "addr1": "대구광역시 수성구 들안로 49",
+   "areacode": "",
+   "contentid": "134074",
+   "contenttypeid": "39"
   },
   {
    "title": "금산생태숲",
@@ -8899,6 +9074,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "김남주 생가",
+   "addr1": "전남광주통합특별시 해남군 삼산면 봉학길 98",
+   "areacode": "",
+   "contentid": "1624224",
+   "contenttypeid": "12"
+  },
+  {
    "title": "김녕미로공원",
    "addr1": "제주특별자치도 제주시 구좌읍 만장굴길 122",
    "areacode": "",
@@ -8980,6 +9162,13 @@
    "addr1": "서울특별시 서대문구 명물길 62 오시리스타워",
    "areacode": "",
    "contentid": "2918773",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "김삿갓밥집",
+   "addr1": "경기도 남양주시 화도읍 경춘로 2483",
+   "areacode": "",
+   "contentid": "2877273",
    "contenttypeid": "39"
   },
   {
@@ -9473,13 +9662,6 @@
    "contenttypeid": "39"
   },
   {
-   "title": "꽃,밥에피다",
-   "addr1": "서울특별시 종로구 인사동16길 3-6",
-   "areacode": "1",
-   "contentid": "2708791",
-   "contenttypeid": "39"
-  },
-  {
    "title": "꽃게다리",
    "addr1": "충청남도 태안군 안면읍 창기리",
    "areacode": "",
@@ -9499,6 +9681,13 @@
    "areacode": "33",
    "contentid": "2822187",
    "contenttypeid": "12"
+  },
+  {
+   "title": "꽃밥에피다",
+   "addr1": "서울특별시 종로구 인사동16길 3-6",
+   "areacode": "",
+   "contentid": "2708791",
+   "contenttypeid": "39"
   },
   {
    "title": "꽃사슴복권마트(슈퍼맨편의점)",
@@ -10215,6 +10404,13 @@
    "contenttypeid": "38"
   },
   {
+   "title": "남녘들밥상",
+   "addr1": "전남광주통합특별시 순천시 하풍동길 21 (풍덕동, 오션팰리스)",
+   "areacode": "",
+   "contentid": "2858584",
+   "contenttypeid": "39"
+  },
+  {
    "title": "남당항",
    "addr1": "충청남도 홍성군 서부면 남당리",
    "areacode": "",
@@ -10233,6 +10429,13 @@
    "addr1": "서울특별시 중구 남대문시장10길 2 MESA",
    "areacode": "",
    "contentid": "132557",
+   "contenttypeid": "38"
+  },
+  {
+   "title": "남대문 중앙상가",
+   "addr1": "서울특별시 중구 남대문시장4길 21",
+   "areacode": "",
+   "contentid": "986038",
    "contenttypeid": "38"
   },
   {
@@ -10482,7 +10685,7 @@
   },
   {
    "title": "남양성모성지",
-   "addr1": "경기도 화성시 남양읍 남양성지로 112",
+   "addr1": "경기도 화성시 만세구 남양읍 남양성지로 112",
    "areacode": "",
    "contentid": "126709",
    "contenttypeid": "12"
@@ -10556,6 +10759,13 @@
    "areacode": "",
    "contentid": "2658207",
    "contenttypeid": "14"
+  },
+  {
+   "title": "남원 스테이시선",
+   "addr1": "전북특별자치도 남원시 여수2길 32 (노암동)",
+   "areacode": "",
+   "contentid": "4175705",
+   "contenttypeid": "32"
   },
   {
    "title": "남원 아담원",
@@ -10887,6 +11097,13 @@
    "contenttypeid": "28"
   },
   {
+   "title": "남해스포츠파크호텔",
+   "addr1": "경상남도 남해군 서면 스포츠파크길 73",
+   "areacode": "",
+   "contentid": "137779",
+   "contenttypeid": "32"
+  },
+  {
    "title": "남해유배문학관",
    "addr1": "경상남도 남해군 남해읍 남해대로 2745",
    "areacode": "",
@@ -11090,6 +11307,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "내안에",
+   "addr1": "대구광역시 수성구 무학로 85",
+   "areacode": "",
+   "contentid": "839617",
+   "contenttypeid": "39"
+  },
+  {
    "title": "내연산 보경사 12폭포",
    "addr1": "경상북도 포항시 북구 송라면 보경로 53",
    "areacode": "",
@@ -11101,6 +11325,13 @@
    "addr1": "경상남도 양산시 하북면 내원로 207",
    "areacode": "",
    "contentid": "298342",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "내원암 계곡",
+   "addr1": "울산광역시 울주군 온양읍 대운상대길 225-92",
+   "areacode": "",
+   "contentid": "2611135",
    "contenttypeid": "12"
   },
   {
@@ -11179,6 +11410,13 @@
    "areacode": "",
    "contentid": "125447",
    "contenttypeid": "12"
+  },
+  {
+   "title": "넘버25 수원화성행궁점",
+   "addr1": "경기도 수원시 팔달구 정조로810번길 20 (남수동)",
+   "areacode": "",
+   "contentid": "2849981",
+   "contenttypeid": "32"
   },
   {
    "title": "넘버25 호텔 남춘천점",
@@ -11644,7 +11882,7 @@
   },
   {
    "title": "노작홍사용문학관",
-   "addr1": "경기도 화성시 노작로 206",
+   "addr1": "경기도 화성시 동탄구 노작로 206 (석우동)",
    "areacode": "",
    "contentid": "1113463",
    "contenttypeid": "14"
@@ -11704,6 +11942,20 @@
    "areacode": "",
    "contentid": "2470068",
    "contenttypeid": "12"
+  },
+  {
+   "title": "녹스고지",
+   "addr1": "경상북도 영주시 두서길87번길 38",
+   "areacode": "",
+   "contentid": "2821071",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "녹양구이 두산동점",
+   "addr1": "대구광역시 수성구 무학로17길 21 (두산동)",
+   "areacode": "",
+   "contentid": "3094022",
+   "contenttypeid": "39"
   },
   {
    "title": "녹원",
@@ -11965,6 +12217,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "누웨마루거리",
+   "addr1": "제주특별자치도 제주시 신광로 47 (연동)",
+   "areacode": "",
+   "contentid": "3056279",
+   "contenttypeid": "12"
+  },
+  {
    "title": "누죤패션몰",
    "addr1": "서울특별시 중구 을지로45길 62",
    "areacode": "",
@@ -12068,13 +12327,6 @@
    "areacode": "",
    "contentid": "3456907",
    "contenttypeid": "14"
-  },
-  {
-   "title": "느려도괜찮아",
-   "addr1": "경기도 양주시 옥정동로5나길 5-9 (옥정동)",
-   "areacode": "31",
-   "contentid": "3355614",
-   "contenttypeid": "39"
   },
   {
    "title": "느티골산림욕장",
@@ -12315,6 +12567,13 @@
    "contenttypeid": "32"
   },
   {
+   "title": "다사체육공원",
+   "addr1": "대구광역시 달성군 다사읍 다사로 441",
+   "areacode": "",
+   "contentid": "3015838",
+   "contenttypeid": "28"
+  },
+  {
    "title": "다산기념관",
    "addr1": "경기도 남양주시 조안면 다산로747번길 11",
    "areacode": "",
@@ -12417,6 +12676,13 @@
    "addr1": "제주특별자치도 제주시 애월읍 애월해안로 400-9",
    "areacode": "",
    "contentid": "660876",
+   "contenttypeid": "32"
+  },
+  {
+   "title": "다인오세아노 호텔",
+   "addr1": "제주특별자치도 제주시 애월읍 애월해안로 394",
+   "areacode": "",
+   "contentid": "2918447",
    "contenttypeid": "32"
   },
   {
@@ -12938,6 +13204,13 @@
    "contenttypeid": "38"
   },
   {
+   "title": "당사해양낚시공원",
+   "addr1": "울산광역시 북구 용바위1길 58",
+   "areacode": "",
+   "contentid": "2778200",
+   "contenttypeid": "12"
+  },
+  {
    "title": "당산공원",
    "addr1": "서울특별시 영등포구 당산동3가",
    "areacode": "",
@@ -13218,6 +13491,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "대구 달성습지",
+   "addr1": "대구광역시 달성군 화원읍 구라리",
+   "areacode": "",
+   "contentid": "1646676",
+   "contenttypeid": "12"
+  },
+  {
    "title": "대구 동성로거리",
    "addr1": "대구광역시 중구 동성로2길 27",
    "areacode": "",
@@ -13463,6 +13743,13 @@
    "contenttypeid": "14"
   },
   {
+   "title": "대구삼성라이온즈파크",
+   "addr1": "대구광역시 수성구 연호동 648 대구삼성라이온즈파크",
+   "areacode": "",
+   "contentid": "3008741",
+   "contenttypeid": "28"
+  },
+  {
    "title": "대구서구문화회관",
    "addr1": "대구광역시 서구 당산로 403",
    "areacode": "",
@@ -13687,6 +13974,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "대륙회초밥",
+   "addr1": "대구광역시 수성구 들안로 99",
+   "areacode": "",
+   "contentid": "842794",
+   "contenttypeid": "39"
+  },
+  {
    "title": "대림미술관",
    "addr1": "서울특별시 종로구 자하문로4길 21 (통의동)",
    "areacode": "",
@@ -13713,6 +14007,13 @@
    "areacode": "",
    "contentid": "2742354",
    "contenttypeid": "38"
+  },
+  {
+   "title": "대명유수지",
+   "addr1": "대구 달서구 대천동 816",
+   "areacode": "",
+   "contentid": "2999140",
+   "contenttypeid": "12"
   },
   {
    "title": "대모산도시자연공원",
@@ -13762,6 +14063,13 @@
    "areacode": "",
    "contentid": "126225",
    "contenttypeid": "12"
+  },
+  {
+   "title": "대밭골돼지국밥",
+   "addr1": "울산광역시 중구 태화강국가정원길 229-2 (태화동)",
+   "areacode": "",
+   "contentid": "2507658",
+   "contenttypeid": "39"
   },
   {
    "title": "대백손칼국수",
@@ -13848,6 +14156,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "대섬어촌복합체험공원",
+   "addr1": "전남광주통합특별시 해남군 송지면 땅끝해안로 1354-4",
+   "areacode": "",
+   "contentid": "2782971",
+   "contenttypeid": "12"
+  },
+  {
    "title": "대성동고분박물관",
    "addr1": "경상남도 김해시 가야의길 126",
    "areacode": "",
@@ -13901,6 +14216,13 @@
    "addr1": "경상남도 합천군 용주면 합천호수로 873",
    "areacode": "",
    "contentid": "2926997",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "대신식당",
+   "addr1": "경기도 여주시 명품로 112",
+   "areacode": "",
+   "contentid": "2873213",
    "contenttypeid": "39"
   },
   {
@@ -14366,6 +14688,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "대천리조텔",
+   "addr1": "충청남도 보령시 고잠1길 38 (신흑동)",
+   "areacode": "",
+   "contentid": "2770515",
+   "contenttypeid": "32"
+  },
+  {
    "title": "대천해수욕장",
    "addr1": "충청남도 보령시 머드로 123",
    "areacode": "",
@@ -14517,6 +14846,13 @@
    "addr1": "전남광주통합특별시 보성군 보성읍 녹차로 763-65",
    "areacode": "",
    "contentid": "127869",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "대한민국 수준원점",
+   "addr1": "인천광역시 미추홀구 인하로 100",
+   "areacode": "",
+   "contentid": "1617815",
    "contenttypeid": "12"
   },
   {
@@ -14730,6 +15066,13 @@
    "contenttypeid": "32"
   },
   {
+   "title": "더(The)미주농원120",
+   "addr1": "전남광주통합특별시 순천시 상사호길 120 (덕월동)",
+   "areacode": "",
+   "contentid": "2931044",
+   "contenttypeid": "39"
+  },
+  {
    "title": "더101 뮤지엄",
    "addr1": "울산광역시 남구 테크노산업로55번길 49-20 (두왕동)",
    "areacode": "",
@@ -14868,6 +15211,13 @@
    "areacode": "",
    "contentid": "3306887",
    "contenttypeid": "38"
+  },
+  {
+   "title": "더옐로우",
+   "addr1": "경상북도 경주시 금성로196번길 5 (사정동)",
+   "areacode": "",
+   "contentid": "3532990",
+   "contenttypeid": "32"
   },
   {
    "title": "더웍",
@@ -15423,11 +15773,25 @@
    "contenttypeid": "39"
   },
   {
+   "title": "도남서원",
+   "addr1": "경상북도 상주시 도남2길 91 (도남동)",
+   "areacode": "",
+   "contentid": "128741",
+   "contenttypeid": "12"
+  },
+  {
    "title": "도남오거리식당",
    "addr1": "제주특별자치도 제주시 도남로6길 16",
    "areacode": "",
    "contentid": "687869",
    "contenttypeid": "39"
+  },
+  {
+   "title": "도노 1796 호텔",
+   "addr1": "경기도 수원시 팔달구 신풍로 68 (장안동)",
+   "areacode": "",
+   "contentid": "2918709",
+   "contenttypeid": "32"
   },
   {
    "title": "도담삼봉",
@@ -15448,6 +15812,13 @@
    "addr1": "경기도 부천시 원미구 부천로354번길 100 (도당동)",
    "areacode": "",
    "contentid": "756602",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "도두동 무지개해안도로",
+   "addr1": "제주 제주시 도두일동 1734",
+   "areacode": "",
+   "contentid": "2794676",
    "contenttypeid": "12"
   },
   {
@@ -15584,6 +15955,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "도솔암(울산)",
+   "addr1": "울산광역시 북구 화동15길 77 (화봉동)",
+   "areacode": "",
+   "contentid": "300745",
+   "contenttypeid": "12"
+  },
+  {
    "title": "도솔암(해남)",
    "addr1": "전남광주통합특별시 해남군 송지면 마봉송종길 355-300",
    "areacode": "",
@@ -15613,7 +15991,7 @@
   },
   {
    "title": "도원체육공원",
-   "addr1": "경기도 화성시 향남읍 행정동로 96",
+   "addr1": "경기도 화성시 만세구 향남읍 행정동로 96",
    "areacode": "",
    "contentid": "2750803",
    "contenttypeid": "12"
@@ -15822,6 +16200,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "돈향기",
+   "addr1": "제주특별자치도 제주시 관덕로15길 30",
+   "areacode": "",
+   "contentid": "1882201",
+   "contenttypeid": "39"
+  },
+  {
    "title": "돌고래시장",
    "addr1": "경기도 성남시 분당구 내정로174번길 42 (수내동, 파크타운서안아파트)",
    "areacode": "",
@@ -16001,13 +16386,6 @@
    "addr1": "대구광역시 동구 동대구로 550 (신암동)",
    "areacode": "",
    "contentid": "2742496",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "동대문디자인플라자(DDP)",
-   "addr1": "서울특별시 중구 을지로 281 (을지로7가)",
-   "areacode": "1",
-   "contentid": "2470006",
    "contenttypeid": "12"
   },
   {
@@ -16424,6 +16802,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "동원물텀벙",
+   "addr1": "인천광역시 미추홀구 독배로 403 (용현동)",
+   "areacode": "",
+   "contentid": "602370",
+   "contenttypeid": "39"
+  },
+  {
    "title": "동원해물천국",
    "addr1": "경상남도 통영시 남포2길 41",
    "areacode": "",
@@ -16509,14 +16894,14 @@
   },
   {
    "title": "동탄곤드레밥집",
-   "addr1": "경기도 화성시 삼성1로 84 (석우동)",
+   "addr1": "경기도 화성시 동탄구 삼성1로 84 (석우동)",
    "areacode": "",
    "contentid": "2842294",
    "contenttypeid": "39"
   },
   {
    "title": "동탄센트럴파크",
-   "addr1": "경기도 화성시 동탄공원로2길 22 (반송동)",
+   "addr1": "경기도 화성시 동탄구 동탄공원로2길 22 (반송동)",
    "areacode": "",
    "contentid": "2902731",
    "contenttypeid": "12"
@@ -16809,6 +17194,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "두륜미로파크",
+   "addr1": "전남광주통합특별시 해남군 삼산면 대흥사길 88-11",
+   "areacode": "",
+   "contentid": "2782959",
+   "contenttypeid": "12"
+  },
+  {
    "title": "두륜산도립공원",
    "addr1": "전남광주통합특별시 해남군 삼산면 대흥사길 154",
    "areacode": "",
@@ -16841,6 +17233,13 @@
    "addr1": "경기도 양평군 양서면 용담5길 23",
    "areacode": "",
    "contentid": "2539349",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "두메막국수",
+   "addr1": "경기도 가평군 가평읍 가화로 33",
+   "areacode": "",
+   "contentid": "2900598",
    "contenttypeid": "39"
   },
   {
@@ -16953,6 +17352,13 @@
    "addr1": "전남광주통합특별시 해남군 문내면 동영길 41-2",
    "areacode": "",
    "contentid": "4149191",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "둥지터",
+   "addr1": "울산광역시 동구 해수욕장9길 46 (일산동)",
+   "areacode": "",
+   "contentid": "3572780",
    "contenttypeid": "39"
   },
   {
@@ -17082,6 +17488,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "들안길먹거리타운",
+   "addr1": "대구광역시 수성구 들안로 109-1",
+   "areacode": "",
+   "contentid": "1614171",
+   "contenttypeid": "12"
+  },
+  {
    "title": "들향기쌈밥",
    "addr1": "강원특별자치도 평창군 진부면 청송로 61",
    "areacode": "",
@@ -17174,7 +17587,7 @@
   },
   {
    "title": "디스커버리 네이처스케이프 동탄점",
-   "addr1": "경기도 화성시 동탄대로5길 21 (송동)",
+   "addr1": "경기도 화성시 동탄구 동탄대로5길 21 (송동)",
    "areacode": "",
    "contentid": "2810869",
    "contenttypeid": "12"
@@ -17254,6 +17667,13 @@
    "addr1": "서울특별시 노원구 노원로 244 (하계동)",
    "areacode": "",
    "contentid": "679683",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "디에이블 광안점",
+   "addr1": "부산광역시 수영구 민락수변로 29 (민락동)",
+   "areacode": "",
+   "contentid": "2911229",
    "contenttypeid": "39"
   },
   {
@@ -17397,6 +17817,41 @@
    "contenttypeid": "12"
   },
   {
+   "title": "땅끝순례문학관",
+   "addr1": "전남광주통합특별시 해남군 해남읍 녹우당길 130",
+   "areacode": "",
+   "contentid": "3082948",
+   "contenttypeid": "14"
+  },
+  {
+   "title": "땅끝우림정원",
+   "addr1": "전남광주통합특별시 해남군 현산면 땅끝대로 1804",
+   "areacode": "",
+   "contentid": "3082892",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "땅끝조각공원",
+   "addr1": "전남광주통합특별시 해남군 송지면 땅끝해안로 2785",
+   "areacode": "",
+   "contentid": "3077064",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "땅끝탑 스카이워크",
+   "addr1": "전남광주통합특별시 해남군 송지면 송호리",
+   "areacode": "",
+   "contentid": "3019080",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "땅끝항",
+   "addr1": "전남광주통합특별시 해남군 송지면 땅끝마을길 111",
+   "areacode": "",
+   "contentid": "2778520",
+   "contenttypeid": "12"
+  },
+  {
    "title": "땅끝해양자연사박물관",
    "addr1": "전남광주통합특별시 해남군 송지면 땅끝마을길 89",
    "areacode": "",
@@ -17443,6 +17898,13 @@
    "addr1": "전남광주통합특별시 해남군 문내면 우수영안길 3",
    "areacode": "",
    "contentid": "4149185",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "또와요짬뽕",
+   "addr1": "경기도 광명시 가학로 39 (가학동)",
+   "areacode": "",
+   "contentid": "2770810",
    "contenttypeid": "39"
   },
   {
@@ -17521,6 +17983,13 @@
    "areacode": "",
    "contentid": "2891613",
    "contenttypeid": "39"
+  },
+  {
+   "title": "뜰안채",
+   "addr1": "전북특별자치도 전주시 완산구 어진길 94-5",
+   "areacode": "",
+   "contentid": "2576343",
+   "contenttypeid": "32"
   },
   {
    "title": "띠어리아울렛 복합 현대프리미엄아울렛 김포점",
@@ -17765,6 +18234,13 @@
    "addr1": "대전광역시 유성구 원신흥남로41번길 66 (원신흥동)",
    "areacode": "",
    "contentid": "2735322",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "라온숨",
+   "addr1": "경기도 남양주시 화도읍 북한강로 1146",
+   "areacode": "",
+   "contentid": "2829105",
    "contenttypeid": "39"
   },
   {
@@ -18384,6 +18860,13 @@
    "contenttypeid": "38"
   },
   {
+   "title": "로우풀",
+   "addr1": "경상남도 합천군 대병면 회양관광단지길 28-10",
+   "areacode": "",
+   "contentid": "2901756",
+   "contenttypeid": "39"
+  },
+  {
    "title": "로이드 롯데아울렛 서울역점",
    "addr1": "서울특별시 용산구 한강대로 405 (동자동)",
    "areacode": "",
@@ -18395,6 +18878,13 @@
    "addr1": "강원특별자치도 강릉시 창해로14번길 52",
    "areacode": "",
    "contentid": "2927601",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "로터스(Caffe lotus)",
+   "addr1": "경기도 의왕시 왕송못서길 80 (초평동)",
+   "areacode": "",
+   "contentid": "2873161",
    "contenttypeid": "39"
   },
   {
@@ -18881,6 +19371,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "루미너스",
+   "addr1": "대구광역시 수성구 희망로 204 (황금동)",
+   "areacode": "",
+   "contentid": "2866244",
+   "contenttypeid": "39"
+  },
+  {
    "title": "루베아",
    "addr1": "충청남도 천안시 동남구 교촌7길 46-11",
    "areacode": "",
@@ -18921,6 +19418,13 @@
    "areacode": "",
    "contentid": "2906166",
    "contenttypeid": "38"
+  },
+  {
+   "title": "루이스호텔",
+   "addr1": "울산광역시 동구 해수욕장2길 65 (일산동)",
+   "areacode": "",
+   "contentid": "2571095",
+   "contenttypeid": "32"
   },
   {
    "title": "루이스호텔(3성급)",
@@ -19026,6 +19530,13 @@
    "areacode": "",
    "contentid": "3307649",
    "contenttypeid": "38"
+  },
+  {
+   "title": "르디투어",
+   "addr1": "경기도 수원시 영통구 웰빙타운로36번길 46-234 (이의동)",
+   "areacode": "",
+   "contentid": "2829069",
+   "contenttypeid": "39"
   },
   {
    "title": "르메르디앙 서울 명동",
@@ -19322,6 +19833,13 @@
    "contenttypeid": "32"
   },
   {
+   "title": "리치호텔(제주)",
+   "addr1": "제주특별자치도 제주시 애월읍 고내로13길 100",
+   "areacode": "",
+   "contentid": "3084957",
+   "contenttypeid": "32"
+  },
+  {
    "title": "리코",
    "addr1": "서울특별시 강북구 도봉로68길 36 (미아동)",
    "areacode": "1",
@@ -19532,6 +20050,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "마루막창 수성점",
+   "addr1": "대구광역시 수성구 수성못2길 5 (두산동)",
+   "areacode": "",
+   "contentid": "2737987",
+   "contenttypeid": "39"
+  },
+  {
    "title": "마루오",
    "addr1": "전남광주통합특별시 나주시 배멧3길 5-8 (빛가람동)",
    "areacode": "",
@@ -19558,6 +20083,13 @@
    "areacode": "",
    "contentid": "2845094",
    "contenttypeid": "39"
+  },
+  {
+   "title": "마리솔펜션&리조트",
+   "addr1": "충청남도 태안군 남면 몽산포길 85",
+   "areacode": "",
+   "contentid": "610179",
+   "contenttypeid": "32"
   },
   {
    "title": "마리스커피",
@@ -19725,6 +20257,13 @@
    "addr1": "강원특별자치도 강릉시 경강로2268번길 5 (포남동)",
    "areacode": "",
    "contentid": "3535436",
+   "contenttypeid": "32"
+  },
+  {
+   "title": "마이다스 온천모텔",
+   "addr1": "경상남도 거창군 가조면 온천길 44",
+   "areacode": "",
+   "contentid": "1632504",
    "contenttypeid": "32"
   },
   {
@@ -19903,13 +20442,6 @@
    "contenttypeid": "39"
   },
   {
-   "title": "마쯔야",
-   "addr1": "서울특별시 중구 소공로 63",
-   "areacode": "",
-   "contentid": "2624690",
-   "contenttypeid": "39"
-  },
-  {
    "title": "마차리폐광촌",
    "addr1": "강원특별자치도 영월군 북면 마차중앙2길 30-4",
    "areacode": "",
@@ -20013,6 +20545,13 @@
    "areacode": "",
    "contentid": "1314127",
    "contenttypeid": "14"
+  },
+  {
+   "title": "마한유적체험관",
+   "addr1": "전남광주통합특별시 광산구 북문대로 396-2 (신창동)",
+   "areacode": "",
+   "contentid": "3060959",
+   "contenttypeid": "12"
   },
   {
    "title": "막스마라 현대프리미엄아울렛 김포점",
@@ -20288,6 +20827,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "말로",
+   "addr1": "제주특별자치도 제주시 조천읍 남조로 1785-12",
+   "areacode": "",
+   "contentid": "2763746",
+   "contenttypeid": "39"
+  },
+  {
    "title": "말로우 플레이스",
    "addr1": "경기도 수원시 권선구 매송고색로 636-8 (고색동)",
    "areacode": "",
@@ -20454,552 +21000,6 @@
    "areacode": "",
    "contentid": "1059638",
    "contenttypeid": "12"
-  },
-  {
-   "title": "망향비빔국수 본점",
-   "addr1": "경기도 연천군 청산면 궁평로 5",
-   "areacode": "",
-   "contentid": "2835922",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "망향의 동산(횡성)",
-   "addr1": "강원특별자치도 횡성군 갑천면 태기로구방5길 40",
-   "areacode": "",
-   "contentid": "128746",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "매괴박물관",
-   "addr1": "충청북도 음성군 감곡면 성당길 10",
-   "areacode": "",
-   "contentid": "1123600",
-   "contenttypeid": "14"
-  },
-  {
-   "title": "매그제이 IFC몰점",
-   "addr1": "서울특별시 영등포구 국제금융로 10 (여의도동)",
-   "areacode": "",
-   "contentid": "2902164",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "매드에스프레소로스터리",
-   "addr1": "전북특별자치도 완주군 반교로 105-9",
-   "areacode": "37",
-   "contentid": "2847845",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "매산시장",
-   "addr1": "경기도 수원시 팔달구 권선로 477 (매산로2가, 대한대우아파트)",
-   "areacode": "",
-   "contentid": "2753395",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "매송체육공원",
-   "addr1": "경기도 화성시 매송면 화성로 2407-4",
-   "areacode": "",
-   "contentid": "2751585",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "매운날 첨단본점",
-   "addr1": "전남광주통합특별시 광산구 첨단중앙로106번길 30 (월계동)",
-   "areacode": "",
-   "contentid": "2778445",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "매월농원 하남점",
-   "addr1": "전남광주통합특별시 광산구 사암로 764-28",
-   "areacode": "",
-   "contentid": "2833147",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "매월당 김시습 기념관",
-   "addr1": "강원특별자치도 강릉시 운정길 85",
-   "areacode": "",
-   "contentid": "2714729",
-   "contenttypeid": "14"
-  },
-  {
-   "title": "매월화로구이",
-   "addr1": "전남광주통합특별시 서구 전평길 20, 1층,2층",
-   "areacode": "",
-   "contentid": "2664675",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "매창공원",
-   "addr1": "전북특별자치도 부안군 부안읍 매창로 89",
-   "areacode": "",
-   "contentid": "1608758",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "매탄공원",
-   "addr1": "경기도 수원시 영통구 매탄로 185 (매탄동)",
-   "areacode": "",
-   "contentid": "2739476",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "매포전통시장",
-   "addr1": "충청북도 단양군 매포읍 평동18길 5",
-   "areacode": "",
-   "contentid": "250510",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "매향",
-   "addr1": "충청남도 공주시 백미고을길 18",
-   "areacode": "",
-   "contentid": "2736871",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "매향리평화생태공원",
-   "addr1": "경기도 화성시 만세구 우정읍 고온리안길 24-46",
-   "areacode": "",
-   "contentid": "2863621",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "매헌시민의 숲",
-   "addr1": "서울특별시 서초구 매헌로 99 (양재동)",
-   "areacode": "",
-   "contentid": "1131275",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "매헌윤봉길의사기념관",
-   "addr1": "서울특별시 서초구 매헌로 99 (양재동)",
-   "areacode": "",
-   "contentid": "753972",
-   "contenttypeid": "14"
-  },
-  {
-   "title": "맥도날드 강릉점",
-   "addr1": "강원특별자치도 강릉시 경강로 2097 (임당동)",
-   "areacode": "",
-   "contentid": "3535673",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "맥도생태공원",
-   "addr1": "부산광역시 강서구 대저2동",
-   "areacode": "",
-   "contentid": "2487927",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "맥문동숲길",
-   "addr1": "전남광주통합특별시 북구 문흥동",
-   "areacode": "",
-   "contentid": "3029498",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "맥산댁",
-   "addr1": "경상북도 고령군 쌍림면 개실2길 8",
-   "areacode": "35",
-   "contentid": "1871270",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "맥스타일 (maxtyle)",
-   "addr1": "서울특별시 중구 마장로 3",
-   "areacode": "",
-   "contentid": "1113581",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "맥시칸치킨 정동점",
-   "addr1": "강원특별자치도 강릉시 강동면 헌화로 1078",
-   "areacode": "",
-   "contentid": "3535836",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "맷돌",
-   "addr1": "전남광주통합특별시 장흥군 장흥읍 의향길 9-1",
-   "areacode": "",
-   "contentid": "3467907",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "맷돌순두부",
-   "addr1": "경상북도 경주시 북군길 7",
-   "areacode": "",
-   "contentid": "403847",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "맷돌순두부돌솥밥",
-   "addr1": "경상남도 밀양시 시청로1길 3 (내이동)",
-   "areacode": "",
-   "contentid": "4136210",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "맷카페",
-   "addr1": "서울특별시 강남구 학동로50길 42 (논현동)",
-   "areacode": "",
-   "contentid": "2847035",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "맹방해변",
-   "addr1": "강원특별자치도 삼척시 근덕면 맹방해변로 228-239",
-   "areacode": "",
-   "contentid": "127872",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "맹산환경생태학습원",
-   "addr1": "경기도 성남시 분당구 판교로 628 (야탑동)",
-   "areacode": "",
-   "contentid": "2500244",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "머노까머나 송도점",
-   "addr1": "인천광역시 연수구 해돋이로 107 송도 더샵 퍼스트월드",
-   "areacode": "",
-   "contentid": "2854418",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "머무르다목포",
-   "addr1": "전남광주통합특별시 목포시 해안로163번길 46-2 (금화동, 금화아파트)",
-   "areacode": "",
-   "contentid": "3532876",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "머큐어 앰배서더 울산",
-   "addr1": "울산광역시 북구 강동산하2로 7 (산하동)",
-   "areacode": "",
-   "contentid": "3464865",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "먹거리순대",
-   "addr1": "충청남도 천안시 동남구 병천면 아우내순대길 27",
-   "areacode": "",
-   "contentid": "699569",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "먹골촌",
-   "addr1": "인천광역시 강화군 화도면 해안남로 1147",
-   "areacode": "",
-   "contentid": "2872511",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "멀버리 현대프리미엄아울렛 김포점",
-   "addr1": "경기도 김포시 고촌읍 아라육로152번길 100",
-   "areacode": "",
-   "contentid": "2915200",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "메가MGC커피 관악구청점",
-   "addr1": "서울특별시 관악구 관악로 164 (봉천동, 대우디오슈페리움1단지)",
-   "areacode": "",
-   "contentid": "4093868",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메르시앤에스 타임스퀘어점",
-   "addr1": "서울특별시 영등포구 영중로 15 (영등포동4가)",
-   "areacode": "",
-   "contentid": "3307153",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "메르시에",
-   "addr1": "경기도 광명시 일직로 28 (일직동)",
-   "areacode": "",
-   "contentid": "3452905",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메리머드호텔",
-   "addr1": "충청남도 보령시 해수욕장8길 52 (신흑동)",
-   "areacode": "",
-   "contentid": "2814170",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메리어트 이그제큐티브 아파트먼트 서울",
-   "addr1": "서울특별시 영등포구 여의대로 8 (여의도동)",
-   "areacode": "",
-   "contentid": "1327006",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메리제인호텔",
-   "addr1": "충청북도 청주시 흥덕구 짐대로72번길 13",
-   "areacode": "",
-   "contentid": "2843606",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메모리",
-   "addr1": "경기도 수원시 권선구 수인로 154 (서둔동)",
-   "areacode": "",
-   "contentid": "3354928",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메밀능이촌 강릉역본점",
-   "addr1": "강원특별자치도 강릉시 화부산로 171 (교동)",
-   "areacode": "",
-   "contentid": "4152112",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메밀래",
-   "addr1": "경기도 용인시 기흥구 용구대로2145번길 23",
-   "areacode": "",
-   "contentid": "2751599",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메밀마당 충주 중앙탑본점",
-   "addr1": "충청북도 충주시 중앙탑면 중앙탑길 103",
-   "areacode": "",
-   "contentid": "2761739",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메바우명가춘천막국수",
-   "addr1": "강원특별자치도 춘천시 당간지주길 76 (근화동)",
-   "areacode": "",
-   "contentid": "2608622",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메세나폴리스 몰",
-   "addr1": "서울특별시 마포구 양화로 45 (서교동, 메세나폴리스)",
-   "areacode": "",
-   "contentid": "2011782",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "메이드호텔",
-   "addr1": "전북특별자치도 남원시 소리길 110",
-   "areacode": "",
-   "contentid": "2528124",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메이비카페",
-   "addr1": "서울특별시 구로구 디지털로32나길 51",
-   "areacode": "",
-   "contentid": "2833368",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메이즈랜드",
-   "addr1": "제주특별자치도 제주시 구좌읍 비자림로 2134-47",
-   "areacode": "",
-   "contentid": "1329201",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "메이크씨",
-   "addr1": "부산광역시 기장군 일광읍 일광로 754",
-   "areacode": "",
-   "contentid": "2847893",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메이플레이스",
-   "addr1": "서울특별시 종로구 율곡로 179 (원남동)",
-   "areacode": "",
-   "contentid": "2552651",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메이필드호텔",
-   "addr1": "서울특별시 강서구 방화대로21길 94",
-   "areacode": "",
-   "contentid": "143066",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메이힐스리조트",
-   "addr1": "강원특별자치도 정선군 고한읍 물한리길 8",
-   "areacode": "",
-   "contentid": "580519",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메인모텔",
-   "addr1": "강원특별자치도 강릉시 옥계면 현내시장길 17",
-   "areacode": "",
-   "contentid": "3533780",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메종 글래드 제주",
-   "addr1": "제주특별자치도 제주시 노연로 80 (연동)",
-   "areacode": "",
-   "contentid": "142957",
-   "contenttypeid": "32"
-  },
-  {
-   "title": "메타1976",
-   "addr1": "경상북도 김천시 조각공원길 330-137",
-   "areacode": "",
-   "contentid": "2840343",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메타세콰이어길",
-   "addr1": "충청남도 공주시 의당면 청룡리",
-   "areacode": "",
-   "contentid": "2736857",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "메타포",
-   "addr1": "전남광주통합특별시 남구 백서로 69",
-   "areacode": "",
-   "contentid": "2664683",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "메트로시티 롯데몰 광명점",
-   "addr1": "경기도 광명시 일직로 17 (일직동)",
-   "areacode": "",
-   "contentid": "2907188",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "멕시칸치킨 연곡점",
-   "addr1": "강원특별자치도 강릉시 연곡면 진고개로 2719",
-   "areacode": "",
-   "contentid": "3535858",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "멕시칼리",
-   "addr1": "서울특별시 광진구 천호대로 634 (능동)",
-   "areacode": "",
-   "contentid": "2824947",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "면목시장",
-   "addr1": "서울특별시 중랑구 면목로37길 5 (면목동)",
-   "areacode": "",
-   "contentid": "2759985",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "명가막국수",
-   "addr1": "강원특별자치도 춘천시 신북읍 상천3길 8",
-   "areacode": "",
-   "contentid": "630471",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명가식당",
-   "addr1": "경상북도 울릉군 울릉순환로 212-21",
-   "areacode": "",
-   "contentid": "2831646",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명가정",
-   "addr1": "전남광주통합특별시 담양군 깊은실길 16",
-   "areacode": "",
-   "contentid": "2843225",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명가짜장해물짬뽕",
-   "addr1": "강원특별자치도 춘천시 남산면 강촌로 80",
-   "areacode": "",
-   "contentid": "3444051",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명가풍천장어",
-   "addr1": "전북특별자치도 고창군 아산면 선운사로 16-5",
-   "areacode": "",
-   "contentid": "2873597",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명경막국수",
-   "addr1": "강원특별자치도 강릉시 저동골길 5 (저동)",
-   "areacode": "",
-   "contentid": "3536521",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명덕생태수변공원",
-   "addr1": "경상남도 창녕군 창녕읍 교리159",
-   "areacode": "",
-   "contentid": "2782676",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "명동",
-   "addr1": "서울특별시 중구 명동2가",
-   "areacode": "",
-   "contentid": "264311",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "명동 남대문 북창동 다동무교동 관광특구",
-   "addr1": "서울특별시 중구 세종대로 40",
-   "areacode": "",
-   "contentid": "1957600",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "명동 영양센터",
-   "addr1": "서울특별시 중구 명동2길 52",
-   "areacode": "",
-   "contentid": "133337",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명동감자탕",
-   "addr1": "경상북도 영주시 중앙로106번길 8",
-   "areacode": "",
-   "contentid": "1763616",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명동공원",
-   "addr1": "경상남도 양산시 명동 452-1",
-   "areacode": "",
-   "contentid": "2784360",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "명동교자",
-   "addr1": "서울특별시 중구 퇴계로 129 (충무로2가)",
-   "areacode": "",
-   "contentid": "403053",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "명동난타극장",
-   "addr1": "서울특별시 중구 명동길 26 (명동2가)",
-   "areacode": "",
-   "contentid": "650997",
-   "contenttypeid": "14"
   }
  ]
 }
