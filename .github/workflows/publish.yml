@@ -42,7 +42,8 @@ jobs:
           H=$(TZ=Asia/Seoul date +%H)
           # 하루 수십 번 도는 워크플로다. 이미 있거나 이른 새벽이면 아무것도 설치하지 않는다.
           if [ -f "queue/$D/slot1/post.json" ]; then echo "slot1 이미 있음 - 건너뜀"; exit 0; fi
-          if [ "$H" -lt 06 ]; then echo "06시 전 - 건너뜀"; exit 0; fi
+          # 08:00 게시(2026-11-29). 07:45 전에는 자료 보강 중이므로 여기서 만들지 않는다.
+          if [ "$(TZ=Asia/Seoul date +%H%M)" -lt 0745 ]; then echo "07:45 전 - 건너뜀(news.yml 담당)"; exit 0; fi
           echo "::warning::news.yml 이 실패했다. 게시 직전에 뉴스를 만든다."
           bash pipeline/news_ci.sh "queue/$D/slot1" "$D"
           git config user.name "SANKIT bot"

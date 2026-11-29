@@ -62,7 +62,7 @@ body{background:#000;font-family:'Noto Sans CJK KR','Noto Sans CJK JP','Noto Col
           <div class="ft mono">SANKIT · NEWS</div></div>''')
     out.append(f'''<div class="f" id="f{len(beats)+1}"><div class="wm">SANKIT<i>산킷</i></div>
       <div class="tag mono">NEWS</div>
-      <div class="end"><div class="a">매일 아침 7시 30분,<br>한 장으로 끝냅니다</div>
+      <div class="end"><div class="a">매일 아침 8시,<br>한 장으로 끝냅니다</div>
         <div class="b">스키장 날씨와 국내외 업계 소식을<br>산킷이 매일 모아 드립니다.<br>@sankitmag</div></div>
       <div class="ft mono">SANKIT · NEWS</div></div>''')
     return '\n'.join(out)
