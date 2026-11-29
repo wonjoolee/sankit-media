@@ -8,9 +8,9 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-04,slot1,carousel,KIT 012 · GARMIN EDGE 1060,,,,,,,,,,08:01
 2026-11-04,slot1,reel,KIT 012 · GARMIN EDGE 1060,,,,,,,,,,08:01
 2026-11-04,slot2,carousel,KIT 014 · X-PYR 2026,,,,,,,,,,19:45
-2026-11-04,slot2,reel,KIT 014 · X-PYR 2026,,,,,1,0,,,,19:45
+2026-11-04,slot2,reel,KIT 014 · X-PYR 2026,,,,,,,,,,19:45
 2026-11-04,slot4,carousel,KIT 013 · 단신,,,,,,,,,,12:00
-2026-11-05,slot1,carousel,KIT 017 · HAGLÖFS × POLARTEC STANDARD IS,,,,,1,0,,,,09:04
+2026-11-05,slot1,carousel,KIT 017 · HAGLÖFS × POLARTEC STANDARD IS,,,,,,,,,,09:04
 2026-11-05,slot1,reel,KIT 017 · HAGLÖFS × POLARTEC STANDARD IS,,,,,,,,,,09:04
 2026-11-05,slot2,carousel,SANKIT WEEKLY 01 · THIS WEEK,,,,,2,0,,,,17:27
 2026-11-05,slot2,reel,SANKIT WEEKLY 01 · THIS WEEK,,,,,,,,,,17:27
@@ -66,7 +66,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-14,slot3,carousel,"11월 20일 휘닉스부터, 올겨울 스키 달력 (KIT 047)",guide,broad,E,number,5,0,,,,20:59
 2026-11-14,slot3,reel,"11월 20일 휘닉스부터, 올겨울 스키 달력 (KIT 047)",guide,broad,E,number,3,0,,,,20:59
 2026-11-15,slot1,carousel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,12,0,,,,07:29
-2026-11-15,slot1,reel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,12,0,,,,07:29
+2026-11-15,slot1,reel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,13,0,,,,07:29
 2026-11-15,slot2,carousel,주말 어디 다녀오셨어요 #1 — 첫 스키는 11월? 12월?,weekly,broad,E,question,10,0,,,,12:09
 2026-11-15,slot2,reel,주말 어디 다녀오셨어요 #1 — 첫 스키는 11월? 12월?,weekly,broad,E,question,3,0,,,,12:09
 2026-11-16,slot1,carousel,"사흘 비 그친 목요일, 23곳 중 22곳이 영하 (KIT 049)",news,broad,E,number,,,,,,10:00
@@ -76,8 +76,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-16,slot3,carousel,"PCT에서 가장 많이 쓴 텐트, 왜 한국엔 없을까 (KIT 051)",whynot,narrow,A,number,10,0,,,,21:00
 2026-11-17,slot1,carousel,"한라산, 수요일부터 나흘 내리 눈 예보 (KIT 053)",news,broad,E,number,17,0,,,,07:29
 2026-11-17,slot1,reel,"한라산, 수요일부터 나흘 내리 눈 예보 (KIT 053)",news,broad,E,number,7,0,,,,07:29
-2026-11-17,slot2,carousel,"18분이면 1,458m, 케이블카로 가는 겨울 산 (KIT 050)",guide,broad,E,number,18,0,,,,12:09
-2026-11-17,slot2,reel,"18분이면 1,458m, 케이블카로 가는 겨울 산 (KIT 050)",guide,broad,E,number,3,0,,,,12:09
+2026-11-17,slot2,carousel,"18분이면 1,458m, 케이블카로 가는 겨울 산 (KIT 050)",guide,broad,E,number,19,0,,,,12:09
+2026-11-17,slot2,reel,"18분이면 1,458m, 케이블카로 가는 겨울 산 (KIT 050)",guide,broad,E,number,4,0,,,,12:09
 2026-11-17,slot3,carousel,"프리라이드 챔피언의 스키, 왜 한국엔 없을까 (KIT 054)",whynot,narrow,A,question,14,0,,,,21:00
 2026-11-17,slot5,carousel,낙엽이 다 떨어지기 전에 브롬톤을 타자고요 :) (KIT 055),owner,narrow,news,question,22,1,,,,22:09
 2026-11-17,slot5,reel,낙엽이 다 떨어지기 전에 브롬톤을 타자고요 :) (KIT 055),owner,narrow,news,question,4,0,,,,22:09
@@ -102,8 +102,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-25,slot1,carousel,이탈리아에선 헬멧이 법입니다 (KIT 068),,broad,E,,10,1,,,,07:49
 2026-11-25,slot2,carousel,KIT 016 · SANKIT GUIDE,,broad,E,,11,1,,,,13:46
 2026-11-25,slot2,reel,KIT 016 · SANKIT GUIDE,,broad,E,,4,0,,,,13:46
-2026-11-25,slot3,carousel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,18,1,,,,21:50
-2026-11-25,slot3,reel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,25,0,,,,21:50
+2026-11-25,slot3,carousel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,19,1,,,,21:50
+2026-11-25,slot3,reel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,26,0,,,,21:50
 2026-11-25,slot4,carousel,산킷 뉴스 11월 25일 수요일 ⛰️,,broad,E,,11,0,,,,08:19
 2026-11-26,slot1,carousel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,8,0,,,,09:38
 2026-11-26,slot1,reel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,7,0,,,,09:38
@@ -113,8 +113,10 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-26,slot4,carousel,"올해 마지막 캠핑 페스티벌, 할인은 오늘까지 (KIT 070)",,broad,E,,,,,,,09:41
 2026-11-26,slot5,carousel,"고카프, 내일 10시에 엽니다 — 그리고 정정합니다 (KIT 073)",,broad,E,,12,0,,,,16:03
 2026-11-27,slot1,carousel,산킷 뉴스 11월 27일 금요일 ⛰️,,broad,E,,,,,,,07:29
-2026-11-27,slot1,reel,산킷 뉴스 11월 27일 금요일 ⛰️,,broad,E,,7,0,,,,07:29
-2026-11-27,slot2,carousel,"이번 토요일, 세계 스키장이 한꺼번에 엽니다 (KIT 075)",,broad,C,,13,0,,,,12:10
+2026-11-27,slot1,reel,산킷 뉴스 11월 27일 금요일 ⛰️,,broad,E,,9,0,,,,07:29
+2026-11-27,slot2,carousel,"이번 토요일, 세계 스키장이 한꺼번에 엽니다 (KIT 075)",,broad,C,,15,0,,,,12:10
 2026-11-27,slot3,carousel,"주말 정상 날씨 #3 — 일요일 태백산, 맑음에 -10℃ (KIT 074",weekly,broad,E,number,,,,,,13:21
-2026-11-28,slot1,carousel,산킷 뉴스 11월 28일 토요일 ⛰️,,broad,E,,8,0,,,,07:32
-2026-11-28,slot1,reel,산킷 뉴스 11월 28일 토요일 ⛰️,,broad,E,,8,0,,,,07:32
+2026-11-28,slot1,carousel,산킷 뉴스 11월 28일 토요일 ⛰️,,broad,E,,9,0,,,,07:32
+2026-11-28,slot1,reel,산킷 뉴스 11월 28일 토요일 ⛰️,,broad,E,,10,0,,,,07:32
+2026-11-29,slot1,carousel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,3,0,,,,07:29
+2026-11-29,slot1,reel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,4,0,,,,07:29
