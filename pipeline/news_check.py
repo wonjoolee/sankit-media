@@ -5,7 +5,8 @@
   1 상대 표현(오늘·내일·모레·어제·이번 주)  — 하루 지나면 거짓이 된다
   2 출처 칸이 비었다                      — 확인 못 한 줄은 싣지 않는다
   3 수집일이 미래이거나 21일을 넘었다
-  4 어제 카드에 나갔던 줄                   — 이틀 연속 같은 줄 금지
+  4 이전에 한 번이라도 나간 줄·출처         — 다시 싣지 않는다(40절)
+  4-1 적힌 날짜가 모두 지난 줄              — 지난 소식이다(40절)
 경고(WARN — 사람이 볼 것):
   5 해외 줄인데 국가 이모지가 없다
   6 <b> 태그가 짝이 안 맞는다
@@ -24,10 +25,9 @@ FLAG = '🇰🇷🇯🇵🇨🇳🇫🇷🇺🇸🇦🇹🇨🇭🇮🇹🇩🇪
 err, warn = [], []
 
 # 어제 나간 줄
-prev = set()
-p = f'queue/{d0 - timedelta(days=1)}/slot1/post.json'
-if os.path.exists(p):
-    prev = {strip(l)[:26] for l in json.load(open(p)).get('news_lines', [])}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import news_seen
+_keys, _srcs = news_seen.used_before(d0)
 
 rows = list(csv.DictReader(open('research/news_industry.csv', encoding='utf-8')))
 for i, r in enumerate(rows, 2):
@@ -50,8 +50,10 @@ for i, r in enumerate(rows, 2):
             break
     if not src:
         err.append(f'{tag} 출처 없음: {txt[:48]}')
-    if txt[:26] in prev:
-        err.append(f'{tag} 어제 카드에 나갔던 줄: {txt[:48]}')
+    if news_seen.is_used(line, src, _keys, _srcs):
+        err.append(f'{tag} 이미 나간 소식(다시 싣지 않음): {txt[:48]}')
+    elif news_seen.past_dated(line, d0):
+        err.append(f'{tag} 적힌 날짜가 이미 지났다: {txt[:48]}')
 
     if line.count('<b>') != line.count('</b>'):
         warn.append(f'{tag} <b> 태그 짝이 안 맞는다')

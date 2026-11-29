@@ -10,10 +10,13 @@
 - 예보가 없으면 그 줄을 빼고, 있는 척하지 않는다.
 - 각 줄은 "주체 + 무엇"으로 쓰고, 핵심 수치만 강조한다(<b>로 감싼다).
 """
-import json, sys
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import news_seen
 from datetime import date, datetime, timedelta, timezone
 
 WX_N, ETC_N = 3, 7
+SOURCES = {}           # 업계 줄 → 출처 (장부 기록용)
 OVERSEAS_MIN = 4         # 업계 7줄 중 해외 최소 줄 수 (2026-11-27)      # 한 장에 싣는 날씨 줄 / 업계·행사 줄 수 (3:7)
 
 SKI = ['용평','하이원','휘닉스','비발디파크','알펜시아','웰리힐리','무주덕유산',
@@ -220,6 +223,20 @@ def build(d0):
         _bare = lambda t: _re.sub(r'<[^>]+>', '', t)
         rows = [r for r in rows if (r.get('출처') or '').strip()
                 and not any(w in _bare(r['내용']) for w in _REL)]
+        # 2026-11-29 운영자 지시: 한 번 나간 소식은 다시 싣지 않는다(EDITORIAL 40절).
+        # 같은 줄(앞 16글자)이나 같은 출처가 이전 카드·장부에 있으면 뺀다. 기간 제한 없음.
+        _keys, _srcs = news_seen.used_before(d0)
+        _drop = [r['내용'] for r in rows if news_seen.is_used(r['내용'], r.get('출처'), _keys, _srcs)]
+        rows = [r for r in rows if r['내용'] not in _drop]
+        # 적힌 날짜가 모두 지난 줄(예: 11.30에 '11.28 개장 예정')도 뺀다.
+        _old = [r['내용'] for r in rows if news_seen.past_dated(r['내용'], d0)]
+        rows = [r for r in rows if r['내용'] not in _old]
+        for x in _old:
+            print('   날짜가 지난 소식 — 뺀다:', _bare(x)[:50], file=sys.stderr)
+        for x in _drop:
+            print('   이미 나간 소식 — 뺀다:', _bare(x)[:50], file=sys.stderr)
+        for r in rows:
+            SOURCES[r['내용']] = r.get('출처', '')
         # 2026-11-27 운영자 지시: 해외 소식을 뉴스의 주 통로로 쓴다.
         # 최신순으로 정렬하고(같은 줄이 매일 맨 위에 남지 않게), 업계 줄 중 해외(🇰🇷·🚫 아닌 줄)를
         # 최소 OVERSEAS_MIN 개 앞세운다. 해외 줄은 수집 후 3일까지만 싣는다(신선도).
@@ -242,6 +259,11 @@ def build(d0):
     if _peak:
         wx = _peak + [l for l in wx if l not in _peak]
         wx = wx[1:2] + wx[0:1] + wx[2:]      # 1순위는 변화(급등·비), 정상 기온은 2순위
+    # 일정·행사 줄(캘린더·축제)도 한 번 나갔으면 다시 싣지 않는다(EDITORIAL 40절).
+    _keys, _srcs = news_seen.used_before(d0)
+    urgent = [l for l in urgent if news_seen.key(l) not in _keys]
+    etc = [l for l in etc if news_seen.key(l) not in _keys and not news_seen.past_dated(l, d0)]
+    urgent = [l for l in urgent if not news_seen.past_dated(l, d0)]
     out = wx[:WX_N] + ['## 업계 · 행사'] + (urgent + industry + etc)[:ETC_N]
     return out, base
 

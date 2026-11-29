@@ -34,6 +34,10 @@ def main(outdir, d0):
     json.dump({"date": d0.isoformat(), "base": base, "lines": lines},
               open('data/latest/news_lines.json', 'w'), ensure_ascii=False, indent=1)
     news_card.main(outdir, d0)
+    # 나간 업계·행사 줄을 장부에 적는다 — 다음 날부터 다시 안 실린다(EDITORIAL 40절).
+    import news_seen
+    _sec = lines.index('## 업계 · 행사') + 1 if '## 업계 · 행사' in lines else len(lines)
+    news_seen.record(d0, lines[_sec:], news.SOURCES)
 
     # 카드 사진
     shot = os.path.join(outdir, '01.png')
