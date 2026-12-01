@@ -49,7 +49,7 @@ jobs:
           git config user.name "SANKIT bot"
           git config user.email "sankit-bot@users.noreply.github.com"
           git add data queue
-          git diff --cached --quiet || (git commit -m "news $D (backstop)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*7)); done) && sleep 10)
+          git diff --cached --quiet || (git commit -m "news $D (backstop)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 10)
       - name: Make reels where missing (모든 글을 릴스로도 — 2026-11-27)
         continue-on-error: true
         run: |
@@ -73,7 +73,7 @@ jobs:
             git config user.name "SANKIT bot"
             git config user.email "sankit-bot@users.noreply.github.com"
             git add queue
-            git commit -m "auto reels $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*7)); done) && sleep 10
+            git commit -m "auto reels $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 10
           fi
       - name: Make 9:16 story images where missing
         continue-on-error: true
@@ -84,7 +84,7 @@ jobs:
             git config user.name "SANKIT bot"
             git config user.email "sankit-bot@users.noreply.github.com"
             git add queue
-            git commit -m "story images $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*7)); done) && sleep 15
+            git commit -m "story images $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 15
           fi
       - name: Publish queued post
         env:
@@ -123,4 +123,4 @@ jobs:
           git config user.name "SANKIT bot"
           git config user.email "sankit-bot@users.noreply.github.com"
           git add queue pipeline/stats.csv pipeline/stats_last.txt pipeline/followers.csv research/exposure.csv || true
-          git diff --cached --quiet || (git commit -m "posted $(TZ=Asia/Seoul date +%F-%H%M)" && for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*7)); done)
+          git diff --cached --quiet || (git commit -m "posted $(TZ=Asia/Seoul date +%F-%H%M)" && for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done)
