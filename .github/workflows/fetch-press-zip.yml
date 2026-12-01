@@ -1,0 +1,85 @@
+name: SANKIT fetch press zip
+
+# 보도자료 공유 링크(Dropbox 등, 로그인 없이 받는 공개 링크)에서 사진 묶음을 받아
+# assets/press/<dest>/ 에 넣는다. 컨테이너에서는 Dropbox로 못 나가므로 깃허브 액션이 대신 받는다.
+# Dropbox 폴더 링크는 끝을 dl=1 로 바꾸면 zip 으로 내려온다.
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "공개 공유 링크 (Dropbox 폴더면 dl=1)"
+        required: true
+      dest:
+        description: "assets/press/ 아래 폴더 이름"
+        required: true
+      maxpx:
+        description: "가로 최대 픽셀 (기본 1600)"
+        required: false
+        default: "1600"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sankit-press-zip
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download
+        env:
+          URL: ${{ github.event.inputs.url }}
+        run: |
+          set -e
+          curl -sSL --fail -o /tmp/press.zip "$URL"
+          ls -la /tmp/press.zip
+          mkdir -p /tmp/press && cd /tmp/press && unzip -q -o /tmp/press.zip || true
+          find /tmp/press -type f | head -300
+      - name: Normalise (리사이즈 + EXIF 제거, 파일 이름·하위 폴더 유지)
+        env:
+          DEST: ${{ github.event.inputs.dest }}
+          MAXPX: ${{ github.event.inputs.maxpx }}
+        run: |
+          pip install -q pillow
+          python - <<'PY'
+          import os
+          from PIL import Image, ImageOps
+          dest = os.path.join("assets", "press", os.environ["DEST"])
+          maxpx = int(os.environ.get("MAXPX") or 1600)
+          n = 0
+          for dp, _, names in os.walk("/tmp/press"):
+              for name in names:
+                  if not name.lower().endswith((".jpg", ".jpeg", ".png")):
+                      continue
+                  src = os.path.join(dp, name)
+                  rel = os.path.relpath(dp, "/tmp/press")
+                  out_dir = os.path.join(dest, rel) if rel != "." else dest
+                  os.makedirs(out_dir, exist_ok=True)
+                  try:
+                      im = ImageOps.exif_transpose(Image.open(src))
+                  except Exception:
+                      continue
+                  if im.mode != "RGB":
+                      im = im.convert("RGB")
+                  if im.width > maxpx:
+                      im = im.resize((maxpx, round(im.height * maxpx / im.width)), Image.LANCZOS)
+                  im.save(os.path.join(out_dir, os.path.splitext(name)[0] + ".jpg"), "JPEG", quality=84, optimize=True)
+                  n += 1
+          print("saved", n)
+          PY
+      - name: Commit
+        env:
+          DEST: ${{ github.event.inputs.dest }}
+        run: |
+          git config user.name "SANKIT bot"
+          git config user.email "sankit-bot@users.noreply.github.com"
+          git add assets/press
+          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
+          git commit -m "assets(press): $DEST (공유 링크에서 수신)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((i*7)); done
