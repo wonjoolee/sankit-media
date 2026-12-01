@@ -1,0 +1,21 @@
+{
+ "mode": "press",
+ "credit": "PHOTO · 보도용 사진  ·  @SANKITMAG",
+ "scenes": [
+  {
+   "img": "/home/runner/work/sankit-media/sankit-media/assets/press/atomic/2026-11/ATP_AP5133730_0_GHO_M_Revent_3L_Jacket_FIRED_BRICK.jpg",
+   "sec": 5.5,
+   "kick": "SANKIT · KIT 081",
+   "lines": [
+    "미국 650달러 재킷,",
+    "한국에선 아직 안 보인다"
+   ]
+  },
+  {
+   "img": "/home/runner/work/sankit-media/sankit-media/assets/press/atomic/2026-11/AP5133630_0_GHO_M_REVENT_3L_BIB_PANT_BRICK.png.high-res.jpeg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  }
+ ]
+}
