@@ -26,7 +26,8 @@ concurrency:
 
 jobs:
   publish:
-    runs-on: ubuntu-24.04   # ubuntu-latest(26.04)는 playwright 1.56이 지원하지 않는다
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25          # 한 단계가 멈춰 게시 전체를 막지 않게 (2026-12-02)   # ubuntu-latest(26.04)는 playwright 1.56이 지원하지 않는다
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,6 +35,7 @@ jobs:
           python-version: "3.12"
       - name: 뉴스가 비었으면 여기서라도 만든다 (news.yml 실패 대비)
         continue-on-error: true
+        timeout-minutes: 10
         env:
           KMA_KEY: ${{ secrets.KMA_KEY }}
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
@@ -52,6 +54,7 @@ jobs:
           git diff --cached --quiet || (git commit -m "news $D (backstop)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 10)
       - name: Make reels where missing (모든 글을 릴스로도 — 2026-11-27)
         continue-on-error: true
+        timeout-minutes: 8       # 12/02 07:47 실행이 여기서 25분 넘게 멈춰 08:00 뉴스를 막았다
         run: |
           pip install -q pillow
           D=$(TZ=Asia/Seoul date +%F)
@@ -77,6 +80,7 @@ jobs:
           fi
       - name: Make 9:16 story images where missing
         continue-on-error: true
+        timeout-minutes: 6
         run: |
           pip install -q pillow
           python pipeline/ensure_story.py | tee /tmp/story.log
