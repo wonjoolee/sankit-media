@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""위키미디어 커먼즈에서 쓸 수 있는 사진을 모은다.
+  python3 pipeline/fetch_commons.py [--limit 120]
+
+공공누리(관광공사)만으로는 해외 스키장·산 사진이 없어 해외 기사를 글자 카드로
+때우고 있었다. 커먼즈에는 CC BY / CC BY-SA / CC0 / PD 사진이 있고 저작자와
+라이선스를 API가 함께 준다 — 크레딧을 정확히 달 수 있다.
+
+받는 것: 허용 라이선스만. NC(비상업)·ND(변경금지)·출처 불명은 받지 않는다.
+결과: assets/commons/<slug>.jpg 와 assets/commons/index.json
+      (저작자, 라이선스, 원본 페이지, 크레딧 문구)
+"""
+import json, os, re, sys, time, urllib.parse, urllib.request
+
+API = 'https://commons.wikimedia.org/w/api.php'
+OUT = 'assets/commons'
+UA = {'User-Agent': 'SANKIT-magazine/1.0 (+https://instagram.com/sankitmag; sankitmag@gmail.com)'}
+LIMIT = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else 120
+
+# 쓸 수 있는 라이선스만. NC(비상업)·ND(변경금지)는 카드에 글자를 얹으므로 쓰지 않는다.
+OK_LIC = re.compile(r'^(cc0|cc-by-(?:sa-)?[234](?:\.\d)?|public domain|pdm)', re.I)
+BAD    = re.compile(r'\b(nc|nd|noncommercial|nonderiv)\b', re.I)
+
+QUERIES = [
+    # 국내 산·스키장
+    '설악산', '북한산', '지리산', '한라산', '덕유산', '오대산', '태백산', '소백산',
+    '용평리조트', '하이원', '알펜시아', '곤지암리조트', '무주덕유산리조트',
+    # 해외 — 지금 사진이 0장이라 글자 카드로 때우는 곳들
+    'Niseko ski', 'Hakuba ski', 'Sölden ski', 'Zermatt ski', 'Chamonix ski',
+    'Whistler Blackcomb', 'Lake Tahoe ski', 'Aspen ski', 'Verbier ski',
+    'Dolomites skiing', 'Alps ski resort', 'cross-country skiing',
+    # 자전거·하이킹 (2026-11-28 영역 확대)
+    'mountain biking trail', 'road cycling peloton', 'gravel bike',
+    'hiking trail mountain', 'backpacking tent mountain',
+]
+
+def api(**p):
+    p.update(action='query', format='json')
+    u = API + '?' + urllib.parse.urlencode(p)
+    for _ in range(2):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25) as r:
+                return json.loads(r.read())
+        except Exception:
+            time.sleep(2)
+    return {}
+
+def slug(s):
+    s = re.sub(r'[^\w가-힣]+', '_', s).strip('_').lower()
+    return s[:60] or 'photo'
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    idx = {}
+    ip = os.path.join(OUT, 'index.json')
+    if os.path.exists(ip):
+        idx = json.load(open(ip, encoding='utf-8'))
+    have = {v.get('page') for v in idx.values()}
+    got, report = 0, []
+
+    for q in QUERIES:
+        if got >= LIMIT:
+            break
+        d = api(generator='search', gsrsearch=f'{q} filetype:bitmap', gsrnamespace=6,
+                gsrlimit=12, prop='imageinfo',
+                iiprop='url|extmetadata|size', iiurlwidth=1600)
+        pages = (d.get('query') or {}).get('pages') or {}
+        n = 0
+        for pg in pages.values():
+            ii = (pg.get('imageinfo') or [{}])[0]
+            meta = ii.get('extmetadata') or {}
+            lic = (meta.get('LicenseShortName', {}).get('value') or '')
+            if not OK_LIC.match(lic.strip()) or BAD.search(lic):
+                continue
+            if ii.get('width', 0) < 1200:
+                continue
+            page = pg.get('title', '')
+            if page in have:
+                continue
+            url = ii.get('thumburl') or ii.get('url')
+            if not url or not url.startswith('https://'):
+                continue
+            author = re.sub(r'<[^>]+>', '', meta.get('Artist', {}).get('value', '') or '').strip()
+            name = f'{slug(q)}_{slug(page.replace("File:", "").rsplit(".", 1)[0])}.jpg'
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
+                    data = r.read()
+                if len(data) < 40000:
+                    continue
+                open(os.path.join(OUT, name), 'wb').write(data)
+            except Exception:
+                continue
+            idx[name] = {'query': q, 'page': page, 'author': author or '(미상)',
+                         'license': lic.strip(),
+                         'source': 'https://commons.wikimedia.org/wiki/' + urllib.parse.quote(page),
+                         'credit': f'사진 {author or "Wikimedia Commons"} · {lic.strip()} · Wikimedia Commons'}
+            have.add(page); n += 1; got += 1
+            if got >= LIMIT:
+                break
+        report.append(f'  {q:<24} {n}장')
+        time.sleep(0.4)
+
+    json.dump(idx, open(ip, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('\n'.join(report))
+    print(f'\n새 사진 {got}장 · 보관 {len(idx)}장 -> {OUT}')
+    if got == 0 and not idx:
+        print('::error::커먼즈에서 한 장도 받지 못했다')
+        sys.exit(1)
+
+if __name__ == '__main__':
+    main()
