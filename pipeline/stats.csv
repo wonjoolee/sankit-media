@@ -7,10 +7,10 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-03,slot3,reel,KIT 011 · ROAD TO NAMELESS TOWER,,,,,,,,,,19:46
 2026-11-04,slot1,carousel,KIT 012 · GARMIN EDGE 1060,,,,,,,,,,08:01
 2026-11-04,slot1,reel,KIT 012 · GARMIN EDGE 1060,,,,,,,,,,08:01
-2026-11-04,slot2,carousel,KIT 014 · X-PYR 2026,,,,,1,0,,,,19:45
-2026-11-04,slot2,reel,KIT 014 · X-PYR 2026,,,,,1,0,,,,19:45
+2026-11-04,slot2,carousel,KIT 014 · X-PYR 2026,,,,,,,,,,19:45
+2026-11-04,slot2,reel,KIT 014 · X-PYR 2026,,,,,,,,,,19:45
 2026-11-04,slot4,carousel,KIT 013 · 단신,,,,,,,,,,12:00
-2026-11-05,slot1,carousel,KIT 017 · HAGLÖFS × POLARTEC STANDARD IS,,,,,1,0,,,,09:04
+2026-11-05,slot1,carousel,KIT 017 · HAGLÖFS × POLARTEC STANDARD IS,,,,,,,,,,09:04
 2026-11-05,slot1,reel,KIT 017 · HAGLÖFS × POLARTEC STANDARD IS,,,,,,,,,,09:04
 2026-11-05,slot2,carousel,SANKIT WEEKLY 01 · THIS WEEK,,,,,2,0,,,,17:27
 2026-11-05,slot2,reel,SANKIT WEEKLY 01 · THIS WEEK,,,,,,,,,,17:27
@@ -95,7 +95,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-20,slot4,reel,"엔저에 아웃도어 쇼핑, 지금 어떨까요 (에디터가 다녀왔습니다 01)",owner,narrow,visit,question,5,0,,,,01:07
 2026-11-21,slot1,carousel,시즌이 열렸습니다 — 레비 (KIT 061),news,narrow,D,statement,16,0,,,,07:29
 2026-11-21,slot2,carousel,"하이원, 화요일 연다 종일권 2,000원 (KIT 064)",news,broad,E,number,12,0,,,,12:09
-2026-11-21,slot3,carousel,한라산 성판악은 오전 11시 30분에 닫힌다 (KIT 065),guide,broad,E,number,31,0,,,,20:59
+2026-11-21,slot3,carousel,한라산 성판악은 오전 11시 30분에 닫힌다 (KIT 065),guide,broad,E,number,32,0,,,,20:59
 2026-11-21,slot3,reel,한라산 성판악은 오전 11시 30분에 닫힌다 (KIT 065),guide,broad,E,number,10,0,,,,20:59
 2026-11-22,slot1,carousel,손님 540만 명이 주인이던 가게 (KIT 066),,,,,22,2,,,,10:54
 2026-11-24,slot3,carousel,이 산은 스위스에만 있는 게 아닙니다 (KIT 067),,broad,E,,13,1,,,,19:30
@@ -123,4 +123,6 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-29,slot5,carousel,"설악산 정상은 -8℃, 월출산 들머리는 +3℃였습니다 (KIT 077)",,broad,E,,16,2,,,,17:59
 2026-11-30,slot1,carousel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,6,0,,,,08:00
 2026-11-30,slot1,reel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,7,0,,,,08:00
-2026-11-30,slot2,carousel,"흘림골, 이제 예약 없이 걷는다 (KIT 078)",guide,broad,E,contrast,0,0,,,,22:38
+2026-11-30,slot2,carousel,"흘림골, 이제 예약 없이 걷는다 (KIT 078)",guide,broad,E,contrast,24,0,,,,22:38
+2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,0,0,,,,21:00
+2026-12-01,slot1,reel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,0,0,,,,21:00
