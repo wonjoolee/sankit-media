@@ -1,0 +1,116 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP',sans-serif;padding:40px;display:flex;flex-wrap:wrap;gap:40px;width:3600px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px;z-index:3}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px;z-index:3}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-1.5px;line-height:1.22}
+.body{position:absolute;font-size:36px;line-height:1.6;font-weight:500;letter-spacing:-.8px}
+.body b{font-weight:900}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.dark{background:#141615;color:#F4F2EC}
+.dark .foot{border-color:#F4F2EC;color:#9a9f9c}
+.dark .kick{color:#d9a441}
+/* 사진: 원본 비율 그대로, 위에 아무것도 얹지 않음 */
+.photo{position:absolute;display:block}
+.cred{position:absolute;font-size:15px;letter-spacing:2px;color:#8b8f8c}
+.ring{position:absolute;border:4px solid #141615;border-radius:50%;overflow:hidden;background:#F4F2EC}
+.tick{position:absolute;height:3px;background:#141615}
+.dark .tick{background:#F4F2EC}
+.call{position:absolute;font-size:20px;letter-spacing:2px;line-height:1.5}
+.spec{position:absolute;left:660px;right:56px}
+.spec div{border-top:2px solid #3a3d3b;padding:18px 0 20px}
+.spec small{display:block;font-size:17px;letter-spacing:3px;color:#9a9f9c}
+.spec b{display:block;font-family:'Noto Sans CJK KR',sans-serif;font-size:50px;font-weight:900;letter-spacing:-1px;line-height:1.15;margin-top:4px}
+.spec b span{font-size:24px;font-weight:500;margin-left:6px;letter-spacing:0}
+
+/* ===== 표지(01) 새 형식 (2026-11-11): 사진 한 장 + 한국어 두 줄. 키커·KIT 번호·푸터 없음 ===== */
+.cover{background:#141615;color:#F4F2EC}
+.cover .bg{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;display:block}          /* 운영자·공공누리 사진만(자르기 허용) */
+.cover .grad{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(20,22,21,0) 0%,rgba(20,22,21,.55) 45%,rgba(20,22,21,.92) 100%)}
+.cover .press{position:absolute;left:0;top:0;width:1080px;height:860px;display:flex;align-items:center;justify-content:center;background:#141615}
+.cover .press img{max-width:1080px;max-height:860px;display:block}                                            /* 프레스 사진: 원본 비율, 위에 아무것도 얹지 않음 */
+.cover .wm{color:#F4F2EC;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cover .h2l{position:absolute;left:64px;right:64px;bottom:150px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px;color:#F4F2EC;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cover .lab{position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)}
+.cover .cred{left:auto;right:64px;bottom:84px;top:auto;color:rgba(244,242,236,.6)}
+.cover .sub{position:absolute;left:64px;right:64px;bottom:128px;font-size:34px;font-weight:800;color:#F2C94C;letter-spacing:-.5px}
+.cover .sub ~ .h2l,.cover .h2l.withsub{bottom:192px}
+.cover .shade{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(20,22,21,.55),rgba(20,22,21,0))}
+
+.ph{position:absolute;left:0;top:0;width:1080px;height:640px;object-fit:cover;display:block}
+.ph-shade{position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(180deg,rgba(20,22,21,.5),rgba(20,22,21,0))}
+.ph-wm{color:#F4F2EC}
+.rows{position:absolute;left:56px;right:56px;top:1010px}
+.rows div{display:flex;justify-content:space-between;border-top:2px solid #141615;padding:12px 0;font-size:27px}
+.rows small{font-size:22px;letter-spacing:2px;color:#666}
+.rows b{font-weight:900}
+.pcred{position:absolute;right:20px;top:608px;font-size:14px;letter-spacing:2px;color:rgba(244,242,236,.8)}
+
+.tbl{position:absolute;left:56px;right:56px}
+.tbl div{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #141615;padding:16px 0;font-size:30px}
+.dark .tbl div{border-color:#3a3d3b}
+.tbl small{font-size:22px;letter-spacing:1px;color:#666}
+.dark .tbl small{color:#9a9f9c}
+.tbl b{font-weight:900}
+.pbox{position:absolute;left:0;top:0;width:1080px;height:760px;background:#fff;display:flex;align-items:center;justify-content:center}
+.pbox img{max-width:1000px;max-height:700px;display:block}
+</style></head><body><div class="card cover" id="s1"><div class="press" style="background:#fff"><img src="../../../assets/press/atomic/2026-11/ATP_AP5133730_0_GHO_M_Revent_3L_Jacket_FIRED_BRICK.jpg"></div>
+<div class="wm" style="color:#141615;text-shadow:none">SANKIT<i>산킷</i></div>
+<div class="sub">아토믹 레벤트 3L · 2026/27 새 스키복</div>
+<div class="h2l withsub">미국 650달러 재킷,<br>한국에선 아직 안 보인다</div>
+<div class="lab mono">2026.12.02 · SANKIT | GEAR</div><div class="cred mono">PHOTO · ATOMIC</div></div>
+
+<div class="card" id="s2"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 081 · 02/06</div>
+<div class="kick" style="top:200px">무엇이 나왔나</div>
+<div class="head" style="top:244px;right:56px;font-size:62px">스키 회사가 만든<br>3겹 방수 재킷</div>
+<div class="body" style="left:56px;right:56px;top:470px;font-size:34px">오스트리아 스키 브랜드 <b>아토믹</b>이 <b>11월 4일</b><br>2026/27 스키복 컬렉션을 발표했다.<br><br>가장 위 라인이 <b>레벤트 3L</b>(Revent 3L).<br>겉감·방수막·안감을 한 장으로 붙인 <b>3겹 셸</b>이고<br>솔기는 전부 테이프로 막았다.<br><br>아토믹이 밝힌 쓰임은 <b>올마운틴·리조트</b>.<br>백컨트리 전용이 아니라 슬로프 안팎을 다 타는 사람용이다.</div>
+<div class="foot mono"><span>GEAR / ATOMIC</span><span>@SANKITMAG</span></div></div>
+
+<div class="card dark" id="s3"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 081 · 03/06</div>
+<div class="kick" style="top:200px">숫자로 보면 · 남성 재킷</div>
+<div class="head" style="top:244px;right:56px;font-size:62px">방수 20,000mm,<br>무게 630g</div>
+<div class="tbl" style="top:480px">
+<div><small>원단</small><b>아토믹 3LAYR Protect</b></div>
+<div><small>방수</small><b>20,000mm</b></div>
+<div><small>무게 (M 사이즈)</small><b>630g</b></div>
+<div><small>핏</small><b>레귤러</b></div>
+<div><small>환기</small><b>겨드랑이 지퍼 + 메시</b></div>
+<div><small>그 밖에</small><b>헬멧 후드 · 파우더 스커트 · 소매 패스 포켓</b></div>
+</div>
+<div class="body" style="left:56px;right:56px;top:1140px;font-size:22px;color:#9a9f9c">투습 수치는 공개하지 않았다 · 출처 atomic.com 제품 페이지(캐나다·덴마크)</div>
+<div class="foot mono"><span>GEAR / ATOMIC</span><span>@SANKITMAG</span></div></div>
+
+<div class="card" id="s4"><div class="pbox"><img src="../../../assets/press/atomic/2026-11/AP5133630_0_GHO_M_REVENT_3L_BIB_PANT_BRICK.png.high-res.jpeg"></div>
+<div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 081 · 04/06</div>
+<div class="pcred mono" style="top:730px;color:#8b8f8c">PHOTO · ATOMIC</div>
+<div class="kick" style="top:800px">같이 나온 바지</div>
+<div class="head" style="top:842px;right:56px;font-size:52px">멜빵 바지(빕) 585g</div>
+<div class="body" style="left:56px;right:56px;top:930px;font-size:30px;line-height:1.55">방수 <b>20,000mm</b>, 허벅지 환기구, 떼는 멜빵,<br>발목 안쪽은 코듀라로 덧댔다.<br>영국 InTheSnow는 첫 소개 글에서 재킷보다<br><b>이 빕</b>을 더 기대된다고 썼다(11.4).</div>
+<div class="foot mono"><span>GEAR / ATOMIC</span><span>@SANKITMAG</span></div></div>
+
+<div class="card" id="s5"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 081 · 05/06</div>
+<div class="kick" style="top:200px">한국에서는?</div>
+<div class="head" style="top:244px;right:56px;font-size:58px">해외 값은 나왔고,<br>한국 판매처엔 아직</div>
+<div class="tbl" style="top:470px">
+<div><small>미국 (atomic.com)</small><b>재킷 $650 · 빕 $550</b></div>
+<div><small>영국 (InTheSnow)</small><b>재킷 £535 · 빕 £470</b></div>
+<div><small>덴마크 (atomic.com)</small><b>재킷 DKK 4,100</b></div>
+<div><small>국내 전개</small><b>아머스포츠코리아</b></div>
+<div><small>국내 판매점 2곳 (12.02)</small><b>레벤트 3L 의류 없음</b></div>
+</div>
+<div class="body" style="left:56px;right:56px;top:1010px;font-size:28px;line-height:1.55">같은 '레벤트' 이름으로 국내에 보이는 건 <b>헬멧</b>이다.<br>레벤트 라이트 헬멧 소비자가 <b>15만 원</b>(조이레포츠).<br><span style="font-size:22px;color:#666">해외가는 현지 판매가이며 한국 가격이 아니다. 한국 공식몰은 이번에 열어 보지 못했다.</span></div>
+<div class="foot mono"><span>GEAR / ATOMIC</span><span>@SANKITMAG</span></div></div>
+
+<div class="card dark" id="s6"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 081 · 06/06</div>
+<div class="kick" style="top:200px">SANKIT NOTE</div>
+<div class="head" style="top:244px;right:56px;font-size:56px">셸 한 벌로<br>시즌을 나려는 사람에게</div>
+<div class="body" style="left:56px;right:56px;top:460px;font-size:31px;line-height:1.6;color:#c9cdca">국내 판매점의 아토믹 칸에는 호크스 부츠와<br>레벤트 헬멧은 있었지만 이 옷은 없었다(12.02).<br>스키는 아토믹, 옷도 아토믹을 원한다면 기다려야 한다.<br><br>안 맞는 사람: 가볍게 걷는 백컨트리용 셸을 찾는 사람.<br>이건 슬로프 중심의 <b style="color:#F4F2EC">올마운틴</b> 옷이다.</div>
+<div class="call" style="left:56px;right:56px;top:900px;font-size:31px;color:#d9a441">한국에 들어오면 사실 건가요? 댓글로 알려 주세요.</div>
+<div class="body" style="left:56px;right:56px;top:960px;font-size:24px;color:#9a9f9c">들어오면 국내가와 함께 다시 알려 드립니다. 저장해 두세요.</div>
+<div class="body" style="left:56px;right:56px;top:1040px;font-size:18px;line-height:1.5;color:#7f8481">출처: Atomic 보도자료(mynewsdesk, 2026.11.4) · atomic.com 미국·캐나다·덴마크 · InTheSnow(2026.11.4) · amazonski.co.kr · joyleports.com (2026.12.02 확인)<br>사진: Atomic 보도용 사진(Media Use, 원본 그대로)</div>
+<div class="foot mono"><span>KIT 081 · GEAR</span><span>@SANKITMAG</span></div></div>
+</body></html>
