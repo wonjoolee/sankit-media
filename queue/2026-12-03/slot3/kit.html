@@ -1,0 +1,116 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP',sans-serif;padding:40px;display:flex;flex-wrap:wrap;gap:40px;width:3600px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px;z-index:3}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px;z-index:3}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-1.5px;line-height:1.22}
+.body{position:absolute;font-size:36px;line-height:1.6;font-weight:500;letter-spacing:-.8px}
+.body b{font-weight:900}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.dark{background:#141615;color:#F4F2EC}
+.dark .foot{border-color:#F4F2EC;color:#9a9f9c}
+.dark .kick{color:#d9a441}
+/* 사진: 원본 비율 그대로, 위에 아무것도 얹지 않음 */
+.photo{position:absolute;display:block}
+.cred{position:absolute;font-size:15px;letter-spacing:2px;color:#8b8f8c}
+.ring{position:absolute;border:4px solid #141615;border-radius:50%;overflow:hidden;background:#F4F2EC}
+.tick{position:absolute;height:3px;background:#141615}
+.dark .tick{background:#F4F2EC}
+.call{position:absolute;font-size:20px;letter-spacing:2px;line-height:1.5}
+.spec{position:absolute;left:660px;right:56px}
+.spec div{border-top:2px solid #3a3d3b;padding:18px 0 20px}
+.spec small{display:block;font-size:17px;letter-spacing:3px;color:#9a9f9c}
+.spec b{display:block;font-family:'Noto Sans CJK KR',sans-serif;font-size:50px;font-weight:900;letter-spacing:-1px;line-height:1.15;margin-top:4px}
+.spec b span{font-size:24px;font-weight:500;margin-left:6px;letter-spacing:0}
+
+/* ===== 표지(01) 새 형식 (2026-11-11): 사진 한 장 + 한국어 두 줄. 키커·KIT 번호·푸터 없음 ===== */
+.cover{background:#141615;color:#F4F2EC}
+.cover .bg{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;display:block}          /* 운영자·공공누리 사진만(자르기 허용) */
+.cover .grad{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(20,22,21,0) 0%,rgba(20,22,21,.55) 45%,rgba(20,22,21,.92) 100%)}
+.cover .press{position:absolute;left:0;top:0;width:1080px;height:860px;display:flex;align-items:center;justify-content:center;background:#141615}
+.cover .press img{max-width:1080px;max-height:860px;display:block}                                            /* 프레스 사진: 원본 비율, 위에 아무것도 얹지 않음 */
+.cover .wm{color:#F4F2EC;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cover .h2l{position:absolute;left:64px;right:64px;bottom:150px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px;color:#F4F2EC;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cover .lab{position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)}
+.cover .cred{left:auto;right:64px;bottom:84px;top:auto;color:rgba(244,242,236,.6)}
+.cover .sub{position:absolute;left:64px;right:64px;bottom:128px;font-size:34px;font-weight:800;color:#F2C94C;letter-spacing:-.5px}
+.cover .sub ~ .h2l,.cover .h2l.withsub{bottom:192px}
+.cover .shade{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(20,22,21,.55),rgba(20,22,21,0))}
+
+.ph{position:absolute;left:0;top:0;width:1080px;height:640px;object-fit:cover;display:block}
+.ph-shade{position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(180deg,rgba(20,22,21,.5),rgba(20,22,21,0))}
+.ph-wm{color:#F4F2EC}
+.rows{position:absolute;left:56px;right:56px;top:1010px}
+.rows div{display:flex;justify-content:space-between;border-top:2px solid #141615;padding:12px 0;font-size:27px}
+.rows small{font-size:22px;letter-spacing:2px;color:#666}
+.rows b{font-weight:900}
+.pcred{position:absolute;right:20px;top:608px;font-size:14px;letter-spacing:2px;color:rgba(244,242,236,.8)}
+
+.tbl{position:absolute;left:56px;right:56px}
+.tbl div{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #141615;padding:16px 0;font-size:30px}
+.dark .tbl div{border-color:#3a3d3b}
+.tbl small{font-size:22px;letter-spacing:1px;color:#666}
+.dark .tbl small{color:#9a9f9c}
+.tbl b{font-weight:900}
+.pbox{position:absolute;left:0;top:0;width:1080px;height:760px;background:#fff;display:flex;align-items:center;justify-content:center}
+.pbox img{max-width:1000px;max-height:700px;display:block}
+</style></head><body><div class="card dark" id="s1"><div class="wm">SANKIT<i>산킷</i></div>
+<div class="kick" style="top:250px;font-size:26px">산킷 브랜드·수입사 지도 · 겨울 장비 편</div>
+<div style="position:absolute;left:64px;right:64px;top:330px;font-size:250px;font-weight:900;letter-spacing:-8px;line-height:1;color:#d9a441">6<span style="font-size:70px;letter-spacing:0;margin-left:16px;color:#F4F2EC">개 브랜드</span></div>
+<div class="body" style="left:64px;right:64px;top:610px;font-size:32px;color:#c9cdca">뵐클 · 마커 · 달벨로 · 온요네 · 본트 · 가벨<br>한국 총판은 <b style="color:#F4F2EC">티엔제이컴퍼니</b> 한 곳</div>
+<div class="h2l" style="position:absolute;left:64px;right:64px;bottom:190px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px">브랜드는 여럿,<br>들여오는 곳은 하나</div>
+<div class="lab mono" style="position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)">2026.12.03 · SANKIT | GEAR</div></div>
+
+<div class="card" id="s2"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 083 · 02/05</div>
+<div class="kick" style="top:200px">스키</div>
+<div class="head" style="top:244px;right:56px;font-size:60px">스키·부츠·바인딩,<br>세 회사가 나눠 든다</div>
+<div class="tbl" style="top:480px">
+<div><small>티엔제이컴퍼니</small><b>뵐클 · 마커 · 달벨로 · 온요네</b></div>
+<div><small>아머스포츠코리아</small><b>아토믹 · 피크퍼포먼스</b></div>
+<div><small>코스모앤컴퍼니</small><b>노르디카 스키 · 테크니카</b></div>
+</div>
+<div class="body" style="left:56px;right:56px;top:800px;font-size:28px;line-height:1.6">티엔제이컴퍼니는 한국 공식 계정 소개에<br>"한국총판 공식수입원"이라고 적어 두었다.<br>피크퍼포먼스는 <b>2025년 5월</b> 아머스포츠코리아가 다시 들여왔다.</div>
+<div class="foot mono"><span>GEAR / SKI</span><span>@SANKITMAG</span></div></div>
+
+<div class="card dark" id="s3"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 083 · 03/05</div>
+<div class="kick" style="top:200px">등산 · 백패킹</div>
+<div class="head" style="top:244px;right:56px;font-size:60px">스틱부터 배낭까지,<br>네 회사</div>
+<div class="tbl" style="top:480px">
+<div><small>메드아웃도어</small><b>레키 · 로바 · 오르토복스</b></div>
+<div><small>넬슨스포츠</small><b>스카르파 · 코토팍시 · 마운틴하드웨어</b></div>
+<div><small>알펜인터내셔널</small><b>피엘라벤 · 한바그 · 프리머스</b></div>
+<div><small>쎄로또레</small><b>오스프리 · 라스포르티바</b></div>
+</div>
+<div class="body" style="left:56px;right:56px;top:880px;font-size:27px;line-height:1.6;color:#c9cdca">넬슨스포츠는 더기어샵을 운영한다. 마운틴하드웨어는<br>2026 하반기 프리뷰, <b style="color:#F4F2EC">2027 봄 단독 매장</b> 계획(패션비즈 2026.8.3).</div>
+<div class="foot mono"><span>GEAR / HIKE</span><span>@SANKITMAG</span></div></div>
+
+<div class="card" id="s4"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 083 · 04/05</div>
+<div class="kick" style="top:200px">러닝 · 시계, 그리고 바뀐 곳</div>
+<div class="head" style="top:244px;right:56px;font-size:58px">한 회사로 모이고,<br>본사로 떠나고</div>
+<div class="tbl" style="top:470px">
+<div><small>조이웍스앤코</small><b>호카(오프라인) · 써코니 · 코로스 · 새티스파이</b></div>
+<div><small>아크테릭스</small><b>넬슨스포츠 → 2025.9 본사 직진출</b></div>
+<div><small>마운틴하드웨어</small><b>넬슨스포츠로 다시 한국에</b></div>
+</div>
+<div class="body" style="left:56px;right:56px;top:790px;font-size:28px;line-height:1.6">조이웍스앤코는 2025년 9월 호카 오프라인 사업을 맡았고<br>써코니 국내 독점 유통 계약, 새티스파이 2026 SS 론칭까지<br>러닝 브랜드를 한곳에 모았다.</div>
+<div class="foot mono"><span>GEAR / RUN</span><span>@SANKITMAG</span></div></div>
+
+<div class="card dark" id="s5"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 083 · 05/05</div>
+<div class="kick" style="top:200px">SANKIT NOTE</div>
+<div class="body" style="left:56px;right:56px;top:250px;font-size:32px;line-height:1.6">브랜드 이름보다 수입사를 알면<br><b style="color:#d9a441">공식 구매처와 문의 창구</b>가 한 번에 보인다.<br>같은 회사 브랜드는 같은 공식몰에 모여 있는 경우가 많다.</div>
+<div class="tbl" style="top:520px;font-size:26px">
+<div><small>티엔제이컴퍼니</small><b>tnjcompany.com</b></div>
+<div><small>메드아웃도어</small><b>medoutdoorshop.com</b></div>
+<div><small>넬슨스포츠</small><b>thegearshop.co.kr</b></div>
+<div><small>알펜인터내셔널</small><b>fjallraven.co.kr</b></div>
+<div><small>쎄로또레</small><b>trailhead.co.kr</b></div>
+</div>
+<div class="call" style="left:56px;right:56px;top:930px;font-size:30px;color:#d9a441">장비 사기 전에 저장해 두세요.</div>
+<div class="body" style="left:56px;right:56px;top:986px;font-size:23px;color:#9a9f9c">산킷 조사(2026.11) 기준. 바뀐 곳이 있으면 댓글·DM으로 알려 주세요. 확인되면 고친 판을 올립니다.</div>
+<div class="body" style="left:56px;right:56px;top:1066px;font-size:16px;line-height:1.5;color:#7f8481">출처: 각 브랜드 한국 공식 인스타·홈페이지 · 무신사 매거진(2025.9.17) · 한국섬유신문(2025.10.15) · 패션비즈(2025.9.10·2026.2.2·2026.8.3) · 비즈니스포스트(2026.9.4) · medoutdoor.com</div>
+<div class="foot mono"><span>KIT 083 · GEAR</span><span>@SANKITMAG</span></div></div>
+</body></html>

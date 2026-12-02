@@ -1,0 +1,113 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP',sans-serif;padding:40px;display:flex;flex-wrap:wrap;gap:40px;width:3600px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px;z-index:3}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px;z-index:3}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-1.5px;line-height:1.22}
+.body{position:absolute;font-size:36px;line-height:1.6;font-weight:500;letter-spacing:-.8px}
+.body b{font-weight:900}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.dark{background:#141615;color:#F4F2EC}
+.dark .foot{border-color:#F4F2EC;color:#9a9f9c}
+.dark .kick{color:#d9a441}
+/* 사진: 원본 비율 그대로, 위에 아무것도 얹지 않음 */
+.photo{position:absolute;display:block}
+.cred{position:absolute;font-size:15px;letter-spacing:2px;color:#8b8f8c}
+.ring{position:absolute;border:4px solid #141615;border-radius:50%;overflow:hidden;background:#F4F2EC}
+.tick{position:absolute;height:3px;background:#141615}
+.dark .tick{background:#F4F2EC}
+.call{position:absolute;font-size:20px;letter-spacing:2px;line-height:1.5}
+.spec{position:absolute;left:660px;right:56px}
+.spec div{border-top:2px solid #3a3d3b;padding:18px 0 20px}
+.spec small{display:block;font-size:17px;letter-spacing:3px;color:#9a9f9c}
+.spec b{display:block;font-family:'Noto Sans CJK KR',sans-serif;font-size:50px;font-weight:900;letter-spacing:-1px;line-height:1.15;margin-top:4px}
+.spec b span{font-size:24px;font-weight:500;margin-left:6px;letter-spacing:0}
+
+/* ===== 표지(01) 새 형식 (2026-11-11): 사진 한 장 + 한국어 두 줄. 키커·KIT 번호·푸터 없음 ===== */
+.cover{background:#141615;color:#F4F2EC}
+.cover .bg{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;display:block}          /* 운영자·공공누리 사진만(자르기 허용) */
+.cover .grad{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(20,22,21,0) 0%,rgba(20,22,21,.55) 45%,rgba(20,22,21,.92) 100%)}
+.cover .press{position:absolute;left:0;top:0;width:1080px;height:860px;display:flex;align-items:center;justify-content:center;background:#141615}
+.cover .press img{max-width:1080px;max-height:860px;display:block}                                            /* 프레스 사진: 원본 비율, 위에 아무것도 얹지 않음 */
+.cover .wm{color:#F4F2EC;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cover .h2l{position:absolute;left:64px;right:64px;bottom:150px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px;color:#F4F2EC;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cover .lab{position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)}
+.cover .cred{left:auto;right:64px;bottom:84px;top:auto;color:rgba(244,242,236,.6)}
+.cover .sub{position:absolute;left:64px;right:64px;bottom:128px;font-size:34px;font-weight:800;color:#F2C94C;letter-spacing:-.5px}
+.cover .sub ~ .h2l,.cover .h2l.withsub{bottom:192px}
+.cover .shade{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(20,22,21,.55),rgba(20,22,21,0))}
+
+.ph{position:absolute;left:0;top:0;width:1080px;height:640px;object-fit:cover;display:block}
+.ph-shade{position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(180deg,rgba(20,22,21,.5),rgba(20,22,21,0))}
+.ph-wm{color:#F4F2EC}
+.rows{position:absolute;left:56px;right:56px;top:1010px}
+.rows div{display:flex;justify-content:space-between;border-top:2px solid #141615;padding:12px 0;font-size:27px}
+.rows small{font-size:22px;letter-spacing:2px;color:#666}
+.rows b{font-weight:900}
+.pcred{position:absolute;right:20px;top:608px;font-size:14px;letter-spacing:2px;color:rgba(244,242,236,.8)}
+
+.tbl{position:absolute;left:56px;right:56px}
+.tbl div{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #141615;padding:16px 0;font-size:30px}
+.dark .tbl div{border-color:#3a3d3b}
+.tbl small{font-size:22px;letter-spacing:1px;color:#666}
+.dark .tbl small{color:#9a9f9c}
+.tbl b{font-weight:900}
+.pbox{position:absolute;left:0;top:0;width:1080px;height:760px;background:#fff;display:flex;align-items:center;justify-content:center}
+.pbox img{max-width:1000px;max-height:700px;display:block}
+</style></head><body><div class="card cover" id="s1">
+  <img class="bg" src="cover.jpg" style="object-position:62% 50%">
+  <div class="shade"></div><div class="grad"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="sub">이번 주 산킷 #3 · 12.5~6</div>
+  <div class="h2l withsub">주말 23곳 모두 비,<br>그래도 갈 곳 넷</div>
+  <div class="lab mono">SANKIT | WEEKLY</div>
+  <div class="cred mono">부산 황령산 전망대 · PHOTO 한국관광공사 부산울산지사</div>
+</div>
+
+<div class="card" id="s2"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">산킷 #3 · 02/05</div>
+<div class="kick" style="top:200px">이번 주말 날씨</div>
+<div class="head" style="top:244px;right:56px;font-size:60px">스키장 12곳 · 산 11곳,<br>토·일 모두 비 예보</div>
+<div class="tbl" style="top:480px">
+<div><small>토 12.5 강수확률</small><b>23곳 60~90%</b></div>
+<div><small>일 12.6 강수확률</small><b>23곳 70~100%</b></div>
+<div><small>일요일 스키장 낮 최고</small><b>용평·알펜시아 8℃ ~ 오크밸리 16℃</b></div>
+<div><small>설악산 낮 최고</small><b>토 5℃ · 일 4℃</b></div>
+<div><small>가장 찬 아침</small><b>토 소백산 -3℃</b></div>
+<div><small>가장 따뜻한 낮</small><b>일 부산 황령산 19℃</b></div>
+</div>
+<div class="body" style="left:56px;right:56px;top:1030px;font-size:24px;line-height:1.55;color:#666">기상청 단기예보(12.02 23:00 발표) 그대로. 산은 산 아래 지점 값이다.<br>예보는 바뀐다. 출발 전날 다시 확인하자.</div>
+<div class="foot mono"><span>WEEKLY / 이번 주 산킷</span><span>@SANKITMAG</span></div></div>
+
+<div class="card dark" id="s3"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">산킷 #3 · 03/05</div>
+<div class="kick" style="top:200px">영남 · 친구와</div>
+<div class="head" style="top:244px;right:56px;font-size:58px">울산 크리스마스 마켓 +<br>해파랑길 6코스</div>
+<div class="tbl" style="top:470px">
+<div><small>마켓 기간</small><b>11.27 ~ 12.26</b></div>
+<div><small>장소</small><b>울산 남구 대공원로 94</b></div>
+<div><small>걷는 길</small><b>덕하역 → 태화강전망대</b></div>
+<div><small>거리 · 시간</small><b>16km · 약 6시간 30분</b></div>
+<div><small>지나는 곳</small><b>함월산 · 선암호수공원 · 울산대공원</b></div>
+</div>
+<div class="body" style="left:56px;right:56px;top:960px;font-size:28px;line-height:1.6;color:#c9cdca">두루누비 설명으로는 함월산부터 대부분 산길이다.<br>비가 오면 <b style="color:#F4F2EC">울산대공원 구간만</b> 짧게 걷고 저녁 마켓으로.</div>
+<div class="foot mono"><span>WEEKLY / ULSAN</span><span>@SANKITMAG</span></div></div>
+
+<div class="card" id="s4"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">산킷 #3 · 04/05</div>
+<div class="kick" style="top:200px">호남 · 수도권</div>
+<div class="head" style="top:244px;right:56px;font-size:58px">비 와도 괜찮은 곳,<br>얼음 위에 서는 곳</div>
+<div class="body" style="left:56px;right:56px;top:440px;font-size:30px;line-height:1.6"><span style="font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700">아이와</span><br><b>제9회 전주가족영화제</b><br>12.4(금) ~ 12.5(토) · 전주 완산구 고사동 일대<br>가족이 함께 볼 영화를 고르는 이틀짜리 영화제.<br><br><span style="font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700">부모님과</span><br><b>양평빙송어축제</b><br>12.5(토) 개막 ~ 2027.3.7 · 양평군 곱다니길 55-2<br>포근한 비 예보가 이어진다. 얼음·야외 프로그램은<br>날씨에 따라 바뀔 수 있으니 출발 전 공지를 보자.</div>
+<div class="foot mono"><span>WEEKLY / JEONJU · YANGPYEONG</span><span>@SANKITMAG</span></div></div>
+
+<div class="card dark" id="s5"><div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">산킷 #3 · 05/05</div>
+<div class="kick" style="top:200px">+1 · 혼자 또는 둘이</div>
+<div class="head" style="top:244px;right:56px;font-size:56px">광복로 겨울빛 트리축제<br>12.4 시작</div>
+<div class="body" style="left:56px;right:56px;top:410px;font-size:28px;line-height:1.6;color:#c9cdca">부산 중구 광복로 일대 · 2027.1.31까지.<br>일요일 부산 황령산 지점 낮 19℃ 예보. 우산 들고 걷는 거리.</div>
+<div class="body" style="left:56px;right:56px;top:560px;font-size:30px;line-height:1.6"><b style="color:#d9a441">SANKIT NOTE</b><br>12월 첫 주말에 눈 대신 비가 온다. 젖은 낙엽과 바위는<br>마른 눈길보다 미끄럽다. 산에 간다면 짧게, 낮에.</div>
+<div class="call" style="left:56px;right:56px;top:830px;font-size:30px;color:#d9a441">저장해 두고 주말 아침에 꺼내 보세요.</div>
+<div class="body" style="left:56px;right:56px;top:886px;font-size:24px;color:#9a9f9c">산킷은 매일 아침 8시 스키장·산 소식을, 목요일엔 「이번 주 산킷」을 올립니다. 팔로우해 두세요.</div>
+<div class="body" style="left:56px;right:56px;top:1010px;font-size:17px;line-height:1.5;color:#7f8481">출처: 기상청 단기예보(2026.12.02 23:00 발표) · 행사 일정·장소: 한국관광공사 TourAPI 행사정보(12.03 수집) · 해파랑길 6코스: 두루누비(한국관광공사) · 요금은 확인하지 못해 적지 않았다</div>
+<div class="foot mono"><span>WEEKLY · 이번 주 산킷 #3</span><span>@SANKITMAG</span></div></div>
+</body></html>
