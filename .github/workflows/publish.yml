@@ -59,7 +59,9 @@ jobs:
           pip install -q pillow
           D=$(TZ=Asia/Seoul date +%F)
           NEED=0
+          SL="${{ github.event.inputs.slot }}"
           for s in queue/$D/slot*; do
+            [ -n "$SL" ] && [ "$s" != "queue/$D/slot$SL" ] && continue
             [ -f "$s/post.json" ] || continue
             [ -f "$s/posted.json" ] && continue
             [ -f "$s/reel.mp4" ] && continue
@@ -71,7 +73,7 @@ jobs:
           fc-list | grep -q "Noto Sans CJK" || PK="$PK fonts-noto-cjk"
           command -v ffmpeg >/dev/null || PK="$PK ffmpeg"
           [ -n "$PK" ] && (sudo apt-get update -qq && sudo apt-get install -y -qq $PK)
-          python pipeline/ensure_reel.py | tee /tmp/reel.log
+          SLOT="${{ github.event.inputs.slot }}" python pipeline/ensure_reel.py | tee /tmp/reel.log
           if ! grep -q "^created 0" /tmp/reel.log; then
             git config user.name "SANKIT bot"
             git config user.email "sankit-bot@users.noreply.github.com"

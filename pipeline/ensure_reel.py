@@ -63,8 +63,14 @@ def wrap(t, n=13):
     return lines[:3]
 
 
+# 릴스 한 편을 PIL 로 프레임마다 그리므로 느리다. 게시 직전에 세 슬롯 것을 다
+# 만들려다 8분 제한에 걸려 slot2·3 릴스가 며칠째 비었다(2026-12-03).
+# SLOT 이 있으면 그 슬롯 것만 만든다 — 게시되는 글의 릴스만 있으면 된다.
+only = os.environ.get("SLOT", "").strip()
 made = 0
 for d in sorted(glob.glob(os.path.join(ROOT, "queue", day, "slot*"))):
+    if only and not d.endswith("slot" + only):
+        continue
     pj = os.path.join(d, "post.json")
     if not os.path.exists(pj) or os.path.exists(os.path.join(d, "posted.json")) or os.path.exists(os.path.join(d, "reel.mp4")):
         continue
