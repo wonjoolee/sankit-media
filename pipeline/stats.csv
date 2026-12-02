@@ -20,7 +20,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-06,slot3,carousel,KIT 024 · SANKIT GUIDE,guide,,,number,,,,,,20:59
 2026-11-06,slot3,reel,KIT 024 · SANKIT GUIDE,guide,,,number,,,,,,20:59
 2026-11-06,slot4,carousel,KIT 026 · WEEKEND GUIDE,guide,,,number,,,,,,14:42
-2026-11-06,slot4,reel,KIT 026 · WEEKEND GUIDE,guide,,,number,1,0,,,,14:42
+2026-11-06,slot4,reel,KIT 026 · WEEKEND GUIDE,guide,,,number,,,,,,14:42
 2026-11-07,slot1,carousel,KIT 022 · HAGLÖFS INNSBRUCK,news,,,number,2,0,,,,07:29
 2026-11-07,slot1,reel,KIT 022 · HAGLÖFS INNSBRUCK,news,,,number,2,0,,,,07:29
 2026-11-07,slot2,carousel,KIT 027 · ALPENSIA 2026/27,news,,,question,2,0,,,,12:09
@@ -124,10 +124,11 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-30,slot1,carousel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,,,,,,08:00
 2026-11-30,slot1,reel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,7,0,,,,08:00
 2026-11-30,slot2,carousel,"흘림골, 이제 예약 없이 걷는다 (KIT 078)",guide,broad,E,contrast,27,0,,,,22:38
-2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,15,0,,,,21:00
-2026-12-01,slot1,reel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,5,0,,,,21:00
+2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,16,0,,,,21:00
+2026-12-01,slot1,reel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,6,0,,,,21:00
 2026-12-01,slot2,carousel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,9,0,,,,22:25
 2026-12-01,slot2,reel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,8,0,,,,22:25
 2026-12-02,slot1,carousel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,8,0,,,,08:12
 2026-12-02,slot1,reel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,5,0,,,,08:12
 2026-12-02,slot2,carousel,"미국 650달러 재킷, 한국에선 아직 안 보인다 (KIT 081)",product,narrow,A,number,3,0,,,,12:17
+2026-12-02,slot3,carousel,브라질 선수가 1위로 비버크릭에 간다 (KIT 082),news,broad,C,number,0,0,,,,21:08
