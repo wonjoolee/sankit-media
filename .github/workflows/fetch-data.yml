@@ -44,7 +44,4 @@ jobs:
         run: python pipeline/news_digest.py
       - name: Commit
         run: |
-          git config user.name "SANKIT bot"
-          git config user.email "sankit-bot@users.noreply.github.com"
-          git add data research/news_feed.csv research/digest_*.md
-          git diff --cached --quiet || (git commit -m "data $(TZ=Asia/Seoul date +%F-%H%M)" && (git push || (git pull --rebase && git push)))
+          bash pipeline/gitpush.sh "data $(TZ=Asia/Seoul date +%F-%H%M)" data research
