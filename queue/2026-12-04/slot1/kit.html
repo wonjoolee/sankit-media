@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP','Noto Color Emoji',sans-serif;padding:40px;width:1160px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px}
+.rule{position:absolute;left:56px;right:56px;height:3px;background:#141615}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-2px;line-height:1.1;font-size:78px}
+.head em{font-style:normal;font-size:46px;font-weight:800;letter-spacing:-1px;margin-left:12px}
+.list{position:absolute;left:56px;right:52px;top:398px;bottom:118px;display:flex;flex-direction:column;justify-content:space-between}
+.sec{display:flex;align-items:center;gap:14px;font-size:19px;letter-spacing:4px;color:#8a5521;font-weight:700;margin:2px 0 -2px}
+.sec span::after{content:'';display:inline-block;vertical-align:middle;width:760px;height:2px;background:#d8d3c6;margin-left:14px}
+.nr{display:flex;align-items:flex-start;gap:4px;font-weight:700;line-height:1.36;letter-spacing:-1px;font-size:30px}
+.no{flex:0 0 58px;font-size:.72em;font-weight:700;letter-spacing:1px;color:#8a5521;padding-top:.3em}
+u{text-decoration:none;font-weight:900;color:#141615}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;
+      font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+
+.card.photo{background:#141615;color:#F4F2EC}
+.card.photo .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card.photo .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,15,.12) 0%,rgba(14,16,15,.32) 330px,rgba(14,16,15,.76) 430px,rgba(14,16,15,.82) 100%)}
+.card.photo .rule{background:#F4F2EC}
+.card.photo .kick,.card.photo .sec,.card.photo .no{color:#F2C94C}
+.card.photo .sec span::after{background:rgba(244,242,236,.28)}
+.card.photo u{color:#fff}
+.card.photo .head,.card.photo .wm,.card.photo .kit{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.card.photo .foot{color:rgba(244,242,236,.75);border-top-color:#F4F2EC}
+</style></head><body>
+<div class="card photo" id="s1"><img class="bgimg" src="../../../assets/news_bg/bg92.jpg"><div class="shade"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="rule" style="top:132px"></div>
+  <div class="kick" style="top:176px">스키장 날씨 · 국내외 업계 소식</div>
+  <div class="head" style="top:216px">12월 4일<em>금요일</em></div>
+  <div class="rule" style="top:350px;height:2px"></div>
+  <div class="list"><div class="nr"><span class="no mono">01</span><span>🌧️ 모레 비 예보 스키장 <u>12곳</u> — 용평 · 하이원 · 휘닉스 · 비발디파크</span></div><div class="nr"><span class="no mono">02</span><span>🥶 오늘 가장 추운 산 정상 — 소요산 588m <u>-3℃</u>, 민주지산 <u>-3℃</u></span></div><div class="nr"><span class="no mono">03</span><span>🎿 오늘 스키장 최저 <u>-2℃</u> 휘닉스, 최고 <u>12℃</u> 곤지암</span></div><div class="sec"><span class="mono">업계 · 행사</span></div><div class="nr"><span class="no mono">04</span><span>🇯🇵 시마노 회장 겸 CEO 시마노 요조 별세 — 향년 <u>78</u>세</span></div><div class="nr"><span class="no mono">05</span><span>🇯🇵 시마노, 체인 업체 KMC 지분 확대 — 🚲 구동계 두 회사 협력 강화</span></div><div class="nr"><span class="no mono">06</span><span>🇺🇸 비버크릭 월드컵 남자 첫 활강</span></div><div class="nr"><span class="no mono">07</span><span>🇫🇷 티뉴, 11월 적설량 역대 최고 기록 경신 — 월말 폭설</span></div><div class="nr"><span class="no mono">08</span><span>🇰🇷 양평 향리천 🚲 자전거보도교 준공 — 남한강자전거길서 개군레포츠공원 바로 연결</span></div><div class="nr"><span class="no mono">09</span><span>🇰🇷 진주시 🚲 자전거 이용 활성화 대통령상, 세종 공영자전거 '어울링' 대통령 표창</span></div><div class="nr"><span class="no mono">10</span><span>🇰🇷 대한산악연맹, 아시안게임 메달리스트 서채현·이도현·정지민 포상</span></div></div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>기상청 단기예보 02시 발표 기준 · 출발 전 공식 공지 확인 · 배경 ⓒ SANKIT</span></div>
+</div>
+</body></html>
