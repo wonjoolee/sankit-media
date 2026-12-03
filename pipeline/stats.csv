@@ -132,7 +132,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-02,slot1,reel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,7,0,,,,08:12
 2026-12-02,slot2,carousel,"미국 650달러 재킷, 한국에선 아직 안 보인다 (KIT 081)",product,narrow,A,number,11,0,,,,12:17
 2026-12-02,slot3,carousel,브라질 선수가 1위로 비버크릭에 간다 (KIT 082),news,broad,C,number,9,0,,,,21:08
-2026-12-03,slot1,carousel,산킷 뉴스 12월 3일 목요일 ⛰️,,broad,E,,8,0,,,,08:08
-2026-12-03,slot1,reel,산킷 뉴스 12월 3일 목요일 ⛰️,,broad,E,,6,0,,,,08:08
-2026-12-03,slot2,carousel,"주말 23곳 모두 비, 그래도 갈 곳 넷 (이번 주 산킷 #3)",weekly,broad,E,contrast,10,0,,,,12:10
-2026-12-03,slot3,carousel,"브랜드는 여럿, 들여오는 곳은 하나 (KIT 083)",guide,narrow,D,number,0,0,,,,21:01
+2026-12-03,slot1,carousel,산킷 뉴스 12월 3일 목요일 ⛰️,,broad,E,,9,0,,,,08:08
+2026-12-03,slot1,reel,산킷 뉴스 12월 3일 목요일 ⛰️,,broad,E,,8,0,,,,08:08
+2026-12-03,slot2,carousel,"주말 23곳 모두 비, 그래도 갈 곳 넷 (이번 주 산킷 #3)",weekly,broad,E,contrast,13,0,,,,12:10
+2026-12-03,slot3,carousel,"브랜드는 여럿, 들여오는 곳은 하나 (KIT 083)",guide,narrow,D,number,4,0,,,,21:01
