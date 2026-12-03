@@ -11,8 +11,24 @@
 import subprocess, sys, json, math, os
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 W, H, FPS = 1080, 1920, 30
-BLK = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'; MONO = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf'
-fb = ImageFont.truetype(BLK, 88, index=1); fk = ImageFont.truetype(BLK, 32, index=1); fw = ImageFont.truetype(BLK, 40, index=1); fm = ImageFont.truetype(MONO, 26)
+# 2026-12-03: ubuntu-24.04 러너의 fonts-noto-cjk 에는 Black 굵기가 없다
+# (그건 fonts-noto-cjk-extra). 한 파일이 없다고 릴스가 통째로 죽지 않도록 후보를 둔다.
+def _font(cands, size, index=0):
+    for path in cands:
+        if os.path.exists(path):
+            try:
+                return ImageFont.truetype(path, size, index=index)
+            except Exception:
+                continue
+    raise SystemExit('::error::한글 글꼴을 찾지 못했다 — fonts-noto-cjk-extra 설치 필요\n' + '\n'.join(cands))
+
+BLKS = ['/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc',
+        '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc',
+        '/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc',
+        '/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc']
+MONOS = ['/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf',
+         '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf']
+fb = _font(BLKS, 88, 1); fk = _font(BLKS, 32, 1); fw = _font(BLKS, 40, 1); fm = _font(MONOS, 26)
 cfg = json.load(open(sys.argv[1])); out = sys.argv[2]; mode = cfg['mode']; sc = cfg['scenes']
 XF = 1.0; END = 3.0; MIN_SEC = 5.5
 for s in sc:
