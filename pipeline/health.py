@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""매일 스스로 점검하고, 이상하면 소리를 낸다.  python3 pipeline/health.py
+
+운영자가 물어봐야 문제가 드러나던 구조를 바꾼다. 이상이 있으면 ::error:: 를 찍고
+exit 1 한다 — GitHub 이 실행 실패로 표시하고 저장소 주인에게 메일을 보낸다.
+"""
+import csv, glob, json, os, subprocess, sys
+from datetime import datetime, timedelta, timezone
+
+KST = timezone(timedelta(hours=9))
+now = datetime.now(KST)
+today = now.date()
+bad, warn, ok = [], [], []
+
+# 1) 오늘 발행 — 가장 중요하다
+slots = sorted(glob.glob(f'queue/{today}/slot*'))
+ready = [s for s in slots if os.path.exists(f'{s}/post.json')]
+done = [s for s in ready if os.path.exists(f'{s}/posted.json')]
+wd = today.weekday()
+want = 2 if wd >= 5 else 3
+if not ready:
+    bad.append(f'오늘({today}) 준비된 글이 하나도 없다 — 새벽 제작이 돌지 않았다')
+elif not done:
+    bad.append(f'오늘 발행 0건 (준비 {len(ready)}건) — 게시가 통째로 막혔다')
+elif len(done) < min(len(ready), want) and now.hour >= 22:
+    warn.append(f'오늘 발행 {len(done)}/{len(ready)}건 — {want}건이 목표다')
+else:
+    ok.append(f'발행 {len(done)}/{len(ready)}건')
+
+# 2) 릴스 — 조용히 빠지기 쉬운 곳
+no_reel = [s for s in done if not os.path.exists(f'{s}/reel.mp4')
+           and not json.load(open(f'{s}/post.json', encoding='utf-8')).get('no_reel')]
+if no_reel and len(no_reel) == len(done):
+    bad.append(f'오늘 발행한 {len(done)}건 모두 릴스가 없다 — 글꼴이나 ffmpeg 를 의심할 것')
+elif no_reel:
+    warn.append(f'릴스 없는 글 {len(no_reel)}건: {", ".join(os.path.basename(s) for s in no_reel)}')
+else:
+    ok.append('릴스 전부 있음')
+
+# 3) 글꼴 — 릴스가 죽는 가장 흔한 원인(2026-12-03)
+FONT = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
+if not os.path.exists(FONT):
+    warn.append(f'{FONT} 없음 — 이 환경에서 릴스를 만들면 죽는다')
+else:
+    ok.append('한글 글꼴 있음')
+
+# 4) 수집 — 창고가 비면 내일 뉴스가 빈다
+try:
+    rows = list(csv.DictReader(open('research/news_feed.csv', encoding='utf-8')))
+    fresh = [r for r in rows if r.get('수집일', '') >= str(today - timedelta(days=1))]
+    kr = [r for r in fresh if r.get('지역') == '한국']
+    if not fresh:
+        bad.append('어제·오늘 수집한 기사가 0건 — 수집기가 죽었다')
+    else:
+        ok.append(f'수집 {len(fresh)}건 (국내 {len(kr)})')
+    if fresh and len(kr) < 5:
+        warn.append(f'국내 수집이 {len(kr)}건뿐 — 네이버 키를 확인할 것')
+except FileNotFoundError:
+    bad.append('research/news_feed.csv 가 없다')
+
+# 5) 뉴스 줄 재고 — 내일 아침에 쓸 것이 있나
+try:
+    ind = list(csv.DictReader(open('research/news_industry.csv', encoding='utf-8')))
+    live = [r for r in ind if r.get('수집일', '') >= str(today - timedelta(days=20))]
+    if len(live) < 7:
+        warn.append(f'쓸 수 있는 업계 줄이 {len(live)}개뿐 — 내일 뉴스가 모자랄 수 있다')
+    else:
+        ok.append(f'업계 줄 재고 {len(live)}개')
+except FileNotFoundError:
+    pass
+
+# 6) 산악예보 신선도 (산킷만)
+if os.path.exists('data/latest/mountain_weather.json'):
+    try:
+        mw = json.load(open('data/latest/mountain_weather.json'))
+        age = (now - datetime.fromisoformat(mw['fetched_at'])).total_seconds() / 3600
+        (ok if age <= 24 else warn).append(f'산악예보 {age:.0f}시간 전 수집')
+    except Exception as e:
+        warn.append(f'산악예보 파일을 읽지 못했다: {e}')
+
+print(f'=== 산킷 자가점검 {now:%Y-%m-%d %H:%M} KST ===')
+for m in ok:   print(f'  ok    {m}')
+for m in warn: print(f'  WARN  {m}')
+for m in bad:  print(f'  BAD   {m}')
+for m in warn: print(f'::warning::{m}')
+for m in bad:  print(f'::error::{m}')
+print(f'\n정상 {len(ok)} · 경고 {len(warn)} · 이상 {len(bad)}')
+sys.exit(1 if bad else 0)
