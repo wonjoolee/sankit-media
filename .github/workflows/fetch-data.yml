@@ -21,12 +21,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch
-        timeout-minutes: 8
-        env:
-          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-          KMA_KEY: ${{ secrets.KMA_KEY }}
-        run: python pipeline/fetch_data.py
       - name: 해외 업계 소식 RSS 수집
         continue-on-error: true
         timeout-minutes: 12
@@ -42,6 +36,18 @@ jobs:
       - name: 그날 수집 요약
         continue-on-error: true
         run: python pipeline/news_digest.py
+      # 12/05: 공공데이터(Fetch)가 8분 제한에 걸려 죽으면 뒤의 뉴스 수집이 전부 건너뛰어졌다.
+      # 뉴스 수집을 먼저 돌려 커밋하고, 공공데이터는 그 뒤에 돈다. 실패는 그대로 빨갛게 남는다(39절).
+      - name: Commit (뉴스)
+        run: |
+          bash pipeline/gitpush.sh "news feed $(TZ=Asia/Seoul date +%F-%H%M)" research
+      - name: Fetch (공공데이터)
+        timeout-minutes: 8
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          KMA_KEY: ${{ secrets.KMA_KEY }}
+        run: python pipeline/fetch_data.py
       - name: Commit
+        if: always()
         run: |
           bash pipeline/gitpush.sh "data $(TZ=Asia/Seoul date +%F-%H%M)" data research
