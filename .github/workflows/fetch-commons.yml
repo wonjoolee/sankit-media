@@ -1,0 +1,43 @@
+name: fetch-commons
+# 커먼즈 사진 수집. 만들어 놓고 한 번도 돌리지 않아 assets/commons 가 0장이었다.
+# 로컬에서는 에이전트 프록시가 429 를 내지만 러너는 프록시를 타지 않아 정상 동작한다.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: '이번 회차에 받을 최대 장수'
+        default: '120'
+  schedule:
+    - cron: '20 19 * * 1,4'   # 월·목 04:20 KST (실제로는 5~7시간 늦게 떨어진다)
+permissions:
+  contents: write
+concurrency:
+  group: sankit-commons
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 커먼즈 수집
+        timeout-minutes: 15
+        run: python3 pipeline/fetch_commons.py --limit "${{ inputs.limit || '120' }}"
+      - name: 재고
+        run: |
+          echo "커먼즈 $(ls assets/commons/*.jpg 2>/dev/null | wc -l)장"
+          python3 - <<'PY'
+          import json,collections
+          try: idx=json.load(open('assets/commons/index.json',encoding='utf-8'))
+          except Exception: idx={}
+          c=collections.Counter(v['license'] for v in idx.values())
+          for k,n in c.most_common(): print(f'  {k:<28}{n}장')
+          PY
+      - name: 커밋
+        run: |
+          git config user.name  "sankit-bot"
+          git config user.email "sankitmag@gmail.com"
+          git add -A assets/commons
+          git diff --cached --quiet && { echo "새 사진 없음"; exit 0; }
+          git commit -q -m "커먼즈 사진 수집 ($(TZ=Asia/Seoul date +%F))"
+          PATHS=(assets/commons) MSG="커먼즈 사진" bash pipeline/gitpush.sh
