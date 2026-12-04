@@ -5,7 +5,7 @@ import datetime, glob, json, os, re
 from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KST = datetime.timezone(datetime.timedelta(hours=9))
-day = datetime.datetime.now(KST).strftime("%Y-%m-%d")
+day = os.environ.get("DAY") or datetime.datetime.now(KST).strftime("%Y-%m-%d")
 FONT = os.path.join(ROOT, "pipeline", "assets", "story_font.otf")
 BRAND = "MUKIT" if "mukit" in ROOT.lower() else "SANKIT"
 n = 0

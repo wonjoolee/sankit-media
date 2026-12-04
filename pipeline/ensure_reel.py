@@ -68,6 +68,51 @@ def wrap(t, n=13):
 # SLOT 이 있으면 그 슬롯 것만 만든다 — 게시되는 글의 릴스만 있으면 된다.
 only = os.environ.get("SLOT", "").strip()
 FORCE = os.environ.get("FORCE", "") == "1"
+
+_IDX_CACHE = {}
+def _stock_credit(path):
+    """assets/<창고>/index.json 에서 그 파일의 크레딧을 찾는다."""
+    d = os.path.dirname(path)
+    while d and os.path.basename(d) not in ("commons", "library", "press", "owner"):
+        nd = os.path.dirname(d)
+        if nd == d:
+            return None
+        d = nd
+    ip = os.path.join(d, "index.json")
+    if ip not in _IDX_CACHE:
+        try:
+            _IDX_CACHE[ip] = json.load(open(ip, encoding="utf-8"))
+        except Exception:
+            _IDX_CACHE[ip] = {}
+    idx = _IDX_CACHE[ip]
+    m = idx.get(os.path.basename(path)) or idx.get(path) or {}
+    return m.get("credit")
+
+def _credit_for(photos, mode, post):
+    """사진 출처에 맞는 크레딧 한 줄. 저작자 표시가 의무인 사진에 우리 이름을 달지 않는다."""
+    if post.get("credit"):
+        return "PHOTO · " + post["credit"] + "  ·  @SANKITMAG"
+    creds = []
+    for p in photos:
+        c = _stock_credit(p)
+        if c and c not in creds:
+            creds.append(c)
+    if creds:
+        # 'PHOTO ·' 뒤에 '사진' 은 겹친다. 줄이 길면 @SANKITMAG 을 뺀다 —
+        # 릴스 폭을 넘으면 크레딧 끝이 잘려 저작자 표시가 깨진다(2026-12-04).
+        c = creds[0]
+        for pre in ("사진 제공=", "사진 "):
+            if c.startswith(pre):
+                c = c[len(pre):]
+                break
+        line = "PHOTO · " + c
+        return line if len(line) > 40 else line + "  ·  @SANKITMAG"
+    if "/assets/owner/" in "/" + photos[0] if photos else False:
+        return "PHOTO · SANKIT  ·  @SANKITMAG"
+    if mode == "press":
+        return "PHOTO · 보도용 사진  ·  @SANKITMAG"
+    return "PHOTO · SANKIT  ·  @SANKITMAG"
+
 made = 0
 failed = []
 for d in sorted(glob.glob(os.path.join(ROOT, "queue", os.environ.get("DAY") or day, "slot*"))):
@@ -94,7 +139,9 @@ for d in sorted(glob.glob(os.path.join(ROOT, "queue", os.environ.get("DAY") or d
             else:
                 s.update(kick="", lines=[])
             scenes.append(s)
-        credit = "PHOTO · SANKIT  ·  @SANKITMAG" if mode == "own" else "PHOTO · " + (post.get("credit") or "보도용 사진") + "  ·  @SANKITMAG"
+        # 2026-12-04: 커먼즈 사진에 'PHOTO · SANKIT' 을 달아 내보낼 뻔했다.
+        # CC BY/BY-SA 는 저작자 표시가 의무다. 창고 색인에서 크레딧을 가져온다.
+        credit = _credit_for(ph, mode, post)
     else:
         card = os.path.join(d, "01.jpg")
         if not os.path.exists(card):
