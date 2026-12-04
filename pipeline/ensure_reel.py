@@ -67,13 +67,17 @@ def wrap(t, n=13):
 # 만들려다 8분 제한에 걸려 slot2·3 릴스가 며칠째 비었다(2026-12-03).
 # SLOT 이 있으면 그 슬롯 것만 만든다 — 게시되는 글의 릴스만 있으면 된다.
 only = os.environ.get("SLOT", "").strip()
+FORCE = os.environ.get("FORCE", "") == "1"
 made = 0
 failed = []
-for d in sorted(glob.glob(os.path.join(ROOT, "queue", day, "slot*"))):
+for d in sorted(glob.glob(os.path.join(ROOT, "queue", os.environ.get("DAY") or day, "slot*"))):
     if only and not d.endswith("slot" + only):
         continue
     pj = os.path.join(d, "post.json")
-    if not os.path.exists(pj) or os.path.exists(os.path.join(d, "posted.json")) or os.path.exists(os.path.join(d, "reel.mp4")):
+    # FORCE=1 이면 이미 발행한 글도 릴스를 만든다(밀린 릴스 복구용).
+    if not os.path.exists(pj) or os.path.exists(os.path.join(d, "reel.mp4")):
+        continue
+    if not FORCE and os.path.exists(os.path.join(d, "posted.json")):
         continue
     post = json.load(open(pj, encoding="utf-8"))
     if post.get("no_reel"):

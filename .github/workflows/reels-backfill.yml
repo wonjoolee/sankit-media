@@ -1,0 +1,50 @@
+name: reels-backfill
+# 밀린 릴스를 만든다. 11/29~12/04 사이 16건 중 9건이 없었다 —
+# reel.py 의 BLK NameError 가 조용히 넘어가고 있었다(2026-12-04 발견).
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: '며칠치를 거슬러 볼지'
+        default: '7'
+permissions:
+  contents: write
+concurrency:
+  group: sankit-publish        # 게시와 겹치지 않게
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: 환경
+        run: |
+          pip install -q pillow
+          PK=""
+          ls /usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc >/dev/null 2>&1 \
+            || PK="$PK fonts-noto-cjk fonts-noto-cjk-extra"
+          command -v ffmpeg >/dev/null 2>&1 || PK="$PK ffmpeg"
+          [ -n "$PK" ] && { sudo apt-get update -qq; sudo apt-get install -y -qq $PK; }
+          ls -l /usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc
+      - name: 밀린 릴스 만들기
+        timeout-minutes: 22
+        run: |
+          N="${{ inputs.days || '7' }}"
+          RC=0
+          for i in $(seq 0 $((N-1))); do
+            D=$(TZ=Asia/Seoul date -d "-$i day" +%F)
+            [ -d "queue/$D" ] || continue
+            echo "--- $D"
+            FORCE=1 DAY="$D" python pipeline/ensure_reel.py || RC=1
+          done
+          echo "총 릴스 $(ls queue/*/slot*/reel.mp4 2>/dev/null | wc -l)개"
+          exit $RC
+      - name: 커밋
+        if: always()
+        run: |
+          git add -A queue
+          git diff --cached --quiet && { echo "새 릴스 없음"; exit 0; }
+          bash pipeline/gitpush.sh "밀린 릴스 복구" queue
