@@ -1,0 +1,28 @@
+# 브랜드 프레스룸 목록
+
+**사진이 없다고 결론 내기 전에 여기부터 본다.** 대부분의 브랜드는 언론용 사진을
+조건과 함께 공개한다. 제품 페이지 이미지를 무단으로 가져오는 것과 프레스룸
+사진을 조건대로 쓰는 것은 전혀 다른 일이다.
+
+쓰는 법: 프레스룸에서 받되 **사용 조건·크레딧 문구가 적혀 있는 것만** 쓴다.
+조건이 안 적혀 있으면 프레스 담당 주소로 한 줄 물어본다(아래 47절 양식).
+받은 사진은 `assets/press/<브랜드>/` 에 넣고 `index.json` 에 조건을 적는다.
+
+| 브랜드 | 프레스룸 | 조건 | 확인일 |
+|---|---|---|---|
+| Mammut | pr.mammut.com/media (갤러리 6개, zip 직접 내려받기) | **미기재 — pr@mammut.com 에 문의 (2026-12-04 발송)** | 2026-12-04 |
+| Atomic | media@atomic.com 으로 배포 명단 등록됨 | 메일로 수령 | 2026-11-24 |
+| 고카프(메쎄이상) | 메일로 배포 | ⓒ 메쎄이상 / 사진 제공=메쎄이상(고카프 전시사무국) · 현수막 안 잘리면 재단·글자 가능 · 행사 후 유지 가능 | 2026-11-26 |
+| 스위스정부관광청 | 메일로 수령 (108장) | 수령 메일 참조 | 2026-11-27 |
+| Haglöfs | — | 메일로 수령 (5장) | — |
+| Head | — | 메일로 수령 (5장) | — |
+
+## 아직 안 본 곳 — 확인할 것
+Salomon · Arc'teryx · Black Diamond · Patagonia · Peak Performance · Salewa ·
+Dynafit · Pomoca · Ortovox · Scott · Elan · Fischer · Rossignol · Völkl ·
+Columbia · Fjällräven · Montbell · Goldwin ·
+자전거: Shimano · SRAM · Specialized · Trek · Canyon · Santa Cruz ·
+관광청: 일본정부관광국(JNTO) · 오스트리아 · 캐나다 · 뉴질랜드 · 노르웨이
+
+대부분 `press.<브랜드>.com`, `<브랜드>.com/press`, `pr.<브랜드>.com`,
+`media.<브랜드>.com` 중 하나에 있다. 없으면 푸터의 Press/Media/Newsroom 링크를 본다.
