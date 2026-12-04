@@ -18,8 +18,17 @@ UA = {'User-Agent': 'SANKIT-magazine/1.0 (+https://instagram.com/sankitmag; sank
 LIMIT = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else 120
 
 # 쓸 수 있는 라이선스만. NC(비상업)·ND(변경금지)는 카드에 글자를 얹으므로 쓰지 않는다.
-OK_LIC = re.compile(r'^(cc0|cc-by-(?:sa-)?[234](?:\.\d)?|public domain|pdm)', re.I)
-BAD    = re.compile(r'\b(nc|nd|noncommercial|nonderiv)\b', re.I)
+# 커먼즈는 'CC BY-SA 4.0' 처럼 공백으로 준다. 하이픈만 받던 정규식 때문에
+# CC BY 계열이 전부 버려지고 PD·CC0 만 남았다(2026-12-04 확인). 공백·하이픈 모두 받는다.
+def lic_ok(raw):
+    s = re.sub(r'[\s_-]+', ' ', (raw or '').strip().lower())
+    if re.search(r'\b(nc|nd|noncommercial|non commercial|noderivs|no derivatives)\b', s):
+        return False            # 비상업·변경금지는 카드에 글자를 얹으므로 쓸 수 없다
+    if re.match(r'^(cc0|public domain|pdm|pd( |$)|no restrictions)', s):
+        return True
+    return bool(re.match(r'^cc by( sa)? ?[1234](\.\d)?', s))
+
+OK_LIC = BAD = None             # 옛 이름을 쓰는 곳이 있으면 즉시 터지게 둔다
 
 QUERIES = [
     # 국내 산·스키장
@@ -70,7 +79,7 @@ def main():
             ii = (pg.get('imageinfo') or [{}])[0]
             meta = ii.get('extmetadata') or {}
             lic = (meta.get('LicenseShortName', {}).get('value') or '')
-            if not OK_LIC.match(lic.strip()) or BAD.search(lic):
+            if not lic_ok(lic):
                 continue
             if ii.get('width', 0) < 1200:
                 continue

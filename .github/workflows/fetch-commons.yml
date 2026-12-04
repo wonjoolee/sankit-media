@@ -39,5 +39,4 @@ jobs:
           git config user.email "sankitmag@gmail.com"
           git add -A assets/commons
           git diff --cached --quiet && { echo "새 사진 없음"; exit 0; }
-          git commit -q -m "커먼즈 사진 수집 ($(TZ=Asia/Seoul date +%F))"
-          PATHS=(assets/commons) MSG="커먼즈 사진" bash pipeline/gitpush.sh
+          bash pipeline/gitpush.sh "커먼즈 사진 수집" assets/commons
