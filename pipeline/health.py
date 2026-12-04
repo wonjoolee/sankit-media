@@ -4,7 +4,7 @@
 운영자가 물어봐야 문제가 드러나던 구조를 바꾼다. 이상이 있으면 ::error:: 를 찍고
 exit 1 한다 — GitHub 이 실행 실패로 표시하고 저장소 주인에게 메일을 보낸다.
 """
-import csv, glob, json, os, subprocess, sys
+import csv, glob, json, os, re, subprocess, sys
 from datetime import datetime, timedelta, timezone
 
 KST = timezone(timedelta(hours=9))
@@ -77,6 +77,28 @@ if os.path.exists('data/latest/mountain_weather.json'):
         (ok if age <= 24 else warn).append(f'산악예보 {age:.0f}시간 전 수집')
     except Exception as e:
         warn.append(f'산악예보 파일을 읽지 못했다: {e}')
+
+# 7) 사진 — 2026-12-04 마무트 기사를 사진 0장으로 내보냈다. 창고에는 639장이 있었다.
+dry, wet = [], []
+for sl in done:
+    html = ''
+    for h in glob.glob(f'{sl}/*.html'):
+        html += open(h, encoding='utf-8', errors='ignore').read()
+    has = bool(re.search(r'assets/(owner|press|library|commons)/', html)) or os.path.exists(f'{sl}/cover.jpg')
+    (wet if has else dry).append(os.path.basename(sl))
+if done and dry and not wet:
+    bad.append(f'오늘 낸 글 {len(dry)}건 전부 사진 0장 ({", ".join(dry)}) — '
+               'python3 pipeline/photos.py <낱말> 로 창고를 먼저 보라')
+elif dry:
+    warn.append(f'사진 없는 글 {len(dry)}건: {", ".join(dry)} (사진 있는 글 {len(wet)}건)')
+elif wet:
+    ok.append(f'오늘 낸 글 {len(wet)}건 모두 사진 있음')
+
+stock = 0
+for dd in ('assets/owner', 'assets/press', 'assets/library', 'assets/commons'):
+    for _r, _d, _f in os.walk(dd):
+        stock += sum(1 for f in _f if f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')))
+(warn if stock < 200 else ok).append(f'사진 창고 {stock}장')
 
 print(f'=== 산킷 자가점검 {now:%Y-%m-%d %H:%M} KST ===')
 for m in ok:   print(f'  ok    {m}')

@@ -1269,3 +1269,34 @@ research/press_contacts.csv 에 발송 기록 열이 없어 누구에게 보냈�
 이 원칙이 지금까지 브랜드와의 관계를 만들어 온 바탕이다.
 
 제품 사진을 못 구하면 47절대로 본 기사를 만들지 않고 뉴스 줄로 돌린다.
+
+## 47-2. 카드를 쓰기 전에 사진 창고를 검색한다 (2026-12-04)
+
+사진이 부족한 게 아니었다. 창고에 **639장**이 있는데 제작 과정에서 아무도
+들여다보지 않았다. 카드는 사람이 손으로 쓰기 때문에 그 단계에서 검색을
+빠뜨리면 잡아주는 장치가 없었다.
+
+```
+assets/commons                 279장   (CC BY·CC BY-SA·CC0·PD, 크레딧 확정)
+assets/owner                   137장
+assets/press/swiss-2027-01-ski 108장
+assets/library                  98장
+assets/press/{atomic,haglofs,head,gocaf}  17장
+```
+
+**제작 세션은 kit.html 을 쓰기 전에 반드시 이것을 돌린다.**
+
+```
+python3 pipeline/photos.py 설악산 눈
+python3 pipeline/photos.py --stock
+```
+
+경로와 **그대로 붙일 크레딧 문구**를 함께 낸다. 없으면 다음 순서(47-1)를 찍어 준다.
+
+자가점검(health.py)에 사진 항목을 넣었다 — 그날 낸 글이 전부 사진 0장이면
+BAD 로 터지고, 일부면 WARN 이 뜬다. 창고가 200장 미만이면 WARN.
+
+커먼즈 수집기(`fetch_commons.py`)는 만들어져 있었지만 **돌리는 워크플로가 없어
+0장이었다.** `fetch-commons.yml` 을 만들어 월·목에 돌린다. 라이선스 판정도
+틀려 있었다 — 커먼즈는 `CC BY-SA 4.0`(공백)으로 주는데 하이픈만 받아
+CC BY 계열이 전부 버려지고 있었다.
