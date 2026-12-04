@@ -68,6 +68,7 @@ def wrap(t, n=13):
 # SLOT 이 있으면 그 슬롯 것만 만든다 — 게시되는 글의 릴스만 있으면 된다.
 only = os.environ.get("SLOT", "").strip()
 made = 0
+failed = []
 for d in sorted(glob.glob(os.path.join(ROOT, "queue", day, "slot*"))):
     if only and not d.endswith("slot" + only):
         continue
@@ -102,7 +103,10 @@ for d in sorted(glob.glob(os.path.join(ROOT, "queue", day, "slot*"))):
     json.dump(cfg, open(cp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     r = subprocess.run([sys.executable, os.path.join(ROOT, "pipeline", "reel.py"), cp, os.path.join(d, "reel.mp4")])
     if r.returncode != 0 or not os.path.exists(os.path.join(d, "reel.mp4")):
-        print("reel failed", d)
+        # 2026-12-04: 여기서 조용히 넘어가 'created 0' 으로 보고되는 바람에
+        # reel.py 의 NameError(BLK) 를 엿새 동안 아무도 몰랐다. 크게 낸다.
+        print(f"::error::릴스를 만들지 못했다 — {os.path.basename(d)} (reel.py 종료코드 {r.returncode})")
+        failed.append(os.path.basename(d))
         continue
     if not post.get("reel_caption"):
         tags = " ".join(re.findall(r"#\S+", post.get("caption", ""))[:6])
@@ -111,3 +115,6 @@ for d in sorted(glob.glob(os.path.join(ROOT, "queue", day, "slot*"))):
     made += 1
     print("reel", d, mode, len(scenes), "scene(s)")
 print("created", made)
+if failed:
+    print(f"::error::릴스 실패 {len(failed)}건: {', '.join(failed)}")
+    sys.exit(1)

@@ -106,9 +106,9 @@ def text(fr, s, t):
     d.text((64, y0 + rise), s['kick'], font=fk, fill=(217, 164, 65, al))
     for j, l in enumerate(s['lines']):
         f = fb
-        while d.textlength(l, font=f) > W - 180: f = ImageFont.truetype(BLK, f.size - 4, index=1)
+        while d.textlength(l, font=f) > W - 180: f = _font(BLKS, f.size - 4, 1)
         d.text((64, y0 + 58 + j * 108 + rise), l, font=f, fill=(244, 242, 236, al))
-    _cr = cfg.get('credit', '@SANKITMAG'); d.text((64, 1530), _cr, font=(fm if _cr.isascii() else ImageFont.truetype(BLK, 26, index=1)), fill=(190, 192, 189, 255))
+    _cr = cfg.get('credit', '@SANKITMAG'); d.text((64, 1530), _cr, font=(fm if _cr.isascii() else _font(BLKS, 26, 1)), fill=(190, 192, 189, 255))
     fr.paste(lay, (0, 0), lay)
 
 
@@ -134,7 +134,7 @@ def frame(i, t):
 
 logo = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'logo.png')).convert('RGB').resize((600, 600), Image.LANCZOS)
 mk = Image.new('L', (600, 600), 0); ImageDraw.Draw(mk).ellipse((0, 0, 599, 599), fill=255)
-fk2 = ImageFont.truetype(BLK, 40, index=1)
+fk2 = _font(BLKS, 40, 1)
 
 
 def endf(t):
