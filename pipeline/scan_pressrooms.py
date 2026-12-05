@@ -34,12 +34,17 @@ BRANDS = {
 }
 PAT = ['https://press.{d}/', 'https://pr.{d}/', 'https://media.{d}/', 'https://newsroom.{d}/',
        'https://{d}/press', 'https://{d}/media', 'https://{d}/newsroom', 'https://{d}/press-room']
-# 사용 조건을 말하는 문구
-TERMS = re.compile(
+# 허락하는 문구와 금지하는 문구를 **구분해서** 본다.
+# 2026-12-05 첫 회차에서 'All rights reserved'·'Copyright ©' 를 조건 문구로 잡아
+# 8곳이 쓸 수 있는 것처럼 보고됐다. 그 둘은 허락이 아니라 그 반대다.
+GRANT = re.compile(
   r'(free (?:for|of charge for) editorial use|for editorial use(?: only)?|editorial use only'
-  r'|media use|press use|may be used free of charge|honorarfrei|zum (?:kostenlosen )?abdruck'
-  r'|credit[^.\n]{0,60}(?:required|must|please)|please credit|photo credit'
-  r'|copyright [^.\n]{0,50}|all rights reserved|download(?: images| photos)? for media)', re.I)
+  r'|licen[sc]e:?\s*media use|free for (?:press|media) use|may be used free of charge'
+  r'|honorarfrei|zum (?:kostenlosen )?abdruck frei|frei zur ver(?:ö|oe)ffentlichung'
+  r'|download(?: the)? images for media use|for (?:press|media) purposes only)', re.I)
+CREDIT = re.compile(r'((?:please |must |kindly )?credit[^.\n]{0,70}'
+                    r'|photo(?: credit| ?:)[^.\n]{0,50}|©\s*[A-Z][\w .&-]{2,40})')
+LOGIN  = re.compile(r'(sign ?in|log ?in|register|accreditation|apply for access|request access)', re.I)
 UA = {'User-Agent':'Mozilla/5.0 (compatible; SankitMagazineBot/1.0; +mailto:sankitmag@gmail.com)'}
 
 def fetch(u):
@@ -59,11 +64,18 @@ def scan(item):
         if code != 200 or len(body) < 800:
             continue
         txt = re.sub(r'<[^>]+>', ' ', body)
-        hits = [m.group(0).strip()[:110] for m in TERMS.finditer(txt)][:4]
+        grant  = [m.group(0).strip()[:110] for m in GRANT.finditer(txt)][:3]
+        credit = [m.group(0).strip()[:70] for m in CREDIT.finditer(txt)][:2]
+        login  = bool(LOGIN.search(txt))
         dl = bool(re.search(r'(download|\.zip|hi-?res|high.?resolution)', txt, re.I))
-        return name, {'url': final, '내려받기 보임': dl, '조건 문구': hits,
-                      '판정': ('조건 문구 있음 — 사람이 확인' if hits else
-                               '프레스룸은 있으나 조건 문구 없음 — 메일로 물어본다')}
+        if grant:
+            v = '허락 문구 있음 — 사람이 확인하고 pressrooms.md 로 옮긴다'
+        elif login:
+            v = '기자 등록(로그인)이 있다 — 등록하면 사진과 조건이 함께 열린다'
+        else:
+            v = '프레스룸은 있으나 허락 문구 없음 — 메일로 물어본다'
+        return name, {'url': final, '내려받기 보임': dl, '허락 문구': grant,
+                      '크레딧 표기 예': credit, '기자 등록 있음': login, '판정': v}
     return name, {'url': None, '판정': '프레스룸을 찾지 못함 — 사이트 푸터를 사람이 본다'}
 
 if __name__ == '__main__':
@@ -73,15 +85,20 @@ if __name__ == '__main__':
     with cf.ThreadPoolExecutor(max_workers=6) as ex:
         for name, res in ex.map(scan, items):
             out[name] = res
-            mark = '●' if res.get('조건 문구') else ('○' if res.get('url') else '·')
-            print(f"{mark} {name:<16}{res.get('url') or res['판정']}")
-            for h in res.get('조건 문구', []):
-                print(f"      “{h}”")
+            mark = ('●' if res.get('허락 문구') else
+                    '◍' if res.get('기자 등록 있음') else
+                    '○' if res.get('url') else '·')
+            print(f"{mark} {name:<16}{res.get('url') or ''}")
+            print(f"      {res['판정']}")
+            for h in res.get('허락 문구', []):
+                print(f"      허락: “{h}”")
     os.makedirs('research', exist_ok=True)
     p = 'research/pressroom_scan.json'
     old = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
     old.update(out)
     json.dump(old, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    ok = sum(1 for v in out.values() if v.get('조건 문구'))
+    ok = sum(1 for v in out.values() if v.get('허락 문구'))
+    reg = sum(1 for v in out.values() if v.get('기자 등록 있음') and not v.get('허락 문구'))
     found = sum(1 for v in out.values() if v.get('url'))
-    print(f"\n프레스룸 {found}곳 / {len(out)}곳 · 조건 문구까지 찾은 곳 {ok}곳")
+    print(f"\n프레스룸 {found}곳 / {len(out)}곳"
+          f" · 허락 문구 {ok}곳 · 기자 등록 가능 {reg}곳 · 물어볼 곳 {found-ok-reg}곳")
