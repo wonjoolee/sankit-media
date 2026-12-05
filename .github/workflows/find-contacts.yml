@@ -1,0 +1,24 @@
+name: find-contacts
+on:
+  workflow_dispatch:
+    inputs:
+      brands: { description: '브랜드 (비우면 전체)', default: '' }
+permissions: { contents: write }
+concurrency: { group: sankit-pressroom }
+jobs:
+  find:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: 연락처 긁기
+        timeout-minutes: 20
+        run: python3 pipeline/find_contacts.py ${{ inputs.brands }}
+      - name: 커밋
+        if: always()
+        run: |
+          git add -A research/contacts_found.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "바뀐 것 없음"; exit 0; }
+          bash pipeline/gitpush.sh "연락처 긁기" research
