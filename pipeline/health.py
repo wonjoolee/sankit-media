@@ -18,8 +18,13 @@ ready = [s for s in slots if os.path.exists(f'{s}/post.json')]
 done = [s for s in ready if os.path.exists(f'{s}/posted.json')]
 wd = today.weekday()
 want = 2 if wd >= 5 else 3
+# 새벽 제작은 05:23/06:23 에 돈다. 그 전에는 큐가 비어 있는 게 정상이다 —
+# 자정 직후마다 헛경보가 울리면 정작 진짜일 때 안 보게 된다(2026-12-06).
 if not ready:
-    bad.append(f'오늘({today}) 준비된 글이 하나도 없다 — 새벽 제작이 돌지 않았다')
+    if now.hour < 7:
+        ok.append(f'오늘({today}) 큐는 아직 빔 — 새벽 제작 전이라 정상')
+    else:
+        bad.append(f'오늘({today}) 준비된 글이 하나도 없다 — 새벽 제작이 돌지 않았다')
 elif not done:
     bad.append(f'오늘 발행 0건 (준비 {len(ready)}건) — 게시가 통째로 막혔다')
 elif len(done) < min(len(ready), want) and now.hour >= 22:
