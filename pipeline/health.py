@@ -86,6 +86,15 @@ for sl in done:
         html += open(h, encoding='utf-8', errors='ignore').read()
     has = bool(re.search(r'assets/(owner|press|library|commons)/', html)) or os.path.exists(f'{sl}/cover.jpg')
     (wet if has else dry).append(os.path.basename(sl))
+# 뉴스 카드(news_build 가 만드는 그날의 소식)는 글자 카드가 제 모습이라 사진을 요구하지 않는다.
+def _is_news(sl):
+    try:
+        c = json.load(open(f'{sl}/post.json', encoding='utf-8')).get('caption') or ''
+    except Exception:
+        return False
+    return c.lstrip().startswith('산킷 뉴스') or os.path.exists(f'{sl}/news.json')
+
+dry = [d for d in dry if not _is_news(f'queue/{today}/{d}')]
 if done and dry and not wet:
     bad.append(f'오늘 낸 글 {len(dry)}건 전부 사진 0장 ({", ".join(dry)}) — '
                'python3 pipeline/photos.py <낱말> 로 창고를 먼저 보라')
