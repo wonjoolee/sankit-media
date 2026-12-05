@@ -94,6 +94,14 @@ jobs:
             git add queue
             git commit -m "story images $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 15
           fi
+      - name: 캡션·제목 점검 (경고만, 막지 않음)
+        continue-on-error: true
+        timeout-minutes: 2
+        run: |
+          D=$(TZ=Asia/Seoul date +%F)
+          for s in queue/$D/slot*; do
+            [ -d "$s" ] && python3 pipeline/post_check.py "$s"
+          done
       - name: Publish queued post
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
