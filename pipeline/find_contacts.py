@@ -19,7 +19,8 @@ GOOD = re.compile(r'^(press|media|pr|presse|communication|comms|newsroom|publicr
                   r'press-?office|medien|prensa|ufficiostampa)[._-]?', re.I)
 # 보내면 안 되는 것
 JUNK = re.compile(r'(noreply|no-reply|donotreply|example\.|sentry|wixpress|@2x|\.png|\.jpg|'
-                  r'\.svg|\.webp|\.gif|@sentry|placeholder|yourname|email@)', re.I)
+                  r'\.svg|\.webp|\.gif|@sentry|placeholder|yourname|email@|'
+                  r'\.min\.js|\.js$|first\.last|u003e|alpinejs)', re.I)
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; SankitMagazineBot/1.0; +mailto:sankitmag@gmail.com)'}
 PATHS = ['', '/press', '/media', '/newsroom', '/contact', '/contact-us', '/about/contact',
          '/press-contact', '/media-contact', '/impressum', '/company/contact']
