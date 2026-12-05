@@ -1,0 +1,30 @@
+name: scan-pressrooms
+# 브랜드 프레스룸을 찾아 사용 조건 문구를 뽑는다. 로컬은 프록시에 막혀 러너에서 돈다.
+# 자동으로 '쓸 수 있다'고 판정하지 않는다 — 문구를 찾아 줄 뿐이고 판단은 사람이 한다.
+on:
+  workflow_dispatch:
+    inputs:
+      brands:
+        description: '브랜드 이름 (비우면 전체)'
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: sankit-pressroom
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: 훑기
+        timeout-minutes: 15
+        run: python3 pipeline/scan_pressrooms.py ${{ inputs.brands }}
+      - name: 커밋
+        if: always()
+        run: |
+          git add -A research/pressroom_scan.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "바뀐 것 없음"; exit 0; }
+          bash pipeline/gitpush.sh "프레스룸 훑기" research
