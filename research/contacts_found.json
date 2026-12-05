@@ -1,0 +1,224 @@
+{
+ "atomic": [
+  {
+   "주소": "info@atomic.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "salewa": [
+  {
+   "주소": "privacy@oberalp.com",
+   "프레스 가능성": "높음"
+  },
+  {
+   "주소": "alptrainer2@salewa.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "help@salewa.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "info@oberalp.it",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "john@doe.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "office@stubai.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "support_int@salewa.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "scott": [
+  {
+   "주소": "berangere.blanc@scott-sports.fr",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "harriet.ward@scott-sports.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "julian.oswald@scott-sports.de",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "mael.chapeau@scott-sports.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "elan": [
+  {
+   "주소": "info@elan.si",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "shop@elansports.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "rossignol": [
+  {
+   "주소": "info@xsalto.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "kaestle": [
+  {
+   "주소": "julian.halder@kaestle.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "u003ejulian.halder@kaestle.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "grivel": [
+  {
+   "주소": "alpinejs-persist@3.14.9.min.js",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "alpinejs-resize@3.14.9.min.js",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "alpinejs@3.14.9.min.js",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "motion@12.23.12.min.js",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "phosphor-icons.regular@2.1.1.css",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "shop@grivel.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "swiper@11.2.10.min.css",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "swiper@11.2.10.min.js",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "mammut": [
+  {
+   "주소": "pr@mammut.com",
+   "프레스 가능성": "높음"
+  },
+  {
+   "주소": "mammut@crystal-communications.de",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "patagonia": [
+  {
+   "주소": "customerservice.europe@patagonia.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "fjallraven": [
+  {
+   "주소": "press@fjallraven.com",
+   "프레스 가능성": "높음"
+  }
+ ],
+ "specialized": [
+  {
+   "주소": "first.last@specialized.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "austria": [
+  {
+   "주소": "sigrid.pichler@austria.info",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "fischer": [
+  {
+   "주소": "christoph.marschall@fischersports.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "info@fischersports.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "mf@dasistweb.de",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "k2": [
+  {
+   "주소": "info@elevate-oc.eu",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "online.customerservice@elevate-oc.eu",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "norrona": [
+  {
+   "주소": "atyourservice@norrona.no",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "support@norrona.no",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "montbell": [
+  {
+   "주소": "prd@montbell.com",
+   "프레스 가능성": "높음"
+  },
+  {
+   "주소": "propurchase@montbell.com",
+   "프레스 가능성": "높음"
+  },
+  {
+   "주소": "cc@montbell.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "club@montbell.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "cs-mba@montbell.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "cs-mbs@montbell.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "hiring-mbs@montbell.com",
+   "프레스 가능성": "보통"
+  },
+  {
+   "주소": "hiring@montbell.com",
+   "프레스 가능성": "보통"
+  }
+ ],
+ "canyon": [
+  {
+   "주소": "crew@canyon.com",
+   "프레스 가능성": "보통"
+  }
+ ]
+}
