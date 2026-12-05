@@ -16,6 +16,9 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-24.04
+    # 단계 시간 제한은 단계만 막는다. 작업 자체가 물리면 기본 360분을 기다리고
+    # 그동안 다음 회차가 concurrency 에 막혀 산악예보가 하루 비게 된다(§43).
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
