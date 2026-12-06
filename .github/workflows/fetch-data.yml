@@ -45,7 +45,7 @@ jobs:
         run: |
           bash pipeline/gitpush.sh "news feed $(TZ=Asia/Seoul date +%F-%H%M)" research
       - name: Fetch (공공데이터)
-        timeout-minutes: 14
+        timeout-minutes: 18
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           KMA_KEY: ${{ secrets.KMA_KEY }}

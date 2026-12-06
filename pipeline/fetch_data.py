@@ -185,33 +185,41 @@ def mountain_weather():
     # 동시에 던지고 타임아웃·재시도를 줄인다. 한 지점이 죽어도 전체는 돈다.
     import concurrent.futures as _cf
 
-    def _one(item):
+    def _one(item, tmo=9, tries=2):
         n, name = item
         u = (f"https://apihub.kma.go.kr/api/typ08/getMountainWeather?mountainNum={n}"
              f"&base_date={bd}&base_time={bt}&authKey={kk}")
         err = "?"
-        # 2026-12-06: 동시 4개 + 25초 + 3회로 늘렸더니 응답 없는 지점에 오래 붙잡혀
-        # 14분 제한에 걸렸다. 반대로 간다 — 빨리 포기하고 병렬을 늘린다.
-        # 최악의 경우 114 × 2회 × 9초 / 12 = 약 3분.
-        for _ in range(2):
+        for _ in range(tries):
             try:
-                raw = urllib.request.urlopen(u, timeout=9).read()
+                raw = urllib.request.urlopen(u, timeout=tmo).read()
                 try:
                     return n, name, json.loads(raw)
                 except Exception:
                     return n, name, ("BAD", raw[:80].decode("utf-8", "ignore"))
             except Exception as e:
                 err = f"{type(e).__name__}: {str(e)[:60]}"
-                time.sleep(1)
+                time.sleep(0.5)
         return n, name, ("ERR", err)
 
     out = []
     # 2026-12-06: 114곳 중 32곳만 들어오는데 조용히 넘어가고 있었다(§39 세 번째).
     # 설악산·한라산·북한산 등 사람들이 실제로 묻는 산이 전부 빠져 있었다.
-    # 왜 빠졌는지 이유별로 센다.
+    # 기상청 쪽이 지점마다 응답 속도가 크게 다르다 — 9초로는 52곳이 못 들어오고,
+    # 전부 25초로 주면 14분 제한에 걸린다. 그래서 두 번에 나눈다.
+    #   1차: 동시 12개 · 9초 — 빠른 지점을 쓸어 담는다
+    #   2차: 1차에서 못 받은 것만 · 동시 16개 · 30초 — 느린 지점을 건진다
     why = {}
     with _cf.ThreadPoolExecutor(max_workers=12) as _ex:
         _res = list(_ex.map(_one, MTN.items()))
+    slow = [(n, name) for n, name, d in _res if isinstance(d, tuple)]
+    if slow:
+        print(f"1차 {len(_res)-len(slow)}곳 · 느린 지점 {len(slow)}곳 다시 시도")
+        with _cf.ThreadPoolExecutor(max_workers=16) as _ex:
+            _again = list(_ex.map(lambda it: _one(it, tmo=30, tries=2), slow))
+        got = {n: (n, nm, d) for n, nm, d in _again if not isinstance(d, tuple)}
+        _res = [got.get(n, (n, nm, d)) for n, nm, d in _res]
+
     for n, name, d in _res:
         if isinstance(d, tuple):
             why[d[0] + " " + d[1][:40]] = why.get(d[0] + " " + d[1][:40], 0) + 1
