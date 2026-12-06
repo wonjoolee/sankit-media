@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP',sans-serif;padding:40px;display:flex;flex-wrap:wrap;gap:40px;width:3600px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px;z-index:3}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px;z-index:3}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-1.5px;line-height:1.22}
+.body{position:absolute;font-size:36px;line-height:1.6;font-weight:500;letter-spacing:-.8px}
+.body b{font-weight:900}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.dark{background:#141615;color:#F4F2EC}
+.dark .foot{border-color:#F4F2EC;color:#9a9f9c}
+.dark .kick{color:#d9a441}
+/* 사진: 원본 비율 그대로, 위에 아무것도 얹지 않음 */
+.photo{position:absolute;display:block}
+.cred{position:absolute;font-size:15px;letter-spacing:2px;color:#8b8f8c}
+.ring{position:absolute;border:4px solid #141615;border-radius:50%;overflow:hidden;background:#F4F2EC}
+.tick{position:absolute;height:3px;background:#141615}
+.dark .tick{background:#F4F2EC}
+.call{position:absolute;font-size:20px;letter-spacing:2px;line-height:1.5}
+.spec{position:absolute;left:660px;right:56px}
+.spec div{border-top:2px solid #3a3d3b;padding:18px 0 20px}
+.spec small{display:block;font-size:17px;letter-spacing:3px;color:#9a9f9c}
+.spec b{display:block;font-family:'Noto Sans CJK KR',sans-serif;font-size:50px;font-weight:900;letter-spacing:-1px;line-height:1.15;margin-top:4px}
+.spec b span{font-size:24px;font-weight:500;margin-left:6px;letter-spacing:0}
+
+/* ===== 표지(01) 새 형식 (2026-11-11): 사진 한 장 + 한국어 두 줄. 키커·KIT 번호·푸터 없음 ===== */
+.cover{background:#141615;color:#F4F2EC}
+.cover .bg{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;display:block}          /* 운영자·공공누리 사진만(자르기 허용) */
+.cover .grad{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(20,22,21,0) 0%,rgba(20,22,21,.55) 45%,rgba(20,22,21,.92) 100%)}
+.cover .press{position:absolute;left:0;top:0;width:1080px;height:860px;display:flex;align-items:center;justify-content:center;background:#141615}
+.cover .press img{max-width:1080px;max-height:860px;display:block}                                            /* 프레스 사진: 원본 비율, 위에 아무것도 얹지 않음 */
+.cover .wm{color:#F4F2EC;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cover .h2l{position:absolute;left:64px;right:64px;bottom:150px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px;color:#F4F2EC;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cover .lab{position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)}
+.cover .cred{left:auto;right:64px;bottom:84px;top:auto;color:rgba(244,242,236,.6)}
+.cover .sub{position:absolute;left:64px;right:64px;bottom:128px;font-size:34px;font-weight:800;color:#F2C94C;letter-spacing:-.5px}
+.cover .sub ~ .h2l,.cover .h2l.withsub{bottom:192px}
+.cover .shade{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(20,22,21,.55),rgba(20,22,21,0))}
+</style>
+<style>
+.tbl{position:absolute;left:56px;right:56px;font-size:32px}
+.tbl .r{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #3a3d3b;padding:16px 0}
+.tbl .r b{font-weight:900;font-size:40px}
+.tbl .r span{color:#9a9f9c;font-size:26px}
+.card:not(.dark) .tbl .r{border-color:#141615}
+.card:not(.dark) .tbl .r span{color:#666}
+</style></head><body>
+
+<div class="card cover" id="s1">
+  <div class="press"><img src="../../../assets/commons/설악산_seoraksan_national_park_panorama_3.jpg"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="sub">산악예보 · 전국 정상부 32곳 · 12.06 11시</div>
+  <div class="h2l withsub">12월 6일, 정상이 영하인 산은<br>한 곳도 없었다</div>
+  <div class="lab">KIT 087</div>
+  <div class="cred">PHOTO · kallerna · CC BY-SA 4.0 · Wikimedia Commons</div>
+</div>
+
+<div class="card dark" id="s2">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 087 · 02/05</div>
+  <div class="kick" style="top:200px">전국 산 정상 32곳을 모두 세어 봤습니다</div>
+  <div class="head" style="top:246px;right:56px;font-size:74px">낮에 영하인 산<br>0곳</div>
+  <div class="tbl" style="top:520px">
+    <div class="r"><b>정상 최고기온 평균</b><span>13.9℃</span></div>
+    <div class="r"><b>가장 따뜻한 정상</b><span>월출산 749m · 19℃</span></div>
+    <div class="r"><b>가장 추운 정상</b><span>청옥산 1256m · 7℃</span></div>
+    <div class="r"><b>강수확률 평균</b><span>64%</span></div>
+  </div>
+  <div class="body" style="left:56px;right:56px;top:1010px;font-size:31px">
+    1,256m 정상이 7℃입니다. 지금 산에 내리는 것은 <b>눈이 아니라 비</b>입니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 087</span><span>기상청 산악예보</span></div>
+</div>
+
+<div class="card" id="s3">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 087 · 03/05</div>
+  <div class="kick" style="top:200px">그나마 추운 곳 · 12.06 정상 최고기온</div>
+  <div class="head" style="top:246px;right:56px;font-size:60px">강원 내륙 고갯마루가<br>가장 낫습니다</div>
+  <div class="tbl" style="top:470px">
+    <div class="r"><b>청옥산 정상</b><span>1,256m · 7℃</span></div>
+    <div class="r"><b>고사리재</b><span>700m · 7℃</span></div>
+    <div class="r"><b>삽당령</b><span>680m · 8℃</span></div>
+    <div class="r"><b>어평재</b><span>940m · 8℃</span></div>
+    <div class="r"><b>진부령</b><span>520m · 9℃</span></div>
+  </div>
+  <div class="call" style="left:56px;right:56px;top:1000px;font-size:30px;line-height:1.55">
+    남쪽은 더합니다 — <b>월출산·두륜산·선운산 정상이 19℃</b>입니다.
+    12월 초 남도 산행은 사실상 가을 복장입니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 087</span><span>기상청 산악예보 12.06 11시</span></div>
+</div>
+
+<div class="card dark" id="s4">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 087 · 04/05</div>
+  <div class="kick" style="top:200px">언제 꺾이나</div>
+  <div class="head" style="top:246px;right:56px;font-size:70px">목요일<br>12월 10일</div>
+  <div class="tbl" style="top:500px">
+    <div class="r"><b>12.06 일</b><span>정상 평균 13.9℃</span></div>
+    <div class="r"><b>12.07 월</b><span>13.1℃</span></div>
+    <div class="r"><b>12.08 화</b><span>11.4℃</span></div>
+    <div class="r"><b>12.09 수</b><span>7.2℃</span></div>
+    <div class="r"><b>12.10 목</b><span>3.9℃ · 영하인 산 2곳</span></div>
+  </div>
+  <div class="body" style="left:56px;right:56px;top:1030px;font-size:30px">
+    나흘에 걸쳐 10도가 내려갑니다. <b>영하로 내려가는 산이 처음 생기는 날이 목요일</b>입니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 087</span><span>기상청 산악예보</span></div>
+</div>
+
+<div class="card" id="s5">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 087 · 05/05</div>
+  <div class="kick" style="top:200px">이번 주에 산에 가신다면</div>
+  <div class="head" style="top:246px;right:56px;font-size:62px">아이젠 말고<br>방수입니다</div>
+  <div class="body" style="left:56px;right:56px;top:450px;font-size:34px">
+    이번 주 내내 <b>강수확률이 60% 안팎</b>이고, 정상 기온이 영상이라
+    그 비는 산에서도 비로 내립니다. 젖은 바위와 낙엽이 미끄럽습니다.<br><br>
+    <b>스키를 기다리신다면 목요일 이후를 보십시오.</b> 그 전에는 제설도 어렵습니다.
+    기온이 영상이면 인공설을 만들 수 없습니다.
+  </div>
+  <div class="call" style="left:56px;right:56px;top:1000px;font-size:31px;line-height:1.55;font-weight:700">
+    산킷 한 줄 — 12월 첫 주에 아이젠을 챙기는 습관이 올해는 틀렸습니다.
+    <b>필요한 건 방수 재킷과 여벌 양말</b>입니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 087</span><span>sankitmag</span></div>
+</div>
+
+</body></html>
