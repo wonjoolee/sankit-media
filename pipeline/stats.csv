@@ -30,8 +30,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-08,slot1,carousel,"KIT 029 · SEORAKSAN, SNOW IN THE FORECAS",news,,,number,,,,,,07:29
 2026-11-08,slot1,reel,"KIT 029 · SEORAKSAN, SNOW IN THE FORECAS",news,,,number,,,,,,07:29
 2026-11-08,slot2,carousel,KIT 032 · SAUNA,owner,,,question,,,,,,11:01
-2026-11-08,slot2,reel,KIT 032 · SAUNA,owner,,,question,1,0,,,,11:01
-2026-11-08,slot3,carousel,KIT 031 · THE SHRINKING KOREAN SKI SEASO,news,,,number,2,0,,,,20:59
+2026-11-08,slot2,reel,KIT 032 · SAUNA,owner,,,question,,,,,,11:01
+2026-11-08,slot3,carousel,KIT 031 · THE SHRINKING KOREAN SKI SEASO,news,,,number,,,,,,20:59
 2026-11-08,slot3,reel,KIT 031 · THE SHRINKING KOREAN SKI SEASO,news,,,number,2,0,,,,20:59
 2026-11-09,slot1,carousel,KIT 033 · GARMIN FĒNIX 9,product,narrow,,question,3,0,,,,07:29
 2026-11-09,slot1,reel,KIT 033 · GARMIN FĒNIX 9,product,narrow,,question,2,0,,,,07:29
@@ -144,3 +144,5 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-05,slot1,reel,산킷 뉴스 12월 5일 토요일 ⛰️,,broad,E,,2,0,,,,08:00
 2026-12-05,slot4,carousel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,5,0,,,,09:59
 2026-12-05,slot4,reel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,7,0,,,,09:59
+2026-12-06,slot1,carousel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,3,0,,,,07:59
+2026-12-06,slot1,reel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,2,0,,,,07:59
