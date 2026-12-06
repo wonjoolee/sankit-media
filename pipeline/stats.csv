@@ -140,11 +140,11 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-04,slot1,reel,산킷 뉴스 12월 4일 금요일 ⛰️,,broad,E,,7,0,,,,08:00
 2026-12-04,slot2,carousel,"마무트 전자식 눈사태 에어백 배낭, 미국 1,499달러 (KIT 084)",product,narrow,A,number,,,,,,12:10
 2026-12-04,slot3,carousel,"주말 정상 날씨 #4 — 일요일 아침, 산 113곳 모두 영상 (KIT ",weekly,broad,E,number,43,0,,,,21:00
-2026-12-05,slot1,carousel,산킷 뉴스 12월 5일 토요일 ⛰️,,broad,E,,9,0,,,,08:00
+2026-12-05,slot1,carousel,산킷 뉴스 12월 5일 토요일 ⛰️,,broad,E,,10,0,,,,08:00
 2026-12-05,slot1,reel,산킷 뉴스 12월 5일 토요일 ⛰️,,broad,E,,2,0,,,,08:00
-2026-12-05,slot4,carousel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,6,0,,,,09:59
-2026-12-05,slot4,reel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,8,0,,,,09:59
+2026-12-05,slot4,carousel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,7,0,,,,09:59
+2026-12-05,slot4,reel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,9,0,,,,09:59
 2026-12-06,slot1,carousel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,10,0,,,,07:59
-2026-12-06,slot1,reel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,5,0,,,,07:59
-2026-12-06,slot5,carousel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,0,0,,,,17:59
-2026-12-06,slot5,reel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,0,0,,,,17:59
+2026-12-06,slot1,reel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,6,0,,,,07:59
+2026-12-06,slot5,carousel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,10,0,,,,17:59
+2026-12-06,slot5,reel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,11,0,,,,17:59
