@@ -26,7 +26,11 @@ if not ready:
     else:
         bad.append(f'오늘({today}) 준비된 글이 하나도 없다 — 새벽 제작이 돌지 않았다')
 elif not done:
-    bad.append(f'오늘 발행 0건 (준비 {len(ready)}건) — 게시가 통째로 막혔다')
+    # 첫 게시는 08:00. 그 전에 0건인 것은 정상이다(2026-12-07, 01:22 에 헛경보).
+    if now.hour < 9:
+        ok.append(f'오늘 준비 {len(ready)}건 · 첫 게시(08:00) 전이라 발행 0건은 정상')
+    else:
+        bad.append(f'오늘 발행 0건 (준비 {len(ready)}건) — 게시가 통째로 막혔다')
 elif len(done) < min(len(ready), want) and now.hour >= 22:
     warn.append(f'오늘 발행 {len(done)}/{len(ready)}건 — {want}건이 목표다')
 else:
