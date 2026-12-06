@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP',sans-serif;padding:40px;display:flex;flex-wrap:wrap;gap:40px;width:3600px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px;z-index:3}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px;z-index:3}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-1.5px;line-height:1.22}
+.body{position:absolute;font-size:36px;line-height:1.6;font-weight:500;letter-spacing:-.8px}
+.body b{font-weight:900}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.dark{background:#141615;color:#F4F2EC}
+.dark .foot{border-color:#F4F2EC;color:#9a9f9c}
+.dark .kick{color:#d9a441}
+/* 사진: 원본 비율 그대로, 위에 아무것도 얹지 않음 */
+.photo{position:absolute;display:block}
+.cred{position:absolute;font-size:15px;letter-spacing:2px;color:#8b8f8c}
+.ring{position:absolute;border:4px solid #141615;border-radius:50%;overflow:hidden;background:#F4F2EC}
+.tick{position:absolute;height:3px;background:#141615}
+.dark .tick{background:#F4F2EC}
+.call{position:absolute;font-size:20px;letter-spacing:2px;line-height:1.5}
+.spec{position:absolute;left:660px;right:56px}
+.spec div{border-top:2px solid #3a3d3b;padding:18px 0 20px}
+.spec small{display:block;font-size:17px;letter-spacing:3px;color:#9a9f9c}
+.spec b{display:block;font-family:'Noto Sans CJK KR',sans-serif;font-size:50px;font-weight:900;letter-spacing:-1px;line-height:1.15;margin-top:4px}
+.spec b span{font-size:24px;font-weight:500;margin-left:6px;letter-spacing:0}
+
+/* ===== 표지(01) 새 형식 (2026-11-11): 사진 한 장 + 한국어 두 줄. 키커·KIT 번호·푸터 없음 ===== */
+.cover{background:#141615;color:#F4F2EC}
+.cover .bg{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;display:block}          /* 운영자·공공누리 사진만(자르기 허용) */
+.cover .grad{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(20,22,21,0) 0%,rgba(20,22,21,.55) 45%,rgba(20,22,21,.92) 100%)}
+.cover .press{position:absolute;left:0;top:0;width:1080px;height:860px;display:flex;align-items:center;justify-content:center;background:#141615}
+.cover .press img{max-width:1080px;max-height:860px;display:block}                                            /* 프레스 사진: 원본 비율, 위에 아무것도 얹지 않음 */
+.cover .wm{color:#F4F2EC;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cover .h2l{position:absolute;left:64px;right:64px;bottom:150px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px;color:#F4F2EC;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cover .lab{position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)}
+.cover .cred{left:auto;right:64px;bottom:84px;top:auto;color:rgba(244,242,236,.6)}
+.cover .sub{position:absolute;left:64px;right:64px;bottom:128px;font-size:34px;font-weight:800;color:#F2C94C;letter-spacing:-.5px}
+.cover .sub ~ .h2l,.cover .h2l.withsub{bottom:192px}
+.cover .shade{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(20,22,21,.55),rgba(20,22,21,0))}
+</style>
+<style>
+.tbl{position:absolute;left:56px;right:56px;font-size:32px}
+.tbl .r{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #3a3d3b;padding:16px 0}
+.tbl .r b{font-weight:900;font-size:40px}
+.tbl .r span{color:#9a9f9c;font-size:26px}
+.card:not(.dark) .tbl .r{border-color:#141615}
+.card:not(.dark) .tbl .r span{color:#666}
+</style></head><body>
+
+<div class="card cover" id="s1">
+  <div class="press"><img src="../../../assets/commons/알펜시아_alpensia.jpg"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="sub">글로벌 업계 · 2026년 3분기 실적</div>
+  <div class="h2l withsub">세계 아웃도어는<br>지금 호황이다</div>
+  <div class="lab">KIT 089</div>
+  <div class="cred">PHOTO · Albert Lee1 · CC BY-SA 4.0 · Wikimedia Commons</div>
+</div>
+
+<div class="card dark" id="s2">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 089 · 02/06</div>
+  <div class="kick" style="top:200px">아머스포츠 · 7~9월 · 뉴욕증시 공시</div>
+  <div class="head" style="top:244px;right:56px;font-size:70px">매출 24% 증가<br>전 지역·전 부문</div>
+  <div class="tbl" style="top:500px">
+    <div class="r"><b>그룹 매출</b><span>21억 6,900만 달러 · +24%</span></div>
+    <div class="r"><b>아크테릭스 부문</b><span>8억 6,100만 달러 · +26%</span></div>
+    <div class="r"><b>살로몬 부문</b><span>9억 1,700만 달러 · +27%</span></div>
+    <div class="r"><b>직접판매(D2C)</b><span>+36%</span></div>
+  </div>
+  <div class="body" style="left:56px;right:56px;top:1020px;font-size:30px">
+    아머스포츠는 <b>살로몬·아크테릭스·윌슨·아토믹</b>을 가진 회사입니다.
+    연간 전망도 올려 잡았습니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 089</span><span>Amer Sports 3Q26 공시</span></div>
+</div>
+
+<div class="card" id="s3">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 089 · 03/06</div>
+  <div class="kick" style="top:200px">그런데 전부가 그런 건 아닙니다</div>
+  <div class="head" style="top:244px;right:56px;font-size:58px">같은 분기,<br>같은 시장, 다른 결과</div>
+  <div class="tbl" style="top:440px">
+    <div class="r"><b>살로몬 부문</b><span>+27%</span></div>
+    <div class="r"><b>아크테릭스 부문</b><span>+26%</span></div>
+    <div class="r"><b>노스페이스</b><span>+4%</span></div>
+    <div class="r"><b>컬럼비아 (그룹)</b><span>+2%</span></div>
+    <div class="r"><b>마운틴하드웨어</b><span>-17%</span></div>
+  </div>
+  <div class="call" style="left:56px;right:56px;top:1010px;font-size:29px;line-height:1.55">
+    컬럼비아는 안에서도 갈렸습니다 — <b>미국 -1%, 해외 +9%</b>.
+    파는 곳이 어디냐가 결과를 갈랐습니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 089</span><span>각 사 2026년 3분기 공시</span></div>
+</div>
+
+<div class="card dark" id="s4">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 089 · 04/06</div>
+  <div class="kick" style="top:200px">숫자가 말하는 것</div>
+  <div class="head" style="top:244px;right:56px;font-size:62px">시장이 큰 게 아니라<br>한쪽으로 몰립니다</div>
+  <div class="body" style="left:56px;right:56px;top:450px;font-size:33px">
+    20%대로 뛴 곳은 <b>값이 비싸고 기술을 앞세운 브랜드</b>입니다.
+    보합이거나 뒤로 간 곳은 <b>대중가격대</b>입니다. 같은 분기, 같은 소비자인데
+    결과가 반대입니다.<br><br>
+    가른 것은 <b>직접판매</b>로 보입니다. 아머스포츠는 살로몬 부문
+    직접판매가 <b>48%</b> 늘었습니다. 매장과 온라인을 직접 쥔 쪽이
+    가격도 재고도 쥐고 있습니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 089</span><span>Amer Sports 3Q26 공시</span></div>
+</div>
+
+<div class="card" id="s5">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 089 · 05/06</div>
+  <div class="kick" style="top:200px">그럼 한국은</div>
+  <div class="head" style="top:244px;right:56px;font-size:58px">숫자를 싣지<br>않았습니다</div>
+  <div class="body" style="left:56px;right:56px;top:430px;font-size:32px">
+    국내 아웃도어 상위 브랜드의 11월 매출이 크게 줄었다는 표가 돌고 있습니다.
+    저희도 봤습니다.<br><br>
+    <b>그런데 원 출처를 찾지 못했습니다.</b> 어느 매체가 언제 집계한 것인지,
+    매출이 소매가 기준인지 출고가 기준인지 확인되지 않습니다.
+    확인 못 한 숫자는 싣지 않습니다.<br><br>
+    출처가 확인되면 위의 글로벌 숫자와 나란히 놓고 다시 쓰겠습니다.
+    <b>그때가 진짜 기사입니다</b> — 같은 브랜드가 한국에서만 반대로 간다면
+    그건 날씨 탓이 아닙니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 089</span><span>sankitmag</span></div>
+</div>
+
+<div class="card dark" id="s6">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 089 · 06/06</div>
+  <div class="kick" style="top:200px">읽는 법</div>
+  <div class="head" style="top:244px;right:56px;font-size:60px">분기가 다르면<br>비교가 아닙니다</div>
+  <div class="body" style="left:56px;right:56px;top:450px;font-size:31px">
+    위 숫자는 모두 <b>2026년 7~9월</b>입니다. 노스페이스를 가진 VF는 회계연도가
+    달라 9월 26일 마감 분기를 썼습니다. 컬럼비아는 9월 30일 마감입니다.<br><br>
+    기사에서 "글로벌 몇 % 성장"을 볼 때 <b>어느 기간인지</b> 먼저 보십시오.
+    회사마다 분기 끝나는 날이 다릅니다.
+  </div>
+  <div class="call" style="left:56px;right:56px;top:1010px;font-size:30px;line-height:1.55;font-weight:700">
+    산킷 한 줄 — 숫자는 출처와 기간이 붙어야 숫자입니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 089</span><span>sankitmag</span></div>
+</div>
+
+</body></html>
