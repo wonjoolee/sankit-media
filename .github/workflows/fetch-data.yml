@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-24.04
     # 단계 시간 제한은 단계만 막는다. 작업 자체가 물리면 기본 360분을 기다리고
     # 그동안 다음 회차가 concurrency 에 막혀 산악예보가 하루 비게 된다(§43).
-    timeout-minutes: 25
+    timeout-minutes: 32
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,7 +45,7 @@ jobs:
         run: |
           bash pipeline/gitpush.sh "news feed $(TZ=Asia/Seoul date +%F-%H%M)" research
       - name: Fetch (공공데이터)
-        timeout-minutes: 18
+        timeout-minutes: 22
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           KMA_KEY: ${{ secrets.KMA_KEY }}
