@@ -1,7 +1,7 @@
 # 사용: python3 pipeline/to_jpg.py <폴더>  — 0N.png → 0N.jpg 변환 후 png 삭제 + 미리보기 sheet.jpg
 import sys,glob,os
 from PIL import Image
-d=sys.argv[1];fs=sorted(glob.glob(os.path.join(d,'0[1-5].png')))
+d=sys.argv[1];fs=sorted(glob.glob(os.path.join(d,'[0-9][0-9].png')))   # 2026-12-06: 01~05 고정이라 6장째가 사라졌다
 ims=[]
 for f in fs:
     im=Image.open(f).convert('RGB');im.save(f[:-4]+'.jpg',quality=92);os.remove(f);ims.append(im)

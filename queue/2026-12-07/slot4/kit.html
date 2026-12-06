@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP',sans-serif;padding:40px;display:flex;flex-wrap:wrap;gap:40px;width:3600px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px;z-index:3}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px;z-index:3}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-1.5px;line-height:1.22}
+.body{position:absolute;font-size:36px;line-height:1.6;font-weight:500;letter-spacing:-.8px}
+.body b{font-weight:900}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.dark{background:#141615;color:#F4F2EC}
+.dark .foot{border-color:#F4F2EC;color:#9a9f9c}
+.dark .kick{color:#d9a441}
+/* 사진: 원본 비율 그대로, 위에 아무것도 얹지 않음 */
+.photo{position:absolute;display:block}
+.cred{position:absolute;font-size:15px;letter-spacing:2px;color:#8b8f8c}
+.ring{position:absolute;border:4px solid #141615;border-radius:50%;overflow:hidden;background:#F4F2EC}
+.tick{position:absolute;height:3px;background:#141615}
+.dark .tick{background:#F4F2EC}
+.call{position:absolute;font-size:20px;letter-spacing:2px;line-height:1.5}
+.spec{position:absolute;left:660px;right:56px}
+.spec div{border-top:2px solid #3a3d3b;padding:18px 0 20px}
+.spec small{display:block;font-size:17px;letter-spacing:3px;color:#9a9f9c}
+.spec b{display:block;font-family:'Noto Sans CJK KR',sans-serif;font-size:50px;font-weight:900;letter-spacing:-1px;line-height:1.15;margin-top:4px}
+.spec b span{font-size:24px;font-weight:500;margin-left:6px;letter-spacing:0}
+
+/* ===== 표지(01) 새 형식 (2026-11-11): 사진 한 장 + 한국어 두 줄. 키커·KIT 번호·푸터 없음 ===== */
+.cover{background:#141615;color:#F4F2EC}
+.cover .bg{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;display:block}          /* 운영자·공공누리 사진만(자르기 허용) */
+.cover .grad{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(20,22,21,0) 0%,rgba(20,22,21,.55) 45%,rgba(20,22,21,.92) 100%)}
+.cover .press{position:absolute;left:0;top:0;width:1080px;height:860px;display:flex;align-items:center;justify-content:center;background:#141615}
+.cover .press img{max-width:1080px;max-height:860px;display:block}                                            /* 프레스 사진: 원본 비율, 위에 아무것도 얹지 않음 */
+.cover .wm{color:#F4F2EC;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cover .h2l{position:absolute;left:64px;right:64px;bottom:150px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px;color:#F4F2EC;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cover .lab{position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)}
+.cover .cred{left:auto;right:64px;bottom:84px;top:auto;color:rgba(244,242,236,.6)}
+.cover .sub{position:absolute;left:64px;right:64px;bottom:128px;font-size:34px;font-weight:800;color:#F2C94C;letter-spacing:-.5px}
+.cover .sub ~ .h2l,.cover .h2l.withsub{bottom:192px}
+.cover .shade{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(20,22,21,.55),rgba(20,22,21,0))}
+</style>
+<style>
+.tbl{position:absolute;left:56px;right:56px;font-size:32px}
+.tbl .r{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #3a3d3b;padding:16px 0}
+.tbl .r b{font-weight:900;font-size:40px}
+.tbl .r span{color:#9a9f9c;font-size:26px}
+.card:not(.dark) .tbl .r{border-color:#141615}
+.card:not(.dark) .tbl .r span{color:#666}
+
+.map{position:absolute;left:40px;right:40px;top:286px;height:960px;
+     column-count:2;column-gap:24px;column-fill:auto;font-size:16px;line-height:1.3;overflow:hidden}
+.map h4{font-size:14px;letter-spacing:.14em;color:#c8a24a;margin:0 0 5px;
+        break-after:avoid;text-transform:uppercase}
+.map .g{break-inside:avoid;margin:0 0 10px}
+.map b{font-weight:800;display:block;font-size:16px}
+.map i{font-style:normal;opacity:.6;font-size:14px;display:block;margin-bottom:3px}
+.dense .r{padding:7px 0;font-size:24px}
+.dense .r span{font-size:22px;opacity:.72}
+</style></head><body>
+
+<div class="card cover" id="s1">
+  <div class="press"><img src="../../../assets/commons/북한산_20261128_북악산에서_바라본_북한산.jpg"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="sub">국내 수입사 지도 · 43개 항목</div>
+  <div class="h2l withsub">이 브랜드,<br>한국에서 누가 파나</div>
+  <div class="lab">KIT 088</div>
+  <div class="cred">PHOTO · NZ 토끼들 · CC BY-SA 4.0 · Wikimedia Commons</div>
+</div>
+
+<div class="card dark" id="s2">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 088 · 02/06</div>
+  <div class="kick" style="top:190px">한 장에 전부 — 캡처해 두셔도 됩니다</div>
+  <div class="head" style="top:228px;right:44px;font-size:48px">국내 수입사 지도</div>
+  <div class="map"><div class="g"><h4>스키 · 보드</h4>
+<b>Atomic · Salomon · Peak Performance</b><i>아머스포츠코리아</i>
+<b>HEAD · Tyrolia</b><i>앨커미스트(헤드코리아)</i>
+<b>Rossignol · Dynastar · Lange</b><i>단우에스에프지</i>
+<b>Völkl · Marker · Dalbello · Onyone</b><i>티엔제이컴퍼니</i>
+<b>Stöckli · Dainese</b><i>하이랜드스포츠</i>
+<b>Ogasaka</b><i>토레스(스키플러스)</i>
+<b>Burton</b><i>티제이디스트리뷰션</i>
+<b>Spyder</b><i>브랜드유니버스</i>
+<b>Goldwin</b><i>골드윈코리아</i>
+<b>Descente</b><i>데상트코리아</i>
+<b>살로몬 · 아토믹 · 뵐클 (스키 전문)</b><i>맘모스스포츠</i>
+</div>
+<div class="g"><h4>등산 · 클라이밍</h4>
+<b>Arc'teryx</b><i>아크테릭스코리아</i>
+<b>Mammut</b><i>크리스에프앤씨</i>
+<b>Black Diamond</b><i>블랙다이아몬드코리아</i>
+<b>LEKI · LOWA · ORTOVOX</b><i>메드아웃도어</i>
+<b>Petzl · Meindl</b><i>안나푸르나</i>
+<b>Scarpa · 매드락 · 페더드프렌즈 · GSI</b><i>넬슨스포츠(더기어샵)</i>
+<b>Osprey · La Sportiva</b><i>쎄로또레</i>
+<b>Cotopaxi · Mountain Hardwear</b><i>넬슨스포츠</i>
+<b>Salewa</b><i>에스엠케이컴퍼니</i>
+</div>
+<div class="g"><h4>아웃도어 의류 · 신발</h4>
+<b>Patagonia</b><i>파타고니아코리아</i>
+<b>Columbia</b><i>컬럼비아스포츠웨어코리아</i>
+<b>Fjällräven · Primus · Hanwag</b><i>피닉스아웃도어코리아</i>
+<b>Norrøna · Odlo</b><i>오엔티월드</i>
+<b>Rab · MSR · Zamberlan</b><i>호상사</i>
+<b>Montbell</b><i>엠비케이코퍼레이션</i>
+<b>Merrell</b><i>MBD Korea</i>
+<b>Haglöfs</b><i>에이치에이와이엘(HAYL)</i>
+<b>Montura</b><i>밀레</i>
+<b>KEEN</b><i>LF</i>
+<b>The North Face</b><i>영원아웃도어</i>
+<b>Black Yak</b><i>비와이엔블랙야크</i>
+<b>Kolon Sport</b><i>코오롱FnC</i>
+</div>
+<div class="g"><h4>자전거</h4>
+<b>메리다 · 턴 · 벨듀로 · 선피드</b><i>아웃도어파크(오디바이크)</i>
+<b>MET · 에르곤 · 셀레이탈리아</b><i>아웃도어파크</i>
+<b>LEATT · FUNN · GRANITE · X-Fusion</b><i>GS아웃도어</i>
+<b>Brompton London</b><i>더네이쳐홀딩스</i>
+</div>
+<div class="g"><h4>캠핑 · 장비</h4>
+<b>Helinox</b><i>헬리녹스</i>
+<b>NEMO</b><i>엠케이아웃도어</i>
+<b>Sea to Summit · Vango</b><i>니오</i>
+<b>Coleman</b><i>레알아이엔티</i>
+<b>Zerogram</b><i>젠아웃도어</i>
+<b>미니멀웍스 · 제인아츠 · 알루텍</b><i>제이디오(JDO)</i>
+</div></div>
+  <div class="foot"><span class="mono">SANKIT · 088</span><span>2026.12 기준</span></div>
+</div>
+
+<div class="card" id="s3">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 088 · 03/06</div>
+  <div class="kick" style="top:200px">스키 · 보드</div>
+  <div class="head" style="top:244px;right:56px;font-size:56px">스키 브랜드는<br>수입사가 흩어져 있습니다</div>
+  <div class="tbl dense" style="top:420px"><div class="r"><b>Atomic · Salomon · Peak Performance</b><span>아머스포츠코리아</span></div>
+<div class="r"><b>HEAD · Tyrolia</b><span>앨커미스트(헤드코리아)</span></div>
+<div class="r"><b>Rossignol · Dynastar · Lange</b><span>단우에스에프지</span></div>
+<div class="r"><b>Völkl · Marker · Dalbello · Onyone</b><span>티엔제이컴퍼니</span></div>
+<div class="r"><b>Stöckli · Dainese</b><span>하이랜드스포츠</span></div>
+<div class="r"><b>Ogasaka</b><span>토레스(스키플러스)</span></div>
+<div class="r"><b>Burton</b><span>티제이디스트리뷰션</span></div>
+<div class="r"><b>Spyder</b><span>브랜드유니버스</span></div>
+<div class="r"><b>Goldwin</b><span>골드윈코리아</span></div>
+<div class="r"><b>Descente</b><span>데상트코리아</span></div>
+<div class="r"><b>살로몬 · 아토믹 · 뵐클 (스키 전문)</b><span>맘모스스포츠</span></div></div>
+  <div class="foot"><span class="mono">SANKIT · 088</span><span>2026.12 기준</span></div>
+</div>
+
+<div class="card dark" id="s4">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 088 · 04/06</div>
+  <div class="kick" style="top:200px">등산 · 클라이밍</div>
+  <div class="head" style="top:244px;right:56px;font-size:56px">넬슨스포츠 한 곳이<br>여섯 브랜드를 답니다</div>
+  <div class="tbl dense" style="top:420px"><div class="r"><b>Arc'teryx</b><span>아크테릭스코리아</span></div>
+<div class="r"><b>Mammut</b><span>크리스에프앤씨</span></div>
+<div class="r"><b>Black Diamond</b><span>블랙다이아몬드코리아</span></div>
+<div class="r"><b>LEKI · LOWA · ORTOVOX</b><span>메드아웃도어</span></div>
+<div class="r"><b>Petzl · Meindl</b><span>안나푸르나</span></div>
+<div class="r"><b>Scarpa · 매드락 · 페더드프렌즈 · GSI</b><span>넬슨스포츠(더기어샵)</span></div>
+<div class="r"><b>Osprey · La Sportiva</b><span>쎄로또레</span></div>
+<div class="r"><b>Cotopaxi · Mountain Hardwear</b><span>넬슨스포츠</span></div>
+<div class="r"><b>Salewa</b><span>에스엠케이컴퍼니</span></div></div>
+  <div class="foot"><span class="mono">SANKIT · 088</span><span>2026.12 기준</span></div>
+</div>
+
+<div class="card" id="s5">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 088 · 05/06</div>
+  <div class="kick" style="top:200px">자전거 · 캠핑 · 장비</div>
+  <div class="head" style="top:244px;right:56px;font-size:56px">자전거는<br>아웃도어파크가 큽니다</div>
+  <div class="tbl dense" style="top:420px"><div class="r"><b>메리다 · 턴 · 벨듀로 · 선피드</b><span>아웃도어파크(오디바이크)</span></div>
+<div class="r"><b>MET · 에르곤 · 셀레이탈리아</b><span>아웃도어파크</span></div>
+<div class="r"><b>LEATT · FUNN · GRANITE · X-Fusion</b><span>GS아웃도어</span></div>
+<div class="r"><b>Brompton London</b><span>더네이쳐홀딩스</span></div>
+<div class="r"><b>Helinox</b><span>헬리녹스</span></div>
+<div class="r"><b>NEMO</b><span>엠케이아웃도어</span></div>
+<div class="r"><b>Sea to Summit · Vango</b><span>니오</span></div>
+<div class="r"><b>Coleman</b><span>레알아이엔티</span></div>
+<div class="r"><b>Zerogram</b><span>젠아웃도어</span></div>
+<div class="r"><b>미니멀웍스 · 제인아츠 · 알루텍</b><span>제이디오(JDO)</span></div></div>
+  <div class="foot"><span class="mono">SANKIT · 088</span><span>2026.12 기준</span></div>
+</div>
+
+<div class="card dark" id="s6">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 088 · 06/06</div>
+  <div class="kick" style="top:200px">그리고 없는 것</div>
+  <div class="head" style="top:244px;right:56px;font-size:58px">다이나핏 스키는<br>한국에서 못 삽니다</div>
+  <div class="body" style="left:56px;right:56px;top:470px;font-size:33px">
+    투어링 스키를 하는 분들이 자주 묻는 브랜드입니다. 오버알프 아시아 담당자에게
+    직접 확인했습니다 — <b>다이나핏 코리아는 현재 스키 용품을 취급하지 않습니다.</b>
+    의류·신발 라인과는 별개입니다.<br><br>
+    빠진 브랜드나 바뀐 수입사가 있으면 댓글로 알려 주세요. 확인해서 고치고
+    다시 올리겠습니다.
+  </div>
+  <div class="call" style="left:56px;right:56px;top:1030px;font-size:30px;line-height:1.55;font-weight:700">
+    산킷 한 줄 — 같은 브랜드라도 <b>스키와 의류의 수입사가 다른 경우</b>가 있습니다.
+    AS 맡기기 전에 확인하십시오.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 088</span><span>sankitmag</span></div>
+</div>
+
+</body></html>
