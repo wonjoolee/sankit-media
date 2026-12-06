@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T10:37:29.817429+09:00",
+ "fetched_at": "2026-12-07T03:33:44.239217+09:00",
  "data": [
   {
    "crsKorNm": "남파랑길 1코스",
@@ -472,7 +472,7 @@
    "brdDiv": "DNWW",
    "crsSummary": "- 고흥군의 마지막 구간으로 마을길, 농로, 방파제 등을 지나며 푸근한 남도의 풍경을 즐길 수 있는 코스<br>- 우도가는 길(신비의 바닷길)을 지나 밀물과 썰물이 만들어내는 독특한 경관감상 및 체험을 할 수 있음<br>- 안전성이 양호하고 고흥만의 아름다운 풍광을 바라보면서 걷는 코스",
    "crsTourInfo": "- 별자리 관찰, 건강 마늘 캐기 체험, 갯벌 체험 등 다양한 농어촌 체험거리가 있는 '신기거북이마을'",
-   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2026/10/608f0d9dcd264888be54394ac57a1406.gpx"
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005192.gpx"
   },
   {
    "crsKorNm": "남파랑길 83코스",
@@ -992,17 +992,6 @@
    "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005323.gpx"
   },
   {
-   "crsKorNm": "서해랑길 50코스",
-   "crsDstnc": "11",
-   "crsTotlRqrmHour": "210",
-   "crsLevel": "1",
-   "sigun": "전북 부안군",
-   "brdDiv": "DNWW",
-   "crsSummary": "- 부안과 김제의 경계로 향하는 길로 항일 시인의 문학과 내륙 마을의 풍경을 만날 수 있는 코스",
-   "crsTourInfo": "- 일제 강점기의 항일 시인 신석정선생의 문학작품과 일대기를 전시한 '석정문학관'<br>- 저수지 중심으로 테마가 있는 다리, 걷기좋은 길 풍경을 선사하는 '고마저수지'",
-   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2025/12/976edee965874be1a41da61a50b2aa7e.gpx"
-  },
-  {
    "crsKorNm": "서해랑길 9코스",
    "crsDstnc": "13",
    "crsTotlRqrmHour": "240",
@@ -1254,6 +1243,28 @@
    "crsSummary": "- DMZ두루미평화타운에서 도창리 검문소로 이어지는 길이다.<br>- 일부 구간은 민간인통제구역 내로 들어서기 때문에 예약이 필요한 코스다.<br>- 청정 구역으로 겨울 철새를 다수 만나볼 수 있는 구간이다.",
    "crsTourInfo": "- 매년 수만 마리의 철새가 찾아와 장관을 연출하는 철새마을<br>- 철새들이 겨울을 보내는 곳이자, 아름다운 경관을 자랑하는 토교저수지<br>- 일제강점기에는 자원 수탈, 6·25전쟁 중에는 군수물자 수송에 이용된 금강산 전기철도교량",
    "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2025/07/b1b67b64ee664320a2dd7bad599ac9db.gpx"
+  },
+  {
+   "crsKorNm": "DMZ 평화의 길 16-1코스(우회로)",
+   "crsDstnc": "15",
+   "crsTotlRqrmHour": "300",
+   "crsLevel": "1",
+   "sigun": "강원 철원군",
+   "brdDiv": "DNWW",
+   "crsSummary": "- DMZ두루미평화타운에서 고석정으로 이어지는 길이다.<br>- 청정 구역으로 겨울 철새를 다수 만나볼 수 있는 구간이다.<br>- 유네스코 세계지질공원으로 인증된 한탄강의 주상절리 즐길 수 있는 구간이다.",
+   "crsTourInfo": "- 국내 최대 철새 두루미 도래지로 겨울철 두루미를 조망할 수 있는 철새평화타운<br>- 하천면을 따라 계단 모양의 폭포가 형성된 직탕폭포<br>- 철원 9경 중 하나이며 철원 제일의 명승지 고석정",
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005667.gpx"
+  },
+  {
+   "crsKorNm": "DMZ 평화의 길 16-1코스(우회로)",
+   "crsDstnc": "13",
+   "crsTotlRqrmHour": "270",
+   "crsLevel": "2",
+   "sigun": "강원 철원군",
+   "brdDiv": "DNWW",
+   "crsSummary": "- 고석정에서 남대천교로 이어지는 길이다.<br>- 청정 구역으로 겨울 철새를 다수 만나볼 수 있는 구간이다.",
+   "crsTourInfo": "- 시즌별 다양한 매력의 꽃을 볼 수 있는 특색 있는 공간인 고석정꽃밭<br>- 한국의 콰이강의 다리라는 별명을 가진 승일교<br>- 한탄강 조망 및 여름철 래프팅을 즐길 수 있는철원승일공원<br>- 울창한 천연림을 즐길 수 있는 산림휴양시설 두루웰숲속문화촌",
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005668.gpx"
   },
   {
    "crsKorNm": "DMZ 평화의 길 18코스",
