@@ -219,14 +219,6 @@ def mountain_weather():
             _again = list(_ex.map(lambda it: _one(it, tmo=30, tries=2), slow))
         got = {n: (n, nm, d) for n, nm, d in _again if not isinstance(d, tuple)}
         _res = [got.get(n, (n, nm, d)) for n, nm, d in _res]
-        # 3차: 그래도 안 들어온 것만 45초로. 설악산이 2차까지 못 들어왔다(2026-12-06).
-        still = [(n, nm) for n, nm, d in _res if isinstance(d, tuple)]
-        if still:
-            print(f"2차 뒤 남은 {len(still)}곳 45초로 재시도")
-            with _cf.ThreadPoolExecutor(max_workers=16) as _ex:
-                _third = list(_ex.map(lambda it: _one(it, tmo=45, tries=2), still))
-            got3 = {n: (n, nm, d) for n, nm, d in _third if not isinstance(d, tuple)}
-            _res = [got3.get(n, (n, nm, d)) for n, nm, d in _res]
 
     for n, name, d in _res:
         if isinstance(d, tuple):
