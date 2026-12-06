@@ -124,6 +124,9 @@ if done and dry and not wet:
                'python3 pipeline/photos.py <낱말> 로 창고를 먼저 보라')
 elif dry:
     warn.append(f'사진 없는 글 {len(dry)}건: {", ".join(dry)} (사진 있는 글 {len(wet)}건)')
+if done and not wet and now.hour >= 9:
+    # 운영자 지시(2026-12-07): 매일 어떠한 일이 있어도 사진 있는 글이 반드시 하나.
+    bad.append('오늘 사진 있는 글이 0건이다 — ensure_photo_post.py 가 돌지 않았다')
 elif wet:
     ok.append(f'오늘 낸 글 {len(wet)}건 모두 사진 있음')
 

@@ -94,6 +94,19 @@ jobs:
             git add queue
             git commit -m "story images $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 15
           fi
+      - name: 사진 있는 글 보장 (매일 반드시 1건)
+        timeout-minutes: 6
+        run: |
+          H=$(TZ=Asia/Seoul date +%H)
+          # 새벽 제작(05:23/06:23)에 먼저 기회를 주고, 07시부터 본다.
+          # 첫 게시는 08:00 이므로 그 전에 채워진다.
+          if [ "$H" -lt 07 ]; then echo "제작 세션 전 — 건너뜀"; exit 0; fi
+          python3 pipeline/ensure_photo_post.py || true
+          D=$(TZ=Asia/Seoul date +%F)
+          git add -A "queue/$D" 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            bash pipeline/gitpush.sh "사진 글 자동 생성" "queue/$D"
+          fi
       - name: 캡션·제목 점검 (경고만, 막지 않음)
         continue-on-error: true
         timeout-minutes: 2
