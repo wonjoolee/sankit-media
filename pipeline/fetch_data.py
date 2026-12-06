@@ -189,18 +189,32 @@ def mountain_weather():
         n, name = item
         u = (f"https://apihub.kma.go.kr/api/typ08/getMountainWeather?mountainNum={n}"
              f"&base_date={bd}&base_time={bt}&authKey={kk}")
-        for _ in range(2):
+        err = "?"
+        for _ in range(3):
             try:
-                return n, name, json.loads(urllib.request.urlopen(u, timeout=15).read())
-            except Exception:
+                raw = urllib.request.urlopen(u, timeout=25).read()
+                try:
+                    return n, name, json.loads(raw)
+                except Exception:
+                    return n, name, ("BAD", raw[:80].decode("utf-8", "ignore"))
+            except Exception as e:
+                err = f"{type(e).__name__}: {str(e)[:60]}"
                 time.sleep(1)
-        return n, name, None
+        return n, name, ("ERR", err)
 
     out = []
-    with _cf.ThreadPoolExecutor(max_workers=8) as _ex:
+    # 2026-12-06: 114곳 중 32곳만 들어오는데 조용히 넘어가고 있었다(§39 세 번째).
+    # 설악산·한라산·북한산 등 사람들이 실제로 묻는 산이 전부 빠져 있었다.
+    # 동시 8개가 기상청 쪽 제한에 걸리는지 보려고 4개로 줄이고, 왜 빠졌는지 센다.
+    why = {}
+    with _cf.ThreadPoolExecutor(max_workers=4) as _ex:
         _res = list(_ex.map(_one, MTN.items()))
     for n, name, d in _res:
+        if isinstance(d, tuple):
+            why[d[0] + " " + d[1][:40]] = why.get(d[0] + " " + d[1][:40], 0) + 1
+            continue
         if not isinstance(d, list) or not d:
+            why["빈 응답"] = why.get("빈 응답", 0) + 1
             continue
         days = {}
         for x in d:
@@ -217,6 +231,12 @@ def mountain_weather():
             elif c in ("WSD", "POP", "SKY"):
                 day[c.lower() + "_max"] = max(day.get(c.lower() + "_max", f), f)
         out.append({"no": n, "name": name, "station": d[0]["stn_nm"], "alt": d[0]["alt"], "days": days})
+    print(f"산악예보 {len(out)}/{len(MTN)}곳")
+    for k, v in sorted(why.items(), key=lambda kv: -kv[1]):
+        print(f"   빠진 이유 {v:>3}곳  {k}")
+    if len(out) < len(MTN) * 0.6:
+        print(f"::error::산악예보가 {len(out)}/{len(MTN)}곳밖에 안 들어왔다 — "
+              f"설악산·한라산 등 주요 산이 빠졌을 수 있다")
     save("latest/mountain_weather.json", {"base": bd + bt, "note": "기상청 산악예보(정상부). wsd m/s, pop %, sky 1맑음 3구름많음 4흐림", "mountains": out})
 
 if __name__ == "__main__":
