@@ -190,9 +190,12 @@ def mountain_weather():
         u = (f"https://apihub.kma.go.kr/api/typ08/getMountainWeather?mountainNum={n}"
              f"&base_date={bd}&base_time={bt}&authKey={kk}")
         err = "?"
-        for _ in range(3):
+        # 2026-12-06: 동시 4개 + 25초 + 3회로 늘렸더니 응답 없는 지점에 오래 붙잡혀
+        # 14분 제한에 걸렸다. 반대로 간다 — 빨리 포기하고 병렬을 늘린다.
+        # 최악의 경우 114 × 2회 × 9초 / 12 = 약 3분.
+        for _ in range(2):
             try:
-                raw = urllib.request.urlopen(u, timeout=25).read()
+                raw = urllib.request.urlopen(u, timeout=9).read()
                 try:
                     return n, name, json.loads(raw)
                 except Exception:
@@ -205,9 +208,9 @@ def mountain_weather():
     out = []
     # 2026-12-06: 114곳 중 32곳만 들어오는데 조용히 넘어가고 있었다(§39 세 번째).
     # 설악산·한라산·북한산 등 사람들이 실제로 묻는 산이 전부 빠져 있었다.
-    # 동시 8개가 기상청 쪽 제한에 걸리는지 보려고 4개로 줄이고, 왜 빠졌는지 센다.
+    # 왜 빠졌는지 이유별로 센다.
     why = {}
-    with _cf.ThreadPoolExecutor(max_workers=4) as _ex:
+    with _cf.ThreadPoolExecutor(max_workers=12) as _ex:
         _res = list(_ex.map(_one, MTN.items()))
     for n, name, d in _res:
         if isinstance(d, tuple):
