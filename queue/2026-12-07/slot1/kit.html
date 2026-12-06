@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP','Noto Color Emoji',sans-serif;padding:40px;width:1160px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px}
+.rule{position:absolute;left:56px;right:56px;height:3px;background:#141615}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-2px;line-height:1.1;font-size:78px}
+.head em{font-style:normal;font-size:46px;font-weight:800;letter-spacing:-1px;margin-left:12px}
+.list{position:absolute;left:56px;right:52px;top:398px;bottom:118px;display:flex;flex-direction:column;justify-content:space-between}
+.sec{display:flex;align-items:center;gap:14px;font-size:19px;letter-spacing:4px;color:#8a5521;font-weight:700;margin:2px 0 -2px}
+.sec span::after{content:'';display:inline-block;vertical-align:middle;width:760px;height:2px;background:#d8d3c6;margin-left:14px}
+.nr{display:flex;align-items:flex-start;gap:4px;font-weight:700;line-height:1.36;letter-spacing:-1px;font-size:30px}
+.no{flex:0 0 58px;font-size:.72em;font-weight:700;letter-spacing:1px;color:#8a5521;padding-top:.3em}
+u{text-decoration:none;font-weight:900;color:#141615}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;
+      font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+
+.card.photo{background:#141615;color:#F4F2EC}
+.card.photo .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card.photo .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,15,.12) 0%,rgba(14,16,15,.32) 330px,rgba(14,16,15,.76) 430px,rgba(14,16,15,.82) 100%)}
+.card.photo .rule{background:#F4F2EC}
+.card.photo .kick,.card.photo .sec,.card.photo .no{color:#F2C94C}
+.card.photo .sec span::after{background:rgba(244,242,236,.28)}
+.card.photo u{color:#fff}
+.card.photo .head,.card.photo .wm,.card.photo .kit{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.card.photo .foot{color:rgba(244,242,236,.75);border-top-color:#F4F2EC}
+</style></head><body>
+<div class="card photo" id="s1"><img class="bgimg" src="../../../assets/news_bg/bg05.jpg"><div class="shade"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="rule" style="top:132px"></div>
+  <div class="kick" style="top:176px">스키장 날씨 · 국내외 업계 소식</div>
+  <div class="head" style="top:216px">12월 7일<em>월요일</em></div>
+  <div class="rule" style="top:350px;height:2px"></div>
+  <div class="list"><div class="nr"><span class="no mono">01</span><span>🌧️ 모레 비 예보 스키장 <u>12곳</u> — 용평 · 하이원 · 휘닉스 · 비발디파크</span></div><div class="nr"><span class="no mono">02</span><span>🎿 오늘 스키장 최저 <u>5℃</u> 용평, 최고 <u>13℃</u> 곤지암</span></div><div class="nr"><span class="no mono">03</span><span>❄️ 오늘 눈 — 설악산</span></div><div class="sec"><span class="mono">업계 · 행사</span></div><div class="nr"><span class="no mono">04</span><span>🇨🇭 오데르마트, 비버크릭 월드컵 대회전도 우승 — 통산 <u>56</u>승, 스위스 최다승 단독 1위 · 2위 브라텐 <u>0.64</u>초 차</span></div><div class="nr"><span class="no mono">05</span><span>🇫🇷 🚲 2028 투르 드 프랑스 <u>2028.6.24</u> 랭스 출발 — 3구간에 비포장 <u>27km</u>(7개 구간)</span></div><div class="nr"><span class="no mono">06</span><span>🇦🇹 오스트리아 가르겔렌 힌터베르크(2,682m) 눈사태로 독일인 스키 투어러(60) 숨져 — 예보는 위험 <u>2</u>단계(보통)였다</span></div><div class="nr"><span class="no mono">07</span><span>🇨🇳 네이멍구 츠펑 메이린 스노보드 평행대회전 월드컵 — <u>15</u>개국 <u>95</u>명 출전, 남자부 마지막 경기는 이탈리아 토미 라반처 우승</span></div><div class="nr"><span class="no mono">08</span><span>🇰🇷 헬리녹스·나이키 ACG, 샤모니 산악 지형 담은 한정판 체어 공개</span></div><div class="nr"><span class="no mono">09</span><span>🇰🇷 LF 킨, '아웃도어 포멀' 클래식 슈즈 공략 — 로퍼·옥스퍼드 매출 <u>7배</u></span></div><div class="nr"><span class="no mono">10</span><span>🇰🇷 '스노보드 대부' 호산스님 체육훈장 거상장 수훈</span></div></div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>기상청 단기예보 02시 발표 기준 · 출발 전 공식 공지 확인 · 배경 ⓒ SANKIT</span></div>
+</div>
+</body></html>
