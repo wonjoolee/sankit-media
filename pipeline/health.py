@@ -83,6 +83,21 @@ if os.path.exists('data/latest/mountain_weather.json'):
     except Exception as e:
         warn.append(f'산악예보 파일을 읽지 못했다: {e}')
 
+# 6-1) 산악예보 지점 수 — 2026-12-06: 114곳 중 32곳만 들어오는데 '나이' 만 보느라
+# 통과했다. 설악산·한라산 등 주요 산이 전부 빠져 있었다. 수를 본다.
+try:
+    _mw = json.load(open('data/latest/mountain_weather.json', encoding='utf-8'))['data']['mountains']
+    _names = {m['name'] for m in _mw}
+    _key = [k for k in ('설악산(정상)', '한라산(정상)', '북한산(정상)', '덕유산(정상)') if k not in _names]
+    if len(_mw) < 70:
+        bad.append(f'산악예보 {len(_mw)}/114곳 — 절반 넘게 빠졌다')
+    elif _key:
+        warn.append(f'산악예보 {len(_mw)}곳인데 주요 산이 빠졌다: {", ".join(_key)}')
+    else:
+        ok.append(f'산악예보 {len(_mw)}/114곳 · 주요 산 모두 있음')
+except Exception as e:
+    bad.append(f'산악예보 파일을 읽지 못했다 ({e})')
+
 # 7) 사진 — 2026-12-04 마무트 기사를 사진 0장으로 내보냈다. 창고에는 639장이 있었다.
 dry, wet = [], []
 for sl in done:
