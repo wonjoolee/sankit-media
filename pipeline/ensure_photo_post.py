@@ -1,14 +1,21 @@
 #!/usr/bin/env python3
-"""그날 사진 있는 글이 하나도 없으면 하나 만든다.
+"""「오늘의 산」 — 매일 도는 정규 슬롯 (2026-12-07 운영자 결정).
 
-운영자 지시(2026-12-07): 매일 어떠한 일이 있어도 사진이 있는 콘텐츠가
-반드시 하나는 올라가야 한다.
+하루 3건 구성:
+  slot1 08:00  뉴스 카드      news_ci.sh 완전 자동
+  slot4 10:00  오늘의 산      이 스크립트 — 산악예보 + 사진
+  slot2 12:10  본 기사        제작 세션이 손으로
 
-경고로는 보장이 안 된다. 그래서 이 스크립트가 빈 슬롯에 직접 만들어 넣는다.
-재료는 매일 있다 — 산악예보 112곳과 사진 창고 639장.
+사진 있는 글 하루 1건 보장도 겸한다. 재료는 매일 있다 —
+산악예보 112곳과 사진 창고 639장.
 
-  python3 pipeline/ensure_photo_post.py          # 오늘
+**매일 같은 모양이면 금방 지겨워진다.** 그래서 그날 데이터를 보고 각도를
+고른다(_angle). 첫 영하, 급강하, 바람, 비·눈, 정상과 입구 차이, 그리고
+아무 일 없는 날의 남북 대비.
+
+  python3 pipeline/ensure_photo_post.py          # 오늘 (slot4 가 비어 있으면)
   python3 pipeline/ensure_photo_post.py --dry    # 만들지 않고 상태만
+  python3 pipeline/ensure_photo_post.py --force  # 이미 사진 글이 있어도 만든다
 """
 import glob, json, os, re, subprocess, sys, datetime, random
 
@@ -44,13 +51,51 @@ def pick_photo(words):
                     best = (score, p, m.get('credit') or '사진 산킷')
     return best
 
+def _angle(rows, prev_sub):
+    """그날 데이터에서 각도 하나를 고른다. 위에서부터 먼저 걸리는 것."""
+    sub  = sum(1 for _, _, w in rows if w['tmax'] < 0)
+    tmax = [w['tmax'] for _, _, w in rows]
+    wind = max((w.get('wsd_max') or 0) for _, _, w in rows)
+    pop  = sum((w.get('pop_max') or 0) for _, _, w in rows) / max(len(rows), 1)
+    avg  = sum(tmax) / len(tmax)
+    spread = max(tmax) - min(tmax)
+
+    if sub and not prev_sub:
+        return ('첫 영하', f'정상이 영하인 산이<br>{sub}곳 생겼습니다',
+                '올겨울 들어 처음입니다. 아이젠을 꺼낼 때가 됐습니다.')
+    if sub >= len(rows) * 0.5:
+        return ('한겨울', f'정상 {len(rows)}곳 중<br>{sub}곳이 영하입니다',
+                '전국이 겨울로 들어섰습니다.')
+    if wind >= 14:
+        return ('바람', f'정상 바람 최대<br>초속 {wind:.0f}m',
+                '초속 14m면 서 있기 어렵습니다. 능선은 피하십시오.')
+    if pop >= 60 and avg > 0:
+        return ('비', f'오늘 산에 내리는 건<br>눈이 아니라 비입니다',
+                f'강수확률 평균 {pop:.0f}%, 정상 기온이 영상입니다. 젖은 바위가 미끄럽습니다.')
+    if pop >= 60 and avg <= 0:
+        return ('눈', f'오늘은 정상에<br>눈이 내립니다',
+                f'강수확률 평균 {pop:.0f}%, 정상 기온이 영하입니다.')
+    if spread >= 14:
+        return ('남북차', f'같은 날인데 정상 기온이<br>{spread:.0f}도 벌어집니다',
+                '어디로 가느냐가 옷차림을 바꿉니다.')
+    if sub == 0:
+        return ('영하 없음', '오늘 산 정상,<br>영하인 곳이 없습니다',
+                '12월인데 그렇습니다.')
+    return ('보통', f'오늘 정상 평균<br>{avg:.0f}도',
+            f'영하인 곳은 {sub}곳입니다.')
+
+
 def main():
     dry = '--dry' in sys.argv
     day = os.environ.get('DAY') or datetime.datetime.now(KST).strftime('%Y-%m-%d')
     slots = sorted(glob.glob(f'queue/{day}/slot*'))
     withp = [s for s in slots if has_photo(s)]
+    # 2026-12-07부터 「오늘의 산」은 매일 도는 정규 슬롯이다.
+    # 사진 글이 이미 있어도 slot4 는 만든다 — 사진 보장은 그 결과로 따라온다.
     if withp:
         print(f'{day}: 사진 있는 글 {len(withp)}건 — {", ".join(os.path.basename(s) for s in withp)}')
+    if os.path.isdir(f'queue/{day}/slot4') and '--force' not in sys.argv:
+        print('slot4 가 이미 차 있다 — 건드리지 않는다')
         return 0
     print(f'::warning::{day}: 사진 있는 글이 하나도 없다 — 만든다')
     if dry:
@@ -66,6 +111,18 @@ def main():
     warm = sorted(rows, key=lambda r: -r[2]['tmax'])[:3]
     sub = sum(1 for _, _, w in rows if w['tmax'] < 0)
 
+    # 어제 영하 지점 수 (첫 영하를 가리려고)
+    prev_sub = None
+    pf = f'research/mountain_daily.json'
+    try:
+        prev_sub = json.load(open(pf, encoding='utf-8')).get('sub')
+    except Exception:
+        pass
+    tag, headline, lead = _angle(rows, prev_sub)
+    json.dump({'day': day, 'sub': sub, 'tag': tag},
+              open(pf, 'w', encoding='utf-8'), ensure_ascii=False)
+    print(f'각도: {tag}')
+
     base = re.sub(r'\(.*?\)', '', cold[0][0]).strip()
     got = pick_photo([base, '설악산', '북한산', '겨울', '능선']) or pick_photo(['산'])
     if not got:
@@ -74,10 +131,10 @@ def main():
     cred = credit if credit.startswith('사진') else '사진 ' + credit
     cred = cred.replace('사진 제공=', '사진 제공=')
 
-    free = next((f'queue/{day}/slot{n}' for n in (4, 2, 5, 3)
-                 if not os.path.isdir(f'queue/{day}/slot{n}')), None)
-    if not free:
-        print('::error::빈 슬롯이 없다'); return 3
+    # 「오늘의 산」은 slot4(10:00) 전용이다. 이미 차 있으면 손대지 않는다(EDITORIAL 54).
+    free = f'queue/{day}/slot4'
+    if os.path.isdir(free):
+        print('slot4 가 이미 차 있다 — 건드리지 않는다'); return 0
     os.makedirs(free, exist_ok=True)
 
     tmpl = open('queue/2026-12-06/slot5/kit.html', encoding='utf-8').read()
@@ -87,7 +144,7 @@ def main():
   <div class="press"><img src="{rel}"></div>
   <div class="wm">SANKIT<i>산킷</i></div>
   <div class="sub">산악예보 · 전국 정상부 {len(rows)}곳 · {dy[4:6]}.{dy[6:]}</div>
-  <div class="h2l withsub">오늘 산 정상,<br>{'영하인 곳 ' + str(sub) + '곳' if sub else '영하인 곳이 없다'}</div>
+  <div class="h2l withsub">{headline}</div>
   <div class="lab">오늘의 산</div>
   <div class="cred">PHOTO · {cred.replace('사진 ', '')}</div>
 </div>
@@ -110,27 +167,30 @@ def main():
     {''.join(f'<div class="r"><b>{n[:16]}</b><span>{a:,}m · {w["tmax"]:.0f}℃</span></div>' for n, a, w in warm)}
   </div>
   <div class="call" style="left:56px;right:56px;top:980px;font-size:30px;line-height:1.55">
-    같은 날 같은 나라인데 정상 기온이 <b>{cold[0][2]['tmax']:.0f}℃부터 {warm[0][2]['tmax']:.0f}℃까지</b> 벌어집니다.
-    어디로 가느냐가 옷차림을 바꿉니다.
+    {lead}<br><br>정상 기온이 <b>{cold[0][2]['tmax']:.0f}℃부터 {warm[0][2]['tmax']:.0f}℃까지</b> 벌어집니다.
   </div>
   <div class="foot"><span class="mono">SANKIT</span><span>sankitmag</span></div>
 </div>
 '''
     open(f'{free}/kit.html', 'w', encoding='utf-8').write(head + cards + '\n</body></html>')
 
-    cap = (f"오늘 산 정상, {'영하인 곳 ' + str(sub) + '곳' if sub else '영하인 곳이 없다'}\n"
-           f"{', '.join(re.sub(r'\\(.*?\\)', '', n).strip() for n, _, _ in cold[:3])} 등 "
+    def _n(x):                      # 지점 이름에서 (정상)·(관리사무소) 를 뗀다
+        return re.sub(r"\(.*?\)", "", x).strip()
+
+    cap = (f"{headline.replace('<br>', ' ')}\n"
+           f"{', '.join(_n(n) for n, _, _ in cold[:3])} 등 "
            f"기상청 산악예보 전국 정상부 {len(rows)}곳, {dy[4:6]}월 {dy[6:]}일 기준\n\n"
-           f"가장 추운 정상은 {re.sub(r'\\(.*?\\)', '', cold[0][0]).strip()}({cold[0][1]:,}m) "
-           f"{cold[0][2]['tmax']:.0f}℃입니다. "
-           f"가장 따뜻한 {re.sub(r'\\(.*?\\)', '', warm[0][0]).strip()} 정상은 {warm[0][2]['tmax']:.0f}℃입니다. "
+           f"{lead}\n\n"
+           f"가장 추운 정상은 {_n(cold[0][0])} {cold[0][1]:,}m 로 {cold[0][2]['tmax']:.0f}℃입니다. "
+           f"가장 따뜻한 {_n(warm[0][0])} 정상은 {warm[0][2]['tmax']:.0f}℃입니다. "
            f"같은 날 같은 나라인데 정상 기온이 그만큼 벌어집니다.\n\n"
-           f"출처: 기상청 산악예보(정상부)\n{cred}\n\n#겨울산행 #산악날씨 #등산")
+           f"출처: 기상청 산악예보(정상부) {dy[4:6]}.{dy[6:]} 발표\n"
+           f"{cred}\n\n#겨울산행 #산악날씨 #등산")
     json.dump({"type": "weather", "role": "broad", "format": "A", "hook": "statement",
                "series": "오늘의 산", "region": "국내", "caption": cap, "tags": [], "card_tags": {},
                "보낼 사람": "주말에 어느 산으로 갈지 정하는 중인 사람에게 — 어디가 추운지 한눈에 보라고",
                "note": ("ensure_photo_post.py 가 자동으로 만들었다. 그날 사진 있는 글이 "
-                        "하나도 없어서다(운영자 지시: 매일 반드시 하나). "
+                        "정규 슬롯이다(2026-12-07 운영자 결정, 하루 3건 구성). "
                         "숫자는 기상청 산악예보 당일 발표를 직접 집계했다.")},
               open(f'{free}/post.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     subprocess.run(['node', 'pipeline/render.js', f'{free}/kit.html', free], check=True)
