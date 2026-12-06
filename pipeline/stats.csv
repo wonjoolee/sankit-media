@@ -127,7 +127,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,17,0,,,,21:00
 2026-12-01,slot1,reel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,6,0,,,,21:00
 2026-12-01,slot2,carousel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,9,0,,,,22:25
-2026-12-01,slot2,reel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,8,0,,,,22:25
+2026-12-01,slot2,reel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,9,0,,,,22:25
 2026-12-02,slot1,carousel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,13,0,,,,08:12
 2026-12-02,slot1,reel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,7,0,,,,08:12
 2026-12-02,slot2,carousel,"미국 650달러 재킷, 한국에선 아직 안 보인다 (KIT 081)",product,narrow,A,number,11,0,,,,12:17
@@ -144,7 +144,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-05,slot1,reel,산킷 뉴스 12월 5일 토요일 ⛰️,,broad,E,,2,0,,,,08:00
 2026-12-05,slot4,carousel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,7,0,,,,09:59
 2026-12-05,slot4,reel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,9,0,,,,09:59
-2026-12-06,slot1,carousel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,10,0,,,,07:59
+2026-12-06,slot1,carousel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,11,0,,,,07:59
 2026-12-06,slot1,reel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,6,0,,,,07:59
-2026-12-06,slot5,carousel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,10,0,,,,17:59
+2026-12-06,slot5,carousel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,16,0,,,,17:59
 2026-12-06,slot5,reel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,11,0,,,,17:59
