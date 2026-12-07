@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-07T12:02:18.492728+09:00",
+ "fetched_at": "2026-12-08T06:26:25.128772+09:00",
  "data": {
-  "base": "202612071100",
+  "base": "202612080500",
   "note": "기상청 산악예보(정상부). wsd m/s, pop %, sky 1맑음 3구름많음 4흐림",
   "mountains": [
    {
@@ -10,52 +10,53 @@
     "station": "설악산(정상)",
     "alt": "1708",
     "days": {
-     "20261207": {
-      "pcp": "2.3mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:29",
-      "sse": "17:29",
-      "tmin": 1.0,
-      "tmax": 4.0,
-      "wsd_max": 3.9
-     },
      "20261208": {
-      "pcp": "1.9mm",
+      "pcp": "2.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
       "sre": "07:30",
       "sse": "17:30",
-      "tmin": -2.0,
-      "tmax": 1.0,
-      "wsd_max": 4.9
+      "tmin": -3.0,
+      "tmax": 0.0,
+      "wsd_max": 5.4
      },
      "20261209": {
       "pcp": "1.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "sno": "1.0cm 미만",
+      "sno": "1.0~5.0cm",
       "sre": "07:30",
       "sse": "17:30",
       "tmin": -5.0,
-      "tmax": -2.0,
-      "wsd_max": 4.6
+      "tmax": -3.0,
+      "wsd_max": 4.8
      },
      "20261210": {
+      "pcp": "1.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "sre": "07:31",
       "sse": "17:31",
-      "tmin": -6.0,
-      "tmax": -2.0,
-      "wsd_max": 3.0
+      "tmin": -5.0,
+      "tmax": -3.0,
+      "wsd_max": 3.3
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": -4.0,
+      "sre": "07:32",
+      "sse": "17:32",
+      "tmin": -6.0,
+      "tmax": -2.0,
+      "wsd_max": 1.6
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
       "wsd_max": 1.0
      }
     }
@@ -66,52 +67,53 @@
     "station": "오대산(정상)",
     "alt": "1565",
     "days": {
-     "20261207": {
-      "pcp": "2.1mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:27",
-      "sse": "17:27",
-      "tmin": 4.0,
-      "tmax": 5.0,
-      "wsd_max": 3.0
-     },
      "20261208": {
-      "pcp": "2.0mm",
+      "pcp": "2.4mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "sno": "1.0cm 미만",
+      "sno": "1.0~5.0cm",
       "sre": "07:28",
       "sse": "17:28",
-      "tmin": 1.0,
-      "tmax": 5.0,
-      "wsd_max": 4.5
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 4.4
      },
      "20261209": {
       "pcp": "1.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "sno": "1.0cm 미만",
+      "sno": "1.0~5.0cm",
       "sre": "07:29",
       "sse": "17:29",
-      "tmin": -2.0,
-      "tmax": 1.0,
-      "wsd_max": 4.1
+      "tmin": -3.0,
+      "tmax": 0.0,
+      "wsd_max": 3.9
      },
      "20261210": {
+      "pcp": "2.3mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "sre": "07:30",
       "sse": "17:30",
       "tmin": -3.0,
       "tmax": 0.0,
-      "wsd_max": 3.4
+      "wsd_max": 3.2
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "sre": "07:31",
+      "sse": "17:31",
+      "tmin": -2.0,
+      "tmax": 1.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -122,97 +124,44 @@
     "station": "오대산(탐방센터)",
     "alt": "612",
     "days": {
-     "20261207": {
+     "20261208": {
       "pcp": "2.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
-      "wsd_max": 3.0
-     },
-     "20261208": {
-      "pcp": "1.5mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 6.0,
-      "wsd_max": 4.6
+      "tmin": 2.0,
+      "tmax": 5.0,
+      "wsd_max": 4.5
      },
      "20261209": {
       "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "sno": "1.0cm 미만",
+      "sno": "1.0~5.0cm",
       "tmin": -1.0,
-      "tmax": 2.0,
-      "wsd_max": 4.1
+      "tmax": 1.0,
+      "wsd_max": 4.0
      },
      "20261210": {
+      "pcp": "2.1mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "tmin": -1.0,
       "tmax": 2.0,
-      "wsd_max": 3.7
+      "wsd_max": 3.5
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": -1.0,
+      "tmax": 3.0,
       "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 5,
-    "name": "치악산(정상)",
-    "station": "치악산(정상)",
-    "alt": "1288",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:28",
-      "sse": "17:28",
-      "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 2.9
      },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
+     "20261212": {
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "sre": "07:29",
-      "sse": "17:29",
-      "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 2.4
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:30",
-      "sse": "17:30",
-      "tmin": 1.0,
-      "tmax": 6.0,
-      "wsd_max": 3.1
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:31",
-      "sse": "17:31",
-      "tmin": 1.0,
-      "tmax": 4.0,
-      "wsd_max": 1.6
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -223,20 +172,12 @@
     "station": "치악산(구룡탐방센터)",
     "alt": "265",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 12.0,
-      "wsd_max": 2.9
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 10.0,
+      "tmin": 6.0,
+      "tmax": 9.0,
       "wsd_max": 2.3
      },
      "20261209": {
@@ -244,21 +185,29 @@
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 3.0
+      "tmax": 6.0,
+      "wsd_max": 3.2
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
+      "tmin": 3.0,
       "tmax": 6.0,
-      "wsd_max": 1.7
+      "wsd_max": 1.9
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 3.0,
+      "tmin": 2.0,
+      "tmax": 8.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -269,21 +218,13 @@
     "station": "태백산(정상)",
     "alt": "1567",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 7.0,
-      "wsd_max": 3.9
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "2.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 7.0,
-      "wsd_max": 6.7
+      "tmin": 1.0,
+      "tmax": 5.0,
+      "wsd_max": 6.6
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -291,12 +232,14 @@
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
       "tmin": -2.0,
-      "tmax": 2.0,
-      "wsd_max": 6.1
+      "tmax": 1.0,
+      "wsd_max": 5.8
      },
      "20261210": {
+      "pcp": "1.3mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -2.0,
       "tmax": 0.0,
       "wsd_max": 5.0
@@ -304,8 +247,15 @@
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "tmin": -2.0,
+      "tmax": 2.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -316,42 +266,43 @@
     "station": "아미산(정상)",
     "alt": "961",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 3.2
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 7.0,
-      "wsd_max": 5.2
+      "tmin": 3.0,
+      "tmax": 6.0,
+      "wsd_max": 4.8
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
-      "tmax": 4.0,
-      "wsd_max": 4.7
+      "tmax": 3.0,
+      "wsd_max": 4.9
      },
      "20261210": {
+      "pcp": "1.1mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "tmin": 1.0,
       "tmax": 3.0,
-      "wsd_max": 3.7
+      "wsd_max": 3.8
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": -1.0,
+      "tmax": 5.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -362,21 +313,13 @@
     "station": "광덕산(정상)",
     "alt": "1046",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 5.0,
-      "wsd_max": 6.0
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 4.0,
-      "wsd_max": 5.4
+      "tmin": 1.0,
+      "tmax": 3.0,
+      "wsd_max": 5.0
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -384,21 +327,76 @@
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
       "tmin": -1.0,
-      "tmax": 2.0,
-      "wsd_max": 5.2
+      "tmax": 1.0,
+      "wsd_max": 5.4
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -2.0,
-      "tmax": 0.0,
-      "wsd_max": 4.4
+      "tmax": 1.0,
+      "wsd_max": 4.5
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": -1.0,
+      "tmin": -3.0,
+      "tmax": 2.0,
+      "wsd_max": 2.5
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 10,
+    "name": "삼악산(정상)",
+    "station": "삼악산(정상)",
+    "alt": "656",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 7.0,
+      "wsd_max": 3.8
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 5.0,
+      "wsd_max": 3.3
+     },
+     "20261210": {
+      "pcp": "1.3mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 4.0,
+      "wsd_max": 2.3
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 1.0,
+      "tmax": 8.0,
+      "wsd_max": 1.5
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -409,42 +407,42 @@
     "station": "팔봉산(정상)",
     "alt": "328",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 3.5
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
+      "tmin": 6.0,
       "tmax": 8.0,
       "wsd_max": 3.3
      },
      "20261209": {
-      "pcp": "1.2mm",
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 3.2
+      "tmax": 6.0,
+      "wsd_max": 3.0
      },
      "20261210": {
+      "pcp": "1.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 2.0
+      "tmin": 3.0,
+      "tmax": 5.0,
+      "wsd_max": 1.9
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 3.0,
+      "tmin": 2.0,
+      "tmax": 8.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -455,21 +453,13 @@
     "station": "가리왕산(정상)",
     "alt": "1561",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 6.0,
-      "wsd_max": 3.1
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.7mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 5.0,
-      "wsd_max": 4.9
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 4.6
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -478,20 +468,29 @@
       "sno": "1.0cm 미만",
       "tmin": -3.0,
       "tmax": 0.0,
-      "wsd_max": 5.0
+      "wsd_max": 4.5
      },
      "20261210": {
+      "pcp": "1.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -3.0,
       "tmax": 0.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.8
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": -1.0,
+      "tmin": -4.0,
+      "tmax": 2.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -502,20 +501,12 @@
     "station": "청옥산(정상)",
     "alt": "1256",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
-      "wsd_max": 3.5
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 6.0,
+      "tmin": 2.0,
+      "tmax": 5.0,
       "wsd_max": 4.9
      },
      "20261209": {
@@ -524,21 +515,30 @@
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
       "tmin": -1.0,
-      "tmax": 3.0,
-      "wsd_max": 5.1
+      "tmax": 1.0,
+      "wsd_max": 4.8
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -1.0,
       "tmax": 1.0,
-      "wsd_max": 4.2
+      "wsd_max": 4.1
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "tmin": -2.0,
+      "tmax": 4.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
       "wsd_max": 1.0
      }
     }
@@ -549,20 +549,12 @@
     "station": "두타산(정상)",
     "alt": "1353",
     "days": {
-     "20261207": {
-      "pcp": "2.2mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 9.0,
-      "wsd_max": 2.4
-     },
      "20261208": {
-      "pcp": "2.1mm",
+      "pcp": "2.4mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 9.0,
+      "tmin": 4.0,
+      "tmax": 8.0,
       "wsd_max": 4.3
      },
      "20261209": {
@@ -570,18 +562,26 @@
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
-      "tmax": 5.0,
-      "wsd_max": 4.3
+      "tmax": 4.0,
+      "wsd_max": 3.9
      },
      "20261210": {
+      "pcp": "2.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 4.0,
-      "wsd_max": 2.4
+      "wsd_max": 2.6
      },
      "20261211": {
       "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 7.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 2.0,
@@ -595,43 +595,44 @@
     "station": "삽당령",
     "alt": "680",
     "days": {
-     "20261207": {
-      "pcp": "1.9mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
-      "wsd_max": 3.4
-     },
      "20261208": {
-      "pcp": "2.3mm",
+      "pcp": "2.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
+      "tmin": 2.0,
       "tmax": 6.0,
-      "wsd_max": 4.8
+      "wsd_max": 5.3
      },
      "20261209": {
       "pcp": "1.4mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "sno": "1.0cm 미만",
-      "tmin": 0.0,
-      "tmax": 3.0,
-      "wsd_max": 4.7
+      "sno": "1.0~5.0cm",
+      "tmin": -1.0,
+      "tmax": 2.0,
+      "wsd_max": 5.0
      },
      "20261210": {
+      "pcp": "2.3mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "sno": "1.0~5.0cm",
+      "tmin": -1.0,
       "tmax": 2.0,
-      "wsd_max": 3.2
+      "wsd_max": 3.1
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": 0.0,
+      "tmax": 4.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -642,43 +643,42 @@
     "station": "진부령",
     "alt": "520",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
-      "wsd_max": 5.4
-     },
      "20261208": {
-      "pcp": "1.1mm",
+      "pcp": "1.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 4.0,
-      "tmax": 7.0,
-      "wsd_max": 5.5
+      "tmax": 6.0,
+      "wsd_max": 5.7
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "sno": "1.0cm 미만",
-      "tmin": 1.0,
-      "tmax": 4.0,
-      "wsd_max": 5.6
+      "tmin": 2.0,
+      "tmax": 3.0,
+      "wsd_max": 5.8
      },
      "20261210": {
+      "pcp": "1.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 2.0,
-      "wsd_max": 4.5
+      "tmin": 2.0,
+      "tmax": 3.0,
+      "wsd_max": 4.2
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
+      "tmin": 0.0,
+      "tmax": 5.0,
+      "wsd_max": 1.4
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -689,22 +689,14 @@
     "station": "한계령",
     "alt": "1004",
     "days": {
-     "20261207": {
-      "pcp": "1.9mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 4.0,
-      "wsd_max": 4.0
-     },
      "20261208": {
-      "pcp": "1.6mm",
+      "pcp": "2.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
-      "tmin": -1.0,
-      "tmax": 1.0,
-      "wsd_max": 4.8
+      "tmin": -2.0,
+      "tmax": 0.0,
+      "wsd_max": 4.6
      },
      "20261209": {
       "pcp": "1.5mm",
@@ -712,21 +704,30 @@
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
       "tmin": -5.0,
-      "tmax": -2.0,
-      "wsd_max": 4.5
+      "tmax": -3.0,
+      "wsd_max": 4.3
      },
      "20261210": {
+      "pcp": "1.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
-      "tmax": -3.0,
-      "wsd_max": 3.7
+      "sno": "1.0~5.0cm",
+      "tmin": -5.0,
+      "tmax": -2.0,
+      "wsd_max": 3.5
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": -3.0,
+      "tmin": -6.0,
+      "tmax": -2.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -7.0,
+      "tmax": -7.0,
       "wsd_max": 1.0
      }
     }
@@ -737,42 +738,42 @@
     "station": "원창고개",
     "alt": "321",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 4.4
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
-      "wsd_max": 3.5
+      "tmin": 5.0,
+      "tmax": 7.0,
+      "wsd_max": 3.6
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 3.4
+      "tmax": 5.0,
+      "wsd_max": 3.2
      },
      "20261210": {
+      "pcp": "1.4mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
+      "tmin": 2.0,
       "tmax": 4.0,
-      "wsd_max": 2.2
+      "wsd_max": 2.0
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
-      "tmax": 1.0,
+      "tmax": 8.0,
+      "wsd_max": 1.6
+     },
+     "20261212": {
+      "pop_max": 10.0,
+      "sky_max": 1.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -783,42 +784,42 @@
     "station": "치악재",
     "alt": "450",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 3.6
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 9.0,
-      "wsd_max": 3.0
+      "tmin": 4.0,
+      "tmax": 7.0,
+      "wsd_max": 3.1
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 3.8
+      "tmin": 1.0,
+      "tmax": 4.0,
+      "wsd_max": 3.6
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "tmin": 1.0,
       "tmax": 3.0,
-      "wsd_max": 2.8
+      "wsd_max": 3.0
      },
      "20261211": {
-      "pop_max": 30.0,
+      "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
-      "tmax": 1.0,
+      "tmax": 5.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -829,21 +830,13 @@
     "station": "속사재",
     "alt": "792",
     "days": {
-     "20261207": {
-      "pcp": "1.8mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 8.0,
-      "wsd_max": 3.7
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
-      "tmax": 8.0,
-      "wsd_max": 4.9
+      "tmax": 5.0,
+      "wsd_max": 4.7
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -851,21 +844,30 @@
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
       "tmin": 0.0,
-      "tmax": 3.0,
-      "wsd_max": 4.7
+      "tmax": 2.0,
+      "wsd_max": 4.5
      },
      "20261210": {
+      "pcp": "1.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": 0.0,
       "tmax": 3.0,
-      "wsd_max": 4.2
+      "wsd_max": 4.0
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
+      "tmin": 0.0,
+      "tmax": 4.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -876,43 +878,92 @@
     "station": "뱃재",
     "alt": "488",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 9.0,
-      "wsd_max": 3.3
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 4.8
+      "tmin": 3.0,
+      "tmax": 6.0,
+      "wsd_max": 4.7
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
-      "tmin": -1.0,
-      "tmax": 4.0,
-      "wsd_max": 4.9
+      "tmin": 0.0,
+      "tmax": 2.0,
+      "wsd_max": 4.6
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "sno": "1.0cm 미만",
+      "tmin": 0.0,
       "tmax": 2.0,
       "wsd_max": 4.0
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": 5.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 23,
+    "name": "광치령",
+    "station": "광치령",
+    "alt": "660",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
       "tmin": 1.0,
+      "tmax": 4.0,
+      "wsd_max": 4.2
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sno": "1.0cm 미만",
+      "tmin": 0.0,
       "tmax": 1.0,
+      "wsd_max": 4.6
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sno": "1.0cm 미만",
+      "tmin": -1.0,
+      "tmax": 2.0,
+      "wsd_max": 3.3
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": -2.0,
+      "tmax": 5.0,
+      "wsd_max": 1.3
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -923,42 +974,42 @@
     "station": "황재",
     "alt": "500",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 4.1
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 9.0,
-      "wsd_max": 3.3
+      "tmin": 4.0,
+      "tmax": 7.0,
+      "wsd_max": 3.5
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
-      "tmax": 5.0,
-      "wsd_max": 3.9
+      "tmax": 4.0,
+      "wsd_max": 3.8
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 4.0,
-      "wsd_max": 2.7
+      "wsd_max": 2.9
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
+      "tmin": 0.0,
+      "tmax": 6.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -969,43 +1020,44 @@
     "station": "고사리재",
     "alt": "700",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 7.0,
-      "wsd_max": 3.6
-     },
      "20261208": {
-      "pcp": "1.1mm",
+      "pcp": "1.4mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 5.4
+      "tmin": 2.0,
+      "tmax": 5.0,
+      "wsd_max": 5.1
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "sno": "1.0cm 미만",
+      "sno": "1.0~5.0cm",
       "tmin": -1.0,
       "tmax": 2.0,
-      "wsd_max": 5.2
+      "wsd_max": 5.4
      },
      "20261210": {
+      "pcp": "1.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "tmin": -1.0,
       "tmax": 2.0,
-      "wsd_max": 4.2
+      "wsd_max": 4.4
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": -2.0,
+      "tmax": 3.0,
+      "wsd_max": 1.4
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -1016,20 +1068,12 @@
     "station": "진고개",
     "alt": "960",
     "days": {
-     "20261207": {
-      "pcp": "2.7mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 6.0,
-      "wsd_max": 2.5
-     },
      "20261208": {
       "pcp": "2.4mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 5.0,
+      "tmin": 1.0,
+      "tmax": 3.0,
       "wsd_max": 4.1
      },
      "20261209": {
@@ -1038,21 +1082,30 @@
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
       "tmin": -2.0,
-      "tmax": 1.0,
-      "wsd_max": 3.9
+      "tmax": 0.0,
+      "wsd_max": 3.7
      },
      "20261210": {
+      "pcp": "2.4mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "tmin": -2.0,
       "tmax": 0.0,
-      "wsd_max": 3.0
+      "wsd_max": 2.7
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "tmin": -1.0,
+      "tmax": 2.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -1063,42 +1116,43 @@
     "station": "어평재",
     "alt": "940",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 8.0,
-      "wsd_max": 4.1
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 7.0,
+      "tmin": 1.0,
+      "tmax": 5.0,
       "wsd_max": 6.5
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 2.0,
-      "wsd_max": 6.0
+      "tmin": -2.0,
+      "tmax": 1.0,
+      "wsd_max": 5.8
      },
      "20261210": {
+      "pcp": "1.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "tmin": -1.0,
-      "tmax": 0.0,
+      "tmax": 1.0,
       "wsd_max": 4.9
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": -2.0,
+      "tmax": 3.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -1109,20 +1163,12 @@
     "station": "마차재",
     "alt": "720",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 10.0,
-      "wsd_max": 3.6
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
+      "tmin": 3.0,
+      "tmax": 6.0,
       "wsd_max": 5.0
      },
      "20261209": {
@@ -1130,21 +1176,30 @@
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 0.0,
-      "tmax": 4.0,
-      "wsd_max": 4.9
+      "tmax": 3.0,
+      "wsd_max": 4.7
      },
      "20261210": {
+      "pcp": "1.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "tmin": 0.0,
       "tmax": 2.0,
       "wsd_max": 4.1
      },
      "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 6.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -1155,43 +1210,44 @@
     "station": "통리재",
     "alt": "720",
     "days": {
-     "20261207": {
-      "pcp": "1.7mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
-      "wsd_max": 2.0
-     },
      "20261208": {
-      "pcp": "1.1mm",
+      "pcp": "2.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 3.8
+      "tmin": 1.0,
+      "tmax": 5.0,
+      "wsd_max": 4.0
      },
      "20261209": {
       "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
-      "tmin": -1.0,
-      "tmax": 3.0,
-      "wsd_max": 3.4
+      "tmin": -2.0,
+      "tmax": 1.0,
+      "wsd_max": 3.3
      },
      "20261210": {
+      "pcp": "2.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "sno": "1.0cm 미만",
+      "tmin": -2.0,
       "tmax": 1.0,
-      "wsd_max": 2.0
+      "wsd_max": 1.9
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "tmin": -1.0,
+      "tmax": 4.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -1202,43 +1258,44 @@
     "station": "문재",
     "alt": "800",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 9.0,
-      "wsd_max": 4.2
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
+      "tmin": 3.0,
       "tmax": 7.0,
-      "wsd_max": 4.6
+      "wsd_max": 4.9
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
-      "tmin": -1.0,
-      "tmax": 4.0,
+      "tmin": 0.0,
+      "tmax": 3.0,
       "wsd_max": 4.8
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "sno": "1.0cm 미만",
+      "tmin": 0.0,
       "tmax": 2.0,
-      "wsd_max": 4.0
+      "wsd_max": 4.1
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": -1.0,
+      "tmax": 4.0,
+      "wsd_max": 1.4
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -1249,89 +1306,44 @@
     "station": "운두령",
     "alt": "1089",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 7.0,
-      "wsd_max": 4.4
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 6.0,
-      "wsd_max": 5.4
+      "tmin": 2.0,
+      "tmax": 4.0,
+      "wsd_max": 5.2
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
-      "tmin": 0.0,
+      "tmin": -1.0,
       "tmax": 2.0,
-      "wsd_max": 5.0
+      "wsd_max": 4.9
      },
      "20261210": {
+      "pcp": "1.3mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sno": "1.0cm 미만",
+      "tmin": -1.0,
+      "tmax": 1.0,
+      "wsd_max": 4.2
+     },
+     "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -1.0,
-      "tmax": 1.0,
-      "wsd_max": 4.5
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmax": 3.0,
       "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 33,
-    "name": "원동재",
-    "station": "원동재",
-    "alt": "406",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 11.0,
-      "wsd_max": 3.3
      },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 4.5
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 4.3
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 4.0,
-      "wsd_max": 3.3
-     },
-     "20261211": {
+     "20261212": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 3.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -1342,42 +1354,42 @@
     "station": "멧둔재",
     "alt": "660",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 10.0,
-      "wsd_max": 3.5
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 8.0,
-      "wsd_max": 5.0
+      "tmin": 4.0,
+      "tmax": 7.0,
+      "wsd_max": 4.9
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
-      "tmax": 5.0,
+      "tmax": 4.0,
       "wsd_max": 4.7
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 3.0,
-      "wsd_max": 3.9
+      "wsd_max": 4.1
      },
      "20261211": {
-      "pop_max": 30.0,
+      "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
+      "tmin": 1.0,
+      "tmax": 6.0,
+      "wsd_max": 1.2
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -1388,88 +1400,43 @@
     "station": "비행기재",
     "alt": "650",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 9.0,
-      "wsd_max": 3.4
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 8.0,
-      "wsd_max": 4.9
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 4.8
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 2.0,
-      "wsd_max": 3.9
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 36,
-    "name": "느릅재",
-    "station": "느릅재",
-    "alt": "330",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 12.0,
-      "wsd_max": 3.0
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 10.0,
-      "wsd_max": 3.9
-     },
-     "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 7.0,
-      "wsd_max": 4.0
+      "wsd_max": 4.6
      },
-     "20261210": {
+     "20261209": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 2.8
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 4.6
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
+      "tmin": 0.0,
+      "tmax": 2.0,
+      "wsd_max": 3.8
      },
      "20261211": {
-      "pop_max": 30.0,
+      "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 3.0,
+      "tmin": 0.0,
+      "tmax": 6.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -1480,21 +1447,13 @@
     "station": "두문동재",
     "alt": "1280",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
-      "wsd_max": 4.0
-     },
      "20261208": {
-      "pcp": "1.0mm",
+      "pcp": "2.1mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 7.0,
-      "wsd_max": 5.9
+      "tmin": 1.0,
+      "tmax": 5.0,
+      "wsd_max": 5.7
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -1502,21 +1461,30 @@
       "sky_max": 4.0,
       "sno": "1.0cm 미만",
       "tmin": -2.0,
-      "tmax": 2.0,
-      "wsd_max": 5.4
+      "tmax": 1.0,
+      "wsd_max": 5.5
      },
      "20261210": {
+      "pcp": "1.9mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -2.0,
-      "tmax": 0.0,
-      "wsd_max": 4.6
+      "tmax": 1.0,
+      "wsd_max": 4.5
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": -2.0,
+      "tmax": 2.0,
+      "wsd_max": 1.2
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
       "wsd_max": 1.0
      }
     }
@@ -1527,41 +1495,86 @@
     "station": "너그니재",
     "alt": "720",
     "days": {
-     "20261207": {
-      "pcp": "1.6mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 9.0,
-      "wsd_max": 2.9
-     },
      "20261208": {
-      "pcp": "1.5mm",
+      "pcp": "2.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 8.0,
+      "tmin": 4.0,
+      "tmax": 7.0,
       "wsd_max": 4.4
      },
      "20261209": {
       "pcp": "1.1mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "sno": "1.0~5.0cm",
       "tmin": 1.0,
-      "tmax": 5.0,
+      "tmax": 3.0,
       "wsd_max": 4.3
      },
      "20261210": {
+      "pcp": "2.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 3.0,
-      "wsd_max": 3.4
+      "wsd_max": 3.2
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 6.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 39,
+    "name": "백복령",
+    "station": "백복령",
+    "alt": "780",
+    "days": {
+     "20261208": {
+      "pcp": "3.1mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 7.0,
+      "wsd_max": 4.2
+     },
+     "20261209": {
+      "pcp": "1.8mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 4.2
+     },
+     "20261210": {
+      "pcp": "2.0mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 2.8
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 1.0,
+      "tmax": 6.0,
+      "wsd_max": 1.2
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
       "tmin": 2.0,
       "tmax": 2.0,
       "wsd_max": 1.0
@@ -1574,16 +1587,6 @@
     "station": "북한산(정상)",
     "alt": "836",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:33",
-      "sse": "17:33",
-      "tmin": 8.0,
-      "tmax": 10.0,
-      "wsd_max": 3.0
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
@@ -1591,7 +1594,7 @@
       "sre": "07:34",
       "sse": "17:34",
       "tmin": 6.0,
-      "tmax": 8.0,
+      "tmax": 7.0,
       "wsd_max": 3.1
      },
      "20261209": {
@@ -1600,24 +1603,34 @@
       "sky_max": 4.0,
       "sre": "07:35",
       "sse": "17:35",
-      "tmin": 2.0,
-      "tmax": 7.0,
-      "wsd_max": 3.7
+      "tmin": 3.0,
+      "tmax": 6.0,
+      "wsd_max": 3.5
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:36",
       "sse": "17:36",
       "tmin": 2.0,
       "tmax": 5.0,
-      "wsd_max": 2.6
+      "wsd_max": 2.8
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
+      "sre": "07:37",
+      "sse": "17:37",
+      "tmin": 1.0,
+      "tmax": 8.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -1628,42 +1641,42 @@
     "station": "연인산(정상)",
     "alt": "1068",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 8.0,
-      "wsd_max": 3.8
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 6.0,
-      "wsd_max": 3.7
+      "tmin": 3.0,
+      "tmax": 5.0,
+      "wsd_max": 3.6
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 4.0,
-      "wsd_max": 4.1
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 3.9
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": 0.0,
       "tmax": 2.0,
-      "wsd_max": 2.8
+      "wsd_max": 3.0
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "tmin": -2.0,
+      "tmax": 5.0,
+      "wsd_max": 1.4
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -1674,20 +1687,12 @@
     "station": "남한산성(정상)",
     "alt": "507",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 12.0,
-      "wsd_max": 2.6
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
-      "tmax": 10.0,
+      "tmax": 9.0,
       "wsd_max": 2.9
      },
      "20261209": {
@@ -1696,9 +1701,10 @@
       "sky_max": 4.0,
       "tmin": 4.0,
       "tmax": 7.0,
-      "wsd_max": 3.1
+      "wsd_max": 3.0
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
@@ -1706,10 +1712,17 @@
       "wsd_max": 2.2
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
+      "tmin": 3.0,
+      "tmax": 9.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -1720,42 +1733,42 @@
     "station": "수리산(정상)",
     "alt": "489",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 12.0,
-      "wsd_max": 3.2
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 10.0,
-      "wsd_max": 3.1
+      "tmin": 7.0,
+      "tmax": 8.0,
+      "wsd_max": 3.2
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 3.8
+      "tmax": 7.0,
+      "wsd_max": 3.3
      },
      "20261210": {
+      "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 7.0,
-      "wsd_max": 2.6
+      "wsd_max": 2.9
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "tmin": 3.0,
+      "tmax": 8.0,
+      "wsd_max": 1.2
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -1766,42 +1779,42 @@
     "station": "천마산(정상)",
     "alt": "812",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 10.0,
-      "wsd_max": 4.6
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
+      "tmin": 6.0,
       "tmax": 8.0,
-      "wsd_max": 4.0
+      "wsd_max": 4.3
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 4.4
+      "tmax": 6.0,
+      "wsd_max": 4.2
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 5.0,
-      "wsd_max": 3.3
+      "wsd_max": 3.2
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 3.0,
+      "tmin": 2.0,
+      "tmax": 8.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 10.0,
+      "sky_max": 1.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -1812,42 +1825,42 @@
     "station": "명지산(정상)",
     "alt": "1252",
     "days": {
-     "20261207": {
+     "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 7.0,
-      "wsd_max": 4.1
-     },
-     "20261208": {
-      "pcp": "1.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 6.0,
-      "wsd_max": 3.8
+      "tmin": 2.0,
+      "tmax": 5.0,
+      "wsd_max": 3.7
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 4.0,
-      "wsd_max": 4.2
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 4.0
      },
      "20261210": {
+      "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": 0.0,
       "tmax": 1.0,
-      "wsd_max": 3.0
+      "wsd_max": 3.1
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "tmin": -2.0,
+      "tmax": 4.0,
+      "wsd_max": 1.6
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -1858,21 +1871,13 @@
     "station": "도봉산(정상)",
     "alt": "739.5",
     "days": {
-     "20261207": {
-      "pcp": "1.1mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 3.1
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 6.0,
       "tmax": 8.0,
-      "wsd_max": 3.4
+      "wsd_max": 3.5
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -1880,20 +1885,28 @@
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 6.0,
-      "wsd_max": 3.7
+      "wsd_max": 3.5
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 2.7
+      "tmax": 5.0,
+      "wsd_max": 2.8
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
+      "tmin": 1.0,
+      "tmax": 8.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -1904,21 +1917,13 @@
     "station": "소요산(정상)",
     "alt": "588",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 3.7
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 5.0,
-      "tmax": 8.0,
-      "wsd_max": 3.4
+      "tmax": 7.0,
+      "wsd_max": 3.7
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -1926,20 +1931,28 @@
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 6.0,
-      "wsd_max": 3.1
+      "wsd_max": 2.9
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 5.0,
-      "wsd_max": 1.6
+      "wsd_max": 2.0
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 3.0,
+      "tmin": 1.0,
+      "tmax": 7.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 10.0,
+      "sky_max": 1.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -1950,20 +1963,12 @@
     "station": "운악산(정상)",
     "alt": "935",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 10.0,
-      "wsd_max": 3.3
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
+      "tmin": 5.0,
+      "tmax": 7.0,
       "wsd_max": 3.0
      },
      "20261209": {
@@ -1971,21 +1976,29 @@
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 3.7
+      "tmax": 5.0,
+      "wsd_max": 3.5
      },
      "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 4.0,
-      "wsd_max": 2.4
-     },
-     "20261211": {
+      "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 2.0,
+      "tmax": 4.0,
+      "wsd_max": 2.5
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 7.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -1996,42 +2009,42 @@
     "station": "용문산(정상)",
     "alt": "1157",
     "days": {
-     "20261207": {
-      "pcp": "1.1mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 3.1
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.3mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 6.0,
+      "tmin": 3.0,
+      "tmax": 5.0,
       "wsd_max": 3.6
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 4.0,
-      "wsd_max": 3.0
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 2.9
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": 0.0,
       "tmax": 2.0,
-      "wsd_max": 1.7
+      "wsd_max": 2.0
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "tmin": -1.0,
+      "tmax": 5.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 10.0,
+      "sky_max": 1.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -2042,88 +2055,96 @@
     "station": "청계산(정상)",
     "alt": "618",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 12.0,
-      "wsd_max": 2.9
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 9.0,
+      "tmin": 6.0,
+      "tmax": 8.0,
+      "wsd_max": 3.1
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 6.0,
+      "wsd_max": 3.2
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 6.0,
+      "wsd_max": 2.5
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 8.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 53,
+    "name": "계룡산(정상)",
+    "station": "계룡산(정상)",
+    "alt": "847",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sre": "07:30",
+      "sse": "17:30",
+      "tmin": 6.0,
+      "tmax": 8.0,
       "wsd_max": 3.2
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sre": "07:31",
+      "sse": "17:31",
       "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 3.5
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 7.0,
-      "wsd_max": 2.5
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 52,
-    "name": "마니산(정상)",
-    "station": "마니산(정상)",
-    "alt": "469.4",
-    "days": {
-     "20261207": {
-      "pcp": "1.4mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 10.0,
-      "wsd_max": 5.1
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 4.6
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 7.0,
+      "tmax": 6.0,
       "wsd_max": 5.5
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 8.0,
-      "wsd_max": 4.2
+      "sre": "07:31",
+      "sse": "17:31",
+      "tmin": 2.0,
+      "tmax": 5.0,
+      "wsd_max": 5.0
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
+      "sre": "07:32",
+      "sse": "17:32",
+      "tmin": 0.0,
+      "tmax": 5.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -2134,42 +2155,42 @@
     "station": "칠갑산(정상)",
     "alt": "560",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 14.0,
-      "wsd_max": 3.7
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 12.0,
-      "wsd_max": 3.2
+      "tmax": 9.0,
+      "wsd_max": 2.4
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 5.0,
-      "tmax": 9.0,
-      "wsd_max": 4.7
+      "tmax": 8.0,
+      "wsd_max": 4.6
      },
      "20261210": {
+      "pcp": "1.1mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
+      "tmin": 5.0,
       "tmax": 8.0,
-      "wsd_max": 4.0
+      "wsd_max": 3.9
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 4.0,
-      "tmax": 4.0,
+      "tmax": 8.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 3.0,
       "wsd_max": 1.0
      }
     }
@@ -2180,42 +2201,42 @@
     "station": "광덕산(천안정상)",
     "alt": "699",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 5.1
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 3.0
+      "tmin": 6.0,
+      "tmax": 8.0,
+      "wsd_max": 2.3
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 4.9
+      "tmin": 4.0,
+      "tmax": 6.0,
+      "wsd_max": 4.4
      },
      "20261210": {
+      "pcp": "1.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
+      "tmin": 4.0,
       "tmax": 6.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.2
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
+      "tmin": 2.0,
+      "tmax": 7.0,
+      "wsd_max": 1.5
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -2226,24 +2247,14 @@
     "station": "속리산(정상)",
     "alt": "1058",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:27",
-      "sse": "17:27",
-      "tmin": 10.0,
-      "tmax": 10.0,
-      "wsd_max": 5.2
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:28",
       "sse": "17:28",
-      "tmin": 7.0,
-      "tmax": 10.0,
+      "tmin": 6.0,
+      "tmax": 9.0,
       "wsd_max": 3.4
      },
      "20261209": {
@@ -2252,24 +2263,34 @@
       "sky_max": 4.0,
       "sre": "07:28",
       "sse": "17:28",
-      "tmin": 1.0,
+      "tmin": 2.0,
       "tmax": 6.0,
-      "wsd_max": 5.4
+      "wsd_max": 4.9
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:29",
       "sse": "17:29",
-      "tmin": 1.0,
+      "tmin": 2.0,
       "tmax": 4.0,
-      "wsd_max": 5.0
+      "wsd_max": 4.8
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
+      "sre": "07:30",
+      "sse": "17:30",
+      "tmin": 0.0,
+      "tmax": 5.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -2280,16 +2301,6 @@
     "station": "월악산(정상)",
     "alt": "1094",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:27",
-      "sse": "17:27",
-      "tmin": 9.0,
-      "tmax": 11.0,
-      "wsd_max": 4.4
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
@@ -2297,8 +2308,8 @@
       "sre": "07:28",
       "sse": "17:28",
       "tmin": 6.0,
-      "tmax": 10.0,
-      "wsd_max": 1.9
+      "tmax": 9.0,
+      "wsd_max": 2.1
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -2306,24 +2317,34 @@
       "sky_max": 4.0,
       "sre": "07:28",
       "sse": "17:28",
-      "tmin": 1.0,
-      "tmax": 7.0,
+      "tmin": 2.0,
+      "tmax": 6.0,
       "wsd_max": 2.2
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:29",
       "sse": "17:29",
-      "tmin": 1.0,
+      "tmin": 2.0,
       "tmax": 4.0,
-      "wsd_max": 1.8
+      "wsd_max": 2.6
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 3.0,
+      "sre": "07:30",
+      "sse": "17:30",
+      "tmin": 2.0,
+      "tmax": 6.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -2334,42 +2355,42 @@
     "station": "민주지산(정상)",
     "alt": "1242",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 10.0,
-      "wsd_max": 4.5
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 10.0,
-      "wsd_max": 4.0
+      "tmin": 5.0,
+      "tmax": 9.0,
+      "wsd_max": 3.8
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
-      "tmax": 6.0,
-      "wsd_max": 5.2
+      "tmax": 5.0,
+      "wsd_max": 5.0
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 4.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.4
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
+      "tmin": 1.0,
       "tmax": 4.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -2380,24 +2401,15 @@
     "station": "월출산(정상)",
     "alt": "749",
     "days": {
-     "20261207": {
-      "pcp": "2.3mm",
-      "pop_max": 70.0,
-      "sky_max": 4.0,
-      "sre": "07:27",
-      "sse": "17:27",
-      "tmin": 14.0,
-      "tmax": 15.0,
-      "wsd_max": 6.3
-     },
      "20261208": {
-      "pop_max": 30.0,
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:28",
       "sse": "17:28",
       "tmin": 8.0,
-      "tmax": 15.0,
-      "wsd_max": 4.3
+      "tmax": 11.0,
+      "wsd_max": 4.5
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -2406,23 +2418,33 @@
       "sre": "07:28",
       "sse": "17:28",
       "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 2.5
+      "tmax": 10.0,
+      "wsd_max": 2.6
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:29",
       "sse": "17:29",
       "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 2.2
+      "tmax": 10.0,
+      "wsd_max": 2.3
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
+      "sre": "07:30",
+      "sse": "17:30",
+      "tmin": 5.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 5.0,
       "wsd_max": 1.0
      }
     }
@@ -2433,41 +2455,42 @@
     "station": "월출산(관리사무소)",
     "alt": "84",
     "days": {
-     "20261207": {
-      "pcp": "2.3mm",
-      "pop_max": 70.0,
-      "sky_max": 4.0,
-      "tmin": 14.0,
-      "tmax": 15.0,
-      "wsd_max": 6.3
-     },
      "20261208": {
-      "pop_max": 30.0,
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 15.0,
-      "wsd_max": 4.3
+      "tmax": 11.0,
+      "wsd_max": 4.5
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 2.5
+      "tmax": 10.0,
+      "wsd_max": 2.6
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 2.2
+      "tmax": 10.0,
+      "wsd_max": 2.3
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
+      "tmin": 5.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 5.0,
       "wsd_max": 1.0
      }
     }
@@ -2478,21 +2501,13 @@
     "station": "지리산(노고단대피소)",
     "alt": "1350",
     "days": {
-     "20261207": {
-      "pcp": "1.4mm",
-      "pop_max": 80.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 2.9
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 2.6
+      "tmax": 10.0,
+      "wsd_max": 2.9
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -2500,20 +2515,28 @@
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 7.0,
-      "wsd_max": 2.4
+      "wsd_max": 2.2
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 6.0,
-      "wsd_max": 2.2
+      "wsd_max": 1.8
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "tmin": 1.0,
+      "tmax": 6.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -2524,42 +2547,42 @@
     "station": "무등산(정상)",
     "alt": "1187",
     "days": {
-     "20261207": {
-      "pcp": "2.8mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 15.0,
-      "wsd_max": 4.5
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 3.3
+      "tmin": 7.0,
+      "tmax": 11.0,
+      "wsd_max": 3.5
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
+      "tmin": 7.0,
       "tmax": 9.0,
-      "wsd_max": 1.7
+      "wsd_max": 2.0
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 5.0,
-      "tmax": 9.0,
-      "wsd_max": 1.3
+      "tmax": 8.0,
+      "wsd_max": 1.7
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 6.0,
+      "tmin": 3.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -2570,21 +2593,13 @@
     "station": "조계산(정상)",
     "alt": "884",
     "days": {
-     "20261207": {
-      "pcp": "1.6mm",
-      "pop_max": 70.0,
-      "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 13.0,
-      "wsd_max": 4.2
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 3.9
+      "tmin": 7.0,
+      "tmax": 11.0,
+      "wsd_max": 4.3
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -2595,17 +2610,25 @@
       "wsd_max": 3.1
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
+      "tmin": 6.0,
       "tmax": 8.0,
-      "wsd_max": 2.7
+      "wsd_max": 2.2
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 6.0,
+      "tmin": 3.0,
+      "tmax": 7.0,
+      "wsd_max": 2.1
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -2616,41 +2639,41 @@
     "station": "팔영산(정상)",
     "alt": "599",
     "days": {
-     "20261207": {
-      "pcp": "4.8mm",
-      "pop_max": 80.0,
-      "sky_max": 4.0,
-      "tmin": 15.0,
-      "tmax": 16.0,
-      "wsd_max": 5.4
-     },
      "20261208": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 10.0,
-      "tmax": 16.0,
-      "wsd_max": 4.9
+      "tmax": 15.0,
+      "wsd_max": 5.8
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 12.0,
+      "tmax": 11.0,
       "wsd_max": 5.7
      },
      "20261210": {
+      "pcp": "1.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 5.5
+      "tmax": 12.0,
+      "wsd_max": 5.4
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 9.0,
+      "tmin": 7.0,
+      "tmax": 12.0,
+      "wsd_max": 2.7
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": 6.0,
+      "tmax": 6.0,
       "wsd_max": 1.0
      }
     }
@@ -2661,20 +2684,12 @@
     "station": "천관산(정상)",
     "alt": "723",
     "days": {
-     "20261207": {
-      "pcp": "3.5mm",
-      "pop_max": 90.0,
-      "sky_max": 4.0,
-      "tmin": 14.0,
-      "tmax": 14.0,
-      "wsd_max": 5.6
-     },
      "20261208": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 15.0,
-      "wsd_max": 5.2
+      "tmax": 12.0,
+      "wsd_max": 5.4
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -2682,20 +2697,28 @@
       "sky_max": 4.0,
       "tmin": 7.0,
       "tmax": 10.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.6
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
+      "tmin": 7.0,
       "tmax": 10.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.7
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
+      "tmin": 5.0,
+      "tmax": 9.0,
+      "wsd_max": 2.6
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 5.0,
       "wsd_max": 1.0
      }
     }
@@ -2706,20 +2729,12 @@
     "station": "두륜산(정상)",
     "alt": "700",
     "days": {
-     "20261207": {
-      "pcp": "3.0mm",
-      "pop_max": 70.0,
-      "sky_max": 4.0,
-      "tmin": 14.0,
-      "tmax": 15.0,
-      "wsd_max": 6.7
-     },
      "20261208": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 14.0,
-      "wsd_max": 5.4
+      "tmin": 8.0,
+      "tmax": 11.0,
+      "wsd_max": 5.7
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -2730,63 +2745,25 @@
       "wsd_max": 3.3
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 2.4
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 71,
-    "name": "백운산(정상)",
-    "station": "백운산(정상)",
-    "alt": "1215",
-    "days": {
-     "20261207": {
-      "pcp": "1.7mm",
-      "pop_max": 90.0,
-      "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 13.0,
-      "wsd_max": 4.2
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 3.5
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 4.5
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 4.4
+      "tmax": 10.0,
+      "wsd_max": 3.0
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "tmin": 4.0,
+      "tmax": 8.0,
+      "wsd_max": 2.3
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 3.0,
       "wsd_max": 1.0
      }
     }
@@ -2797,41 +2774,41 @@
     "station": "첨찰산(정상)",
     "alt": "485",
     "days": {
-     "20261207": {
-      "pcp": "1.3mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 14.0,
-      "tmax": 16.0,
-      "wsd_max": 7.1
-     },
      "20261208": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 9.0,
-      "tmax": 13.0,
-      "wsd_max": 5.9
+      "tmax": 12.0,
+      "wsd_max": 6.0
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 9.0,
+      "tmin": 8.0,
       "tmax": 12.0,
-      "wsd_max": 3.2
+      "wsd_max": 3.3
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
       "tmax": 11.0,
-      "wsd_max": 2.8
+      "wsd_max": 3.7
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 8.0,
+      "tmin": 6.0,
+      "tmax": 9.0,
+      "wsd_max": 2.9
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 5.0,
       "wsd_max": 1.0
      }
     }
@@ -2842,25 +2819,14 @@
     "station": "내장산(정상)",
     "alt": "763",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:28",
-      "sse": "17:28",
-      "tmin": 12.0,
-      "tmax": 14.0,
-      "wsd_max": 3.9
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:29",
       "sse": "17:29",
       "tmin": 7.0,
-      "tmax": 12.0,
-      "wsd_max": 3.2
+      "tmax": 9.0,
+      "wsd_max": 3.4
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -2869,23 +2835,33 @@
       "sre": "07:30",
       "sse": "17:30",
       "tmin": 5.0,
-      "tmax": 8.0,
-      "wsd_max": 3.6
+      "tmax": 7.0,
+      "wsd_max": 3.3
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:30",
       "sse": "17:30",
-      "tmin": 4.0,
-      "tmax": 7.0,
-      "wsd_max": 3.2
+      "tmin": 5.0,
+      "tmax": 8.0,
+      "wsd_max": 3.1
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "sre": "07:31",
+      "sse": "17:31",
+      "tmin": 2.0,
+      "tmax": 6.0,
+      "wsd_max": 1.2
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -2896,16 +2872,6 @@
     "station": "덕유산(정상)",
     "alt": "1614",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:25",
-      "sse": "17:25",
-      "tmin": 8.0,
-      "tmax": 9.0,
-      "wsd_max": 4.2
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
@@ -2913,7 +2879,7 @@
       "sre": "07:26",
       "sse": "17:26",
       "tmin": 3.0,
-      "tmax": 8.0,
+      "tmax": 7.0,
       "wsd_max": 3.2
      },
      "20261209": {
@@ -2922,24 +2888,34 @@
       "sky_max": 4.0,
       "sre": "07:27",
       "sse": "17:27",
-      "tmin": -2.0,
-      "tmax": 3.0,
-      "wsd_max": 4.4
+      "tmin": -1.0,
+      "tmax": 2.0,
+      "wsd_max": 4.2
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:28",
       "sse": "17:28",
-      "tmin": -2.0,
+      "tmin": -1.0,
       "tmax": 2.0,
       "wsd_max": 3.8
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "sre": "07:29",
+      "sse": "17:29",
+      "tmin": -4.0,
       "tmax": 0.0,
+      "wsd_max": 1.7
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
       "wsd_max": 1.0
      }
     }
@@ -2950,113 +2926,13 @@
     "station": "대둔산(정상)",
     "alt": "878",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 15.0,
-      "wsd_max": 4.4
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.1mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 4.2
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 6.2
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 5.4
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 80,
-    "name": "마이산(정상)",
-    "station": "마이산(정상)",
-    "alt": "687",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 15.0,
-      "wsd_max": 4.2
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 2.0
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 3.3
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 7.0,
-      "wsd_max": 3.0
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 81,
-    "name": "모악산(정상)",
-    "station": "모악산(정상)",
-    "alt": "793",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 15.0,
-      "wsd_max": 2.9
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 2.4
+      "tmax": 10.0,
+      "wsd_max": 3.9
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -3064,20 +2940,28 @@
       "sky_max": 4.0,
       "tmin": 5.0,
       "tmax": 8.0,
-      "wsd_max": 2.8
+      "wsd_max": 5.9
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
+      "tmin": 4.0,
       "tmax": 8.0,
-      "wsd_max": 1.8
+      "wsd_max": 5.1
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "tmin": 3.0,
+      "tmax": 7.0,
+      "wsd_max": 2.4
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -3088,20 +2972,12 @@
     "station": "선운산",
     "alt": "336",
     "days": {
-     "20261207": {
-      "pcp": "1.3mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 14.0,
-      "tmax": 18.0,
-      "wsd_max": 2.8
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 13.0,
+      "tmin": 9.0,
+      "tmax": 11.0,
       "wsd_max": 5.0
      },
      "20261209": {
@@ -3109,205 +2985,29 @@
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 3.5
+      "tmax": 10.0,
+      "wsd_max": 3.0
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
-      "tmax": 12.0,
-      "wsd_max": 2.4
+      "tmax": 11.0,
+      "wsd_max": 2.2
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 8.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 83,
-    "name": "장안산(정상)",
-    "station": "장안산(정상)",
-    "alt": "1237",
-    "days": {
-     "20261207": {
-      "pcp": "1.3mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 4.2
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 12.0,
-      "wsd_max": 3.0
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 7.0,
-      "wsd_max": 5.9
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 3.9
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 84,
-    "name": "강천산(정상)",
-    "station": "강천산(정상)",
-    "alt": "584",
-    "days": {
-     "20261207": {
-      "pcp": "1.3mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 14.0,
-      "wsd_max": 2.7
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 2.8
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
+      "tmin": 6.0,
       "tmax": 9.0,
-      "wsd_max": 3.5
+      "wsd_max": 2.5
      },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 8.0,
-      "wsd_max": 3.3
-     },
-     "20261211": {
-      "pop_max": 60.0,
+     "20261212": {
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 5.0,
       "tmax": 5.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 85,
-    "name": "지리산(뱀사골)",
-    "station": "지리산(뱀사골)",
-    "alt": "492",
-    "days": {
-     "20261207": {
-      "pcp": "1.2mm",
-      "pop_max": 70.0,
-      "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 13.0,
-      "wsd_max": 3.4
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 2.3
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 8.0,
-      "wsd_max": 4.2
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 4.0
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 86,
-    "name": "지리산(정상)",
-    "station": "지리산(정상)",
-    "alt": "1915",
-    "days": {
-     "20261207": {
-      "pcp": "1.5mm",
-      "pop_max": 80.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 10.0,
-      "wsd_max": 2.1
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 11.0,
-      "wsd_max": 2.4
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 3.4
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 4.0,
-      "wsd_max": 2.7
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -3318,88 +3018,42 @@
     "station": "가야산",
     "alt": "1430",
     "days": {
-     "20261207": {
-      "pcp": "2.3mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 10.0,
-      "wsd_max": 1.5
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.3mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 5.0,
       "tmax": 9.0,
-      "wsd_max": 2.4
+      "wsd_max": 2.6
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "tmin": 1.0,
       "tmax": 5.0,
-      "wsd_max": 2.9
+      "wsd_max": 2.8
      },
      "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 3.0,
-      "wsd_max": 2.2
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 90,
-    "name": "가지산(정상)",
-    "station": "가지산(정상)",
-    "alt": "1240",
-    "days": {
-     "20261207": {
-      "pcp": "1.5mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 11.0,
-      "wsd_max": 3.2
-     },
-     "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 5.5
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 7.0,
-      "wsd_max": 5.9
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 5.1
+      "tmin": 1.0,
+      "tmax": 4.0,
+      "wsd_max": 2.1
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "tmin": 0.0,
+      "tmax": 4.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -3410,42 +3064,88 @@
     "station": "연화산(정상)",
     "alt": "524",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 15.0,
-      "wsd_max": 3.4
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "3.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 11.0,
-      "tmax": 18.0,
-      "wsd_max": 3.3
+      "tmax": 15.0,
+      "wsd_max": 3.2
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
-      "tmax": 11.0,
-      "wsd_max": 4.0
+      "tmax": 10.0,
+      "wsd_max": 3.8
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 6.0,
-      "tmax": 10.0,
-      "wsd_max": 3.4
+      "tmax": 11.0,
+      "wsd_max": 3.9
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
+      "tmin": 4.0,
+      "tmax": 11.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 4.0,
+      "tmax": 4.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 92,
+    "name": "신불산(정상)",
+    "station": "신불산(정상)",
+    "alt": "1159",
+    "days": {
+     "20261208": {
+      "pcp": "1.6mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 8.0,
+      "tmax": 12.0,
+      "wsd_max": 4.9
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 8.0,
+      "wsd_max": 5.4
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 4.0,
+      "tmax": 8.0,
+      "wsd_max": 4.7
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 8.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -3456,21 +3156,13 @@
     "station": "화왕산(정상)",
     "alt": "756",
     "days": {
-     "20261207": {
+     "20261208": {
       "pcp": "1.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 2.0
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 12.0,
-      "wsd_max": 3.2
+      "tmax": 11.0,
+      "wsd_max": 3.5
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -3478,66 +3170,28 @@
       "sky_max": 4.0,
       "tmin": 4.0,
       "tmax": 8.0,
-      "wsd_max": 4.0
+      "wsd_max": 4.1
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 3.4
+      "tmin": 4.0,
+      "tmax": 8.0,
+      "wsd_max": 3.5
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 94,
-    "name": "기백산(정상)",
-    "station": "기백산(정상)",
-    "alt": "1331",
-    "days": {
-     "20261207": {
-      "pcp": "1.7mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 1.4
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 12.0,
-      "wsd_max": 2.4
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 8.0,
-      "wsd_max": 3.2
+      "tmax": 7.0,
+      "wsd_max": 1.3
      },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 2.0
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -3548,42 +3202,42 @@
     "station": "황매산(정상)",
     "alt": "1108",
     "days": {
-     "20261207": {
-      "pcp": "1.2mm",
-      "pop_max": 70.0,
-      "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 10.0,
-      "wsd_max": 2.1
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 12.0,
-      "wsd_max": 3.9
+      "tmin": 6.0,
+      "tmax": 10.0,
+      "wsd_max": 3.7
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 7.0,
-      "wsd_max": 4.4
+      "tmax": 6.0,
+      "wsd_max": 4.3
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 5.0,
-      "wsd_max": 3.2
+      "tmax": 6.0,
+      "wsd_max": 3.6
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 3.0,
+      "tmin": 1.0,
+      "tmax": 6.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -3594,21 +3248,13 @@
     "station": "방어산(정상)",
     "alt": "530",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 14.0,
-      "wsd_max": 3.2
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 11.0,
-      "tmax": 17.0,
-      "wsd_max": 3.2
+      "tmax": 14.0,
+      "wsd_max": 3.4
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -3616,9 +3262,10 @@
       "sky_max": 4.0,
       "tmin": 7.0,
       "tmax": 10.0,
-      "wsd_max": 4.5
+      "wsd_max": 4.3
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 6.0,
@@ -3628,8 +3275,15 @@
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 6.0,
+      "tmin": 5.0,
+      "tmax": 11.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 4.0,
+      "tmax": 4.0,
       "wsd_max": 1.0
      }
     }
@@ -3640,42 +3294,42 @@
     "station": "봉명산(정상)",
     "alt": "407",
     "days": {
-     "20261207": {
-      "pcp": "1.5mm",
-      "pop_max": 70.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 14.0,
-      "wsd_max": 3.8
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 10.0,
-      "tmax": 18.0,
-      "wsd_max": 2.9
+      "tmax": 16.0,
+      "wsd_max": 3.3
      },
      "20261209": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
       "tmax": 10.0,
-      "wsd_max": 4.9
+      "wsd_max": 5.0
      },
      "20261210": {
+      "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
+      "tmin": 7.0,
       "tmax": 10.0,
-      "wsd_max": 4.5
+      "wsd_max": 4.4
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
+      "tmin": 4.0,
+      "tmax": 12.0,
+      "wsd_max": 1.1
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -3686,21 +3340,12 @@
     "station": "호구산(정상)",
     "alt": "618",
     "days": {
-     "20261207": {
-      "pcp": "1.7mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 14.0,
-      "tmax": 16.0,
-      "wsd_max": 4.5
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 11.0,
-      "tmax": 17.0,
-      "wsd_max": 4.6
+      "tmax": 16.0,
+      "wsd_max": 4.8
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -3711,17 +3356,25 @@
       "wsd_max": 5.5
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
-      "tmax": 10.0,
-      "wsd_max": 5.7
+      "tmax": 11.0,
+      "wsd_max": 5.2
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 8.0,
+      "tmin": 6.0,
+      "tmax": 12.0,
+      "wsd_max": 1.6
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": 5.0,
+      "tmax": 5.0,
       "wsd_max": 1.0
      }
     }
@@ -3732,42 +3385,42 @@
     "station": "천태산(정상)",
     "alt": "631",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 14.0,
-      "wsd_max": 3.9
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 13.0,
-      "wsd_max": 4.5
+      "tmin": 9.0,
+      "tmax": 12.0,
+      "wsd_max": 5.2
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 10.0,
-      "wsd_max": 5.6
+      "tmin": 7.0,
+      "tmax": 9.0,
+      "wsd_max": 5.7
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
+      "tmin": 7.0,
       "tmax": 10.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.0
      },
      "20261211": {
       "pop_max": 30.0,
-      "sky_max": 3.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
+      "sky_max": 4.0,
+      "tmin": 4.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 3.0,
+      "tmax": 3.0,
       "wsd_max": 1.0
      }
     }
@@ -3778,42 +3431,42 @@
     "station": "대성산(정상)",
     "alt": "599",
     "days": {
-     "20261207": {
-      "pcp": "1.1mm",
-      "pop_max": 80.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 2.5
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 9.0,
-      "tmax": 15.0,
-      "wsd_max": 3.8
+      "tmax": 13.0,
+      "wsd_max": 3.9
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
+      "tmin": 5.0,
+      "tmax": 9.0,
       "wsd_max": 3.7
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 4.0,
       "tmax": 8.0,
-      "wsd_max": 3.1
+      "wsd_max": 3.6
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "tmin": 3.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 3.0,
+      "tmax": 3.0,
       "wsd_max": 1.0
      }
     }
@@ -3824,42 +3477,42 @@
     "station": "무학산(정상)",
     "alt": "761",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 14.0,
-      "wsd_max": 3.2
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 10.0,
-      "tmax": 15.0,
-      "wsd_max": 2.5
+      "tmax": 12.0,
+      "wsd_max": 3.2
      },
      "20261209": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 6.0,
       "tmax": 10.0,
-      "wsd_max": 3.1
+      "wsd_max": 2.9
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 5.0,
-      "tmax": 9.0,
-      "wsd_max": 2.5
+      "tmax": 10.0,
+      "wsd_max": 2.9
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 6.0,
+      "tmin": 4.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 3.0,
+      "tmax": 3.0,
       "wsd_max": 1.0
      }
     }
@@ -3870,43 +3523,43 @@
     "station": "장산(정상)",
     "alt": "634",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 15.0,
-      "tmax": 16.0,
-      "wsd_max": 5.4
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 16.0,
-      "wsd_max": 6.4
+      "tmin": 12.0,
+      "tmax": 15.0,
+      "wsd_max": 6.9
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 9.0,
-      "tmax": 13.0,
+      "tmax": 12.0,
       "wsd_max": 8.1
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
       "tmax": 12.0,
-      "wsd_max": 7.3
+      "wsd_max": 6.1
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 11.0,
-      "wsd_max": 2.0
+      "tmin": 8.0,
+      "tmax": 12.0,
+      "wsd_max": 2.4
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": 6.0,
+      "tmax": 6.0,
+      "wsd_max": 1.0
      }
     }
    },
@@ -3916,42 +3569,42 @@
     "station": "금정산(정상)",
     "alt": "802",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 15.0,
-      "tmax": 16.0,
-      "wsd_max": 4.6
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.2mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 17.0,
-      "wsd_max": 4.5
+      "tmin": 11.0,
+      "tmax": 15.0,
+      "wsd_max": 5.1
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 12.0,
-      "wsd_max": 5.7
+      "tmax": 11.0,
+      "wsd_max": 5.8
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
+      "tmin": 8.0,
       "tmax": 12.0,
-      "wsd_max": 4.8
+      "wsd_max": 4.2
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 9.0,
+      "tmin": 6.0,
+      "tmax": 13.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": 5.0,
+      "tmax": 5.0,
       "wsd_max": 1.0
      }
     }
@@ -3962,25 +3615,15 @@
     "station": "주왕산(정상)",
     "alt": "722",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:21",
-      "sse": "17:21",
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 4.1
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.3mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:22",
       "sse": "17:22",
-      "tmin": 8.0,
-      "tmax": 12.0,
-      "wsd_max": 4.4
+      "tmin": 6.0,
+      "tmax": 11.0,
+      "wsd_max": 4.8
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -3989,23 +3632,33 @@
       "sre": "07:23",
       "sse": "17:23",
       "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 4.9
+      "tmax": 6.0,
+      "wsd_max": 4.7
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:24",
       "sse": "17:24",
       "tmin": 4.0,
       "tmax": 7.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.7
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "sre": "07:24",
+      "sse": "17:24",
+      "tmin": 2.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -4016,42 +3669,42 @@
     "station": "주왕산(탐방안내소)",
     "alt": "276",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 4.1
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 12.0,
-      "wsd_max": 4.4
+      "tmin": 6.0,
+      "tmax": 11.0,
+      "wsd_max": 4.8
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 4.9
+      "tmax": 6.0,
+      "wsd_max": 4.7
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 4.0,
       "tmax": 7.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.7
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "tmin": 2.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 10.0,
+      "sky_max": 1.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -4062,16 +3715,6 @@
     "station": "소백산(정상)",
     "alt": "1440",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:25",
-      "sse": "17:25",
-      "tmin": 7.0,
-      "tmax": 8.0,
-      "wsd_max": 2.7
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
@@ -4079,8 +3722,8 @@
       "sre": "07:26",
       "sse": "17:26",
       "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 1.2
+      "tmax": 6.0,
+      "wsd_max": 1.3
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -4088,24 +3731,34 @@
       "sky_max": 4.0,
       "sre": "07:27",
       "sse": "17:27",
-      "tmin": -2.0,
+      "tmin": -1.0,
       "tmax": 3.0,
-      "wsd_max": 1.4
+      "wsd_max": 1.1
      },
      "20261210": {
+      "pcp": "1.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:28",
       "sse": "17:28",
       "tmin": -2.0,
-      "tmax": 1.0,
-      "wsd_max": 1.1
+      "tmax": 2.0,
+      "wsd_max": 1.2
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "sre": "07:29",
+      "sse": "17:29",
+      "tmin": -2.0,
+      "tmax": 3.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -4116,42 +3769,42 @@
     "station": "소백산(관리사무소)",
     "alt": "439",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 10.0,
-      "wsd_max": 3.0
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 8.0,
-      "wsd_max": 1.6
+      "tmin": 4.0,
+      "tmax": 7.0,
+      "wsd_max": 1.8
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 5.0,
-      "wsd_max": 1.8
+      "tmin": 0.0,
+      "tmax": 4.0,
+      "wsd_max": 1.5
      },
      "20261210": {
+      "pcp": "1.4mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 2.0,
+      "tmin": 0.0,
+      "tmax": 3.0,
       "wsd_max": 1.3
      },
      "20261211": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
+      "tmin": 0.0,
+      "tmax": 4.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
      }
     }
@@ -4162,42 +3815,42 @@
     "station": "청량산(정상)",
     "alt": "870",
     "days": {
-     "20261207": {
-      "pcp": "1.2mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 11.0,
-      "wsd_max": 3.8
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "2.6mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 10.0,
-      "wsd_max": 5.9
+      "tmin": 5.0,
+      "tmax": 9.0,
+      "wsd_max": 6.0
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 6.0,
+      "tmax": 5.0,
       "wsd_max": 6.0
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 5.0,
-      "wsd_max": 5.3
+      "wsd_max": 5.1
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
+      "tmin": 2.0,
+      "tmax": 9.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -4208,668 +3861,8 @@
     "station": "문경새재(정상)",
     "alt": "730",
     "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 11.0,
-      "wsd_max": 2.6
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 2.9
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 8.0,
-      "wsd_max": 3.8
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 5.0,
-      "wsd_max": 2.8
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 111,
-    "name": "금오산(정상)",
-    "station": "금오산(정상)",
-    "alt": "977",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 11.0,
-      "wsd_max": 1.3
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 10.0,
-      "wsd_max": 3.0
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 8.0,
-      "wsd_max": 3.1
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 5.0,
-      "wsd_max": 1.6
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 112,
-    "name": "팔공산(정상)",
-    "station": "팔공산(정상)",
-    "alt": "1193",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 10.0,
-      "wsd_max": 4.1
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 10.0,
-      "wsd_max": 2.6
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 3.7
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 5.0,
-      "wsd_max": 2.4
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 113,
-    "name": "비슬산(정상)",
-    "station": "비슬산(정상)",
-    "alt": "1083",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 1.9
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 12.0,
-      "wsd_max": 3.4
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 4.3
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 6.0,
-      "wsd_max": 3.6
-     },
-     "20261211": {
-      "pop_max": 30.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 114,
-    "name": "운문산(정상)",
-    "station": "운문산(정상)",
-    "alt": "1188",
-    "days": {
-     "20261207": {
-      "pcp": "1.5mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 12.0,
-      "tmax": 13.0,
-      "wsd_max": 3.4
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 12.0,
-      "wsd_max": 5.1
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 5.6
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 4.9
-     },
-     "20261211": {
-      "pop_max": 30.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 115,
-    "name": "성인봉(정상)",
-    "station": "성인봉(정상)",
-    "alt": "984",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 7.3
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 12.0,
-      "wsd_max": 10.0
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 7.0,
-      "wsd_max": 9.7
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 7.0,
-      "wsd_max": 6.6
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
-      "wsd_max": 2.0
-     }
-    }
-   },
-   {
-    "no": 116,
-    "name": "백암산(정상)",
-    "station": "백암산(정상)",
-    "alt": "1004",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 3.6
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 12.0,
-      "wsd_max": 6.1
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 8.0,
-      "wsd_max": 5.7
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 7.0,
-      "wsd_max": 4.6
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 6.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 117,
-    "name": "토함산(정상)",
-    "station": "토함산(정상)",
-    "alt": "745",
-    "days": {
-     "20261207": {
-      "pcp": "1.1mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 14.0,
-      "wsd_max": 4.1
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 13.0,
-      "wsd_max": 5.2
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 6.1
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 9.0,
-      "wsd_max": 5.3
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 8.0,
-      "tmax": 8.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 118,
-    "name": "한라산(정상)",
-    "station": "한라산(정상)",
-    "alt": "1950",
-    "days": {
-     "20261207": {
-      "pcp": "5.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:24",
-      "sse": "17:24",
-      "tmin": 11.0,
-      "tmax": 14.0,
-      "wsd_max": 5.8
-     },
-     "20261208": {
-      "pop_max": 30.0,
-      "sky_max": 4.0,
-      "sre": "07:25",
-      "sse": "17:25",
-      "tmin": 4.0,
-      "tmax": 11.0,
-      "wsd_max": 4.7
-     },
-     "20261209": {
-      "pcp": "1.2mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:26",
-      "sse": "17:26",
-      "tmin": 3.0,
-      "tmax": 6.0,
-      "wsd_max": 3.6
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sre": "07:26",
-      "sse": "17:26",
-      "tmin": 1.0,
-      "tmax": 4.0,
-      "wsd_max": 2.0
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 120,
-    "name": "백운산(포천)",
-    "station": "백운산(포천)",
-    "alt": "903",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 6.0,
-      "wsd_max": 4.6
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 5.0,
-      "wsd_max": 4.1
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "sno": "1.0cm 미만",
-      "tmin": 0.0,
-      "tmax": 3.0,
-      "wsd_max": 4.6
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 2.0,
-      "wsd_max": 3.8
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 121,
-    "name": "화악산(중봉)",
-    "station": "화악산(중봉)",
-    "alt": "1446.1",
-    "days": {
-     "20261207": {
-      "pcp": "1.2mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 4.0,
-      "wsd_max": 3.4
-     },
-     "20261208": {
-      "pcp": "1.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 3.0,
-      "wsd_max": 3.3
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 3.8
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": -1.0,
-      "wsd_max": 2.9
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": -2.0,
-      "tmax": -2.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 122,
-    "name": "감악산",
-    "station": "감악산",
-    "alt": "675",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 9.0,
-      "wsd_max": 4.6
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 7.0,
-      "wsd_max": 3.9
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 3.3
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 5.0,
-      "wsd_max": 2.2
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 2.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 123,
-    "name": "축령산",
-    "station": "축령산",
-    "alt": "887",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 8.0,
-      "wsd_max": 4.3
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 6.0,
-      "wsd_max": 4.3
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 4.7
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 2.0,
-      "wsd_max": 3.7
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 1.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 124,
-    "name": "유명산",
-    "station": "유명산",
-    "alt": "864",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 6.0,
-      "tmax": 9.0,
-      "wsd_max": 3.6
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 6.0,
-      "wsd_max": 4.0
-     },
-     "20261209": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 4.0,
-      "wsd_max": 3.4
-     },
-     "20261210": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": -2.0,
-      "tmax": 1.0,
-      "wsd_max": 2.2
-     },
-     "20261211": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 125,
-    "name": "관악산",
-    "station": "관악산",
-    "alt": "632.2",
-    "days": {
-     "20261207": {
-      "pcp": "1.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 11.0,
-      "wsd_max": 3.0
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.8mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
@@ -4880,11 +3873,620 @@
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
+      "tmin": 3.0,
       "tmax": 7.0,
-      "wsd_max": 3.5
+      "wsd_max": 3.9
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 5.0,
+      "wsd_max": 2.7
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 7.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 111,
+    "name": "금오산(정상)",
+    "station": "금오산(정상)",
+    "alt": "977",
+    "days": {
+     "20261208": {
+      "pcp": "1.4mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 7.0,
+      "tmax": 10.0,
+      "wsd_max": 2.7
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 7.0,
+      "wsd_max": 2.9
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 6.0,
+      "wsd_max": 1.9
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 7.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 112,
+    "name": "팔공산(정상)",
+    "station": "팔공산(정상)",
+    "alt": "1193",
+    "days": {
+     "20261208": {
+      "pcp": "1.1mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 6.0,
+      "tmax": 9.0,
+      "wsd_max": 2.5
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 6.0,
+      "wsd_max": 3.2
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 6.0,
+      "wsd_max": 2.4
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 5.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 10.0,
+      "sky_max": 1.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 113,
+    "name": "비슬산(정상)",
+    "station": "비슬산(정상)",
+    "alt": "1083",
+    "days": {
+     "20261208": {
+      "pcp": "1.1mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 7.0,
+      "tmax": 10.0,
+      "wsd_max": 3.8
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 7.0,
+      "wsd_max": 4.5
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 7.0,
+      "wsd_max": 3.6
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 6.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 114,
+    "name": "운문산(정상)",
+    "station": "운문산(정상)",
+    "alt": "1188",
+    "days": {
+     "20261208": {
+      "pcp": "1.4mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 7.0,
+      "tmax": 12.0,
+      "wsd_max": 5.1
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 4.0,
+      "tmax": 7.0,
+      "wsd_max": 5.6
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 8.0,
+      "wsd_max": 4.5
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 1.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 115,
+    "name": "성인봉(정상)",
+    "station": "성인봉(정상)",
+    "alt": "984",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 6.0,
+      "tmax": 11.0,
+      "wsd_max": 10.5
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 5.0,
+      "wsd_max": 9.2
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 8.0,
+      "wsd_max": 7.1
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 8.0,
+      "tmax": 9.0,
+      "wsd_max": 6.6
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 9.0,
+      "tmax": 9.0,
+      "wsd_max": 2.0
+     }
+    }
+   },
+   {
+    "no": 116,
+    "name": "백암산(정상)",
+    "station": "백암산(정상)",
+    "alt": "1004",
+    "days": {
+     "20261208": {
+      "pcp": "2.6mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 7.0,
+      "tmax": 11.0,
+      "wsd_max": 6.5
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 4.0,
+      "tmax": 7.0,
+      "wsd_max": 5.5
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 4.0,
+      "tmax": 7.0,
+      "wsd_max": 4.2
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 4.0,
+      "tmax": 11.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 117,
+    "name": "토함산(정상)",
+    "station": "토함산(정상)",
+    "alt": "745",
+    "days": {
+     "20261208": {
+      "pcp": "2.0mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 9.0,
+      "tmax": 13.0,
+      "wsd_max": 6.6
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 6.0,
+      "tmax": 9.0,
+      "wsd_max": 6.0
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 6.0,
+      "tmax": 9.0,
+      "wsd_max": 4.8
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 4.0,
+      "tmax": 11.0,
+      "wsd_max": 2.2
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 3.0,
+      "tmax": 3.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 118,
+    "name": "한라산(정상)",
+    "station": "한라산(정상)",
+    "alt": "1950",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sre": "07:25",
+      "sse": "17:25",
+      "tmin": 3.0,
+      "tmax": 7.0,
+      "wsd_max": 5.7
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sre": "07:26",
+      "sse": "17:26",
+      "tmin": 3.0,
+      "tmax": 6.0,
+      "wsd_max": 3.9
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sre": "07:26",
+      "sse": "17:26",
+      "tmin": 1.0,
+      "tmax": 4.0,
+      "wsd_max": 3.5
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sre": "07:27",
+      "sse": "17:27",
+      "tmin": -1.0,
+      "tmax": 3.0,
+      "wsd_max": 3.2
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
+      "wsd_max": 2.0
+     }
+    }
+   },
+   {
+    "no": 120,
+    "name": "백운산(포천)",
+    "station": "백운산(포천)",
+    "alt": "903",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 3.0,
+      "wsd_max": 4.1
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sno": "1.0cm 미만",
+      "tmin": 0.0,
+      "tmax": 2.0,
+      "wsd_max": 4.7
+     },
+     "20261210": {
+      "pcp": "1.1mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sno": "1.0cm 미만",
+      "tmin": 0.0,
+      "tmax": 1.0,
+      "wsd_max": 3.7
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": -2.0,
+      "tmax": 3.0,
+      "wsd_max": 1.7
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 121,
+    "name": "화악산(중봉)",
+    "station": "화악산(중봉)",
+    "alt": "1446.1",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 2.0,
+      "wsd_max": 3.3
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": 0.0,
+      "wsd_max": 4.1
+     },
+     "20261210": {
+      "pcp": "1.1mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": -3.0,
+      "tmax": -1.0,
+      "wsd_max": 2.9
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": -6.0,
+      "tmax": 1.0,
+      "wsd_max": 1.4
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 122,
+    "name": "감악산",
+    "station": "감악산",
+    "alt": "675",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 5.0,
+      "tmax": 6.0,
+      "wsd_max": 4.0
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 6.0,
+      "wsd_max": 3.3
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 4.0,
+      "wsd_max": 2.4
+     },
+     "20261211": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 1.0,
+      "tmax": 7.0,
+      "wsd_max": 1.2
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 124,
+    "name": "유명산",
+    "station": "유명산",
+    "alt": "864",
+    "days": {
+     "20261208": {
+      "pcp": "1.3mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 3.0,
+      "tmax": 5.0,
+      "wsd_max": 4.2
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 3.2
+     },
+     "20261210": {
+      "pcp": "1.0mm",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 0.0,
+      "tmax": 2.0,
+      "wsd_max": 2.4
+     },
+     "20261211": {
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": -1.0,
+      "tmax": 5.0,
+      "wsd_max": 1.4
+     },
+     "20261212": {
+      "pop_max": 10.0,
+      "sky_max": 1.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
+    "no": 125,
+    "name": "관악산",
+    "station": "관악산",
+    "alt": "632.2",
+    "days": {
+     "20261208": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 7.0,
+      "tmax": 9.0,
+      "wsd_max": 3.0
+     },
+     "20261209": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "tmin": 4.0,
+      "tmax": 7.0,
+      "wsd_max": 3.2
+     },
+     "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
@@ -4892,10 +4494,17 @@
       "wsd_max": 2.5
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 4.0,
+      "tmin": 2.0,
+      "tmax": 9.0,
+      "wsd_max": 1.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -4906,42 +4515,42 @@
     "station": "황석산",
     "alt": "1193",
     "days": {
-     "20261207": {
-      "pcp": "2.0mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 11.0,
-      "tmax": 12.0,
-      "wsd_max": 2.2
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 13.0,
-      "wsd_max": 2.9
+      "tmax": 12.0,
+      "wsd_max": 2.6
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
+      "tmin": 4.0,
       "tmax": 8.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.4
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 7.0,
-      "wsd_max": 2.5
+      "wsd_max": 2.4
      },
      "20261211": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
-      "tmax": 5.0,
+      "tmin": 1.0,
+      "tmax": 7.0,
+      "wsd_max": 1.3
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -4952,21 +4561,13 @@
     "station": "재약산",
     "alt": "1078",
     "days": {
-     "20261207": {
-      "pcp": "1.5mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 12.0,
-      "wsd_max": 3.2
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.5mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 7.0,
       "tmax": 11.0,
-      "wsd_max": 6.0
+      "wsd_max": 5.9
      },
      "20261209": {
       "pcp": "1.0mm 미만",
@@ -4977,17 +4578,25 @@
       "wsd_max": 6.3
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
-      "tmax": 6.0,
+      "tmax": 7.0,
       "wsd_max": 5.4
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 6.0,
+      "tmin": 1.0,
       "tmax": 6.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": 0.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      }
     }
@@ -4998,42 +4607,42 @@
     "station": "천성산",
     "alt": "915",
     "days": {
-     "20261207": {
-      "pcp": "1.2mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 13.0,
-      "wsd_max": 3.9
-     },
      "20261208": {
-      "pcp": "1.0mm 미만",
+      "pcp": "1.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 9.0,
       "tmax": 13.0,
-      "wsd_max": 5.5
+      "wsd_max": 5.4
      },
      "20261209": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
+      "tmin": 6.0,
       "tmax": 9.0,
-      "wsd_max": 6.3
+      "wsd_max": 6.2
      },
      "20261210": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 5.0,
+      "tmin": 6.0,
       "tmax": 9.0,
-      "wsd_max": 5.3
+      "wsd_max": 5.5
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 7.0,
-      "tmax": 7.0,
+      "tmin": 4.0,
+      "tmax": 10.0,
+      "wsd_max": 2.0
+     },
+     "20261212": {
+      "pop_max": 20.0,
+      "sky_max": 3.0,
+      "tmin": 2.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      }
     }
@@ -5044,20 +4653,12 @@
     "station": "지리산(사량도)",
     "alt": "399",
     "days": {
-     "20261207": {
-      "pcp": "2.5mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 15.0,
-      "tmax": 16.0,
-      "wsd_max": 5.1
-     },
      "20261208": {
       "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 18.0,
+      "tmin": 12.0,
+      "tmax": 17.0,
       "wsd_max": 3.8
      },
      "20261209": {
@@ -5072,61 +4673,22 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 8.0,
-      "tmax": 11.0,
-      "wsd_max": 5.3
-     },
-     "20261211": {
-      "pop_max": 30.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 9.0,
-      "wsd_max": 1.0
-     }
-    }
-   },
-   {
-    "no": 130,
-    "name": "미륵산",
-    "station": "미륵산",
-    "alt": "458",
-    "days": {
-     "20261207": {
-      "pcp": "1.5mm",
-      "pop_max": 80.0,
-      "sky_max": 4.0,
-      "tmin": 15.0,
-      "tmax": 17.0,
-      "wsd_max": 6.3
-     },
-     "20261208": {
-      "pcp": "1.0mm 미만",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 13.0,
-      "tmax": 18.0,
-      "wsd_max": 4.8
-     },
-     "20261209": {
-      "pcp": "1.2mm",
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 10.0,
       "tmax": 13.0,
-      "wsd_max": 7.6
-     },
-     "20261210": {
-      "pop_max": 30.0,
-      "sky_max": 4.0,
-      "tmin": 9.0,
-      "tmax": 12.0,
-      "wsd_max": 6.2
+      "wsd_max": 5.7
      },
      "20261211": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 10.0,
-      "tmax": 10.0,
-      "wsd_max": 2.0
+      "tmin": 7.0,
+      "tmax": 13.0,
+      "wsd_max": 2.5
+     },
+     "20261212": {
+      "pop_max": 30.0,
+      "sky_max": 3.0,
+      "tmin": 7.0,
+      "tmax": 7.0,
+      "wsd_max": 1.0
      }
     }
    }
