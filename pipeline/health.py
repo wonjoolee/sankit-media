@@ -102,6 +102,28 @@ try:
 except Exception as e:
     bad.append(f'산악예보 파일을 읽지 못했다 ({e})')
 
+# 6-2) 댓글 — 2026-12-08: 12개가 몇 주째 답 없이 쌓여 있었다(MEC 전 직원이 쓴 긴 글 포함).
+# 댓글 '수' 만 세고 본문을 읽지 않아서다. 새로 들어온 것을 아침 보고에 올린다.
+try:
+    _cm = open('research/comments.md', encoding='utf-8').read().splitlines()
+    _cm = [l for l in _cm if l.startswith('- [')]
+    _mark = 'pipeline/comments_seen.txt'
+    _prev = 0
+    try:
+        _prev = int(open(_mark).read().strip())
+    except Exception:
+        pass
+    _new = len(_cm) - _prev
+    if _new > 0:
+        warn.append(f'새 댓글 {_new}개 — research/comments.md 를 읽고 답하라')
+        for _l in _cm[-min(_new, 3):]:
+            warn.append('   ' + _l[2:120])
+        open(_mark, 'w').write(str(len(_cm)))
+    else:
+        ok.append(f'댓글 {len(_cm)}개 · 새 것 없음')
+except FileNotFoundError:
+    pass
+
 # 7) 사진 — 2026-12-04 마무트 기사를 사진 0장으로 내보냈다. 창고에는 639장이 있었다.
 dry, wet = [], []
 for sl in done:
