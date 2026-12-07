@@ -17,7 +17,11 @@ except Exception:
 if not os.environ.get("FORCE_STATS") and _prev and (_n - _prev) < datetime.timedelta(hours=2, minutes=50):
     raise SystemExit(0)
 open(_last, "w").write(_n.isoformat())
-q = urllib.parse.urlencode({"fields": "id,like_count,comments_count", "limit": 100, "access_token": T})
+# 2026-12-08: 댓글 '수' 만 받고 '내용' 은 안 받고 있었다. KIT 088 에서 "빠진 브랜드가
+# 있으면 댓글로 알려 달라" 고 약속해 놓고 읽지 않으면 약속을 깬 것이다.
+# 댓글이 달린 글의 본문을 research/comments.md 에 모은다 — 사람이 읽고 답한다.
+q = urllib.parse.urlencode({"fields": "id,like_count,comments_count,permalink,caption",
+                            "limit": 100, "access_token": T})
 with urllib.request.urlopen(f"https://graph.facebook.com/v21.0/{U}/media?{q}", timeout=60) as r:
     m = {x["id"]: x for x in json.load(r).get("data", [])}
 # 저장·도달·공유: 인사이트 권한(instagram_manage_insights)이 있을 때만. 호출 수를 아끼려고 하루 한 번(09시대), 최근 14일 게시물만.
@@ -60,3 +64,33 @@ for p in sorted(glob.glob(os.path.join(ROOT, "queue", "20*", "slot*", "posted.js
 with open(os.path.join(ROOT, "pipeline", "stats.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f); w.writerow(["date", "slot", "kind", "title", "type", "role", "format", "hook", "likes", "comments", "saved", "reach", "shares", "posted_at"]); w.writerows(rows)
 print("stats rows", len(rows))
+
+# 댓글 본문 모으기 (댓글이 1개 이상인 글만)
+try:
+    lines, seen = [], set()
+    cp = os.path.join(ROOT, "research", "comments.md")
+    if os.path.exists(cp):
+        seen = {l.strip() for l in open(cp, encoding="utf-8") if l.startswith("- [")}
+    for mid, x in m.items():
+        if not x.get("comments_count"):
+            continue
+        cq = urllib.parse.urlencode({"fields": "text,username,timestamp", "access_token": T})
+        try:
+            with urllib.request.urlopen(
+                    f"https://graph.facebook.com/v21.0/{mid}/comments?{cq}", timeout=30) as r:
+                for c in json.load(r).get("data", []):
+                    one = (f"- [{c.get('timestamp','')[:16]}] @{c.get('username','?')}: "
+                           f"{(c.get('text') or '').strip()}  ({x.get('permalink','')})")
+                    if one.strip() not in seen:
+                        lines.append(one)
+        except Exception as e:
+            print(f"댓글을 못 읽었다 {mid}: {type(e).__name__}")
+    if lines:
+        os.makedirs(os.path.join(ROOT, "research"), exist_ok=True)
+        with open(cp, "a", encoding="utf-8") as f:
+            f.write("\n".join(lines) + "\n")
+        print(f"::warning::새 댓글 {len(lines)}개 — research/comments.md 를 보고 답하라")
+        for l in lines:
+            print("   " + l[:150])
+except Exception as e:
+    print(f"댓글 수집 실패: {type(e).__name__}: {e}")
