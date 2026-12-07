@@ -91,6 +91,6 @@ try:
             f.write("\n".join(lines) + "\n")
         print(f"::warning::새 댓글 {len(lines)}개 — research/comments.md 를 보고 답하라")
         for l in lines:
-            print("   " + l[:150])
+            print("   " + l.replace("\n", " / "))
 except Exception as e:
     print(f"댓글 수집 실패: {type(e).__name__}: {e}")
