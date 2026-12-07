@@ -38,8 +38,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-09,slot2,carousel,SANKIT · START HERE,guide,broad,,statement,,,,,,09:43
 2026-11-09,slot2,reel,SANKIT · START HERE,guide,broad,,statement,,,,,,09:43
 2026-11-09,slot3,carousel,KIT 034 · SHIFFRIN'S EXPLORATION SEASON,news,broad,,question,,,,,,20:59
-2026-11-09,slot3,reel,KIT 034 · SHIFFRIN'S EXPLORATION SEASON,news,broad,,question,0,0,,,,20:59
-2026-11-10,slot1,carousel,KIT 035 · GARMIN MARQ (GEN 3),product,narrow,,number,2,0,,,,07:29
+2026-11-09,slot3,reel,KIT 034 · SHIFFRIN'S EXPLORATION SEASON,news,broad,,question,,,,,,20:59
+2026-11-10,slot1,carousel,KIT 035 · GARMIN MARQ (GEN 3),product,narrow,,number,,,,,,07:29
 2026-11-10,slot1,reel,KIT 035 · GARMIN MARQ (GEN 3),product,narrow,,number,1,0,,,,07:29
 2026-11-10,slot2,carousel,KIT 036 · HIGH1 RESORT 20TH SEASON,news,broad,,number,3,0,,,,12:09
 2026-11-10,slot2,reel,KIT 036 · HIGH1 RESORT 20TH SEASON,news,broad,,number,0,0,,,,12:09
@@ -103,7 +103,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-25,slot2,carousel,KIT 016 · SANKIT GUIDE,,broad,E,,,,,,,13:46
 2026-11-25,slot2,reel,KIT 016 · SANKIT GUIDE,,broad,E,,4,0,,,,13:46
 2026-11-25,slot3,carousel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,22,1,,,,21:50
-2026-11-25,slot3,reel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,28,0,,,,21:50
+2026-11-25,slot3,reel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,29,0,,,,21:50
 2026-11-25,slot4,carousel,산킷 뉴스 11월 25일 수요일 ⛰️,,broad,E,,,,,,,08:19
 2026-11-26,slot1,carousel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,,,,,,09:38
 2026-11-26,slot1,reel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,7,0,,,,09:38
@@ -120,35 +120,37 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-28,slot1,reel,산킷 뉴스 11월 28일 토요일 ⛰️,,broad,E,,10,0,,,,07:32
 2026-11-29,slot1,carousel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,,,,,,07:29
 2026-11-29,slot1,reel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,7,0,,,,07:29
-2026-11-29,slot5,carousel,"설악산 정상은 -8℃, 월출산 들머리는 +3℃였습니다 (KIT 077)",,broad,E,,16,2,,,,17:59
+2026-11-29,slot5,carousel,"설악산 정상은 -8℃, 월출산 들머리는 +3℃였습니다 (KIT 077)",,broad,E,,17,2,,,,17:59
 2026-11-30,slot1,carousel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,,,,,,08:00
 2026-11-30,slot1,reel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,7,0,,,,08:00
-2026-11-30,slot2,carousel,"흘림골, 이제 예약 없이 걷는다 (KIT 078)",guide,broad,E,contrast,31,0,,,,22:38
-2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,17,0,,,,21:00
+2026-11-30,slot2,carousel,"흘림골, 이제 예약 없이 걷는다 (KIT 078)",guide,broad,E,contrast,32,0,,,,22:38
+2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,18,0,,,,21:00
 2026-12-01,slot1,reel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,6,0,,,,21:00
-2026-12-01,slot2,carousel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,9,0,,,,22:25
-2026-12-01,slot2,reel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,9,0,,,,22:25
-2026-12-02,slot1,carousel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,13,0,,,,08:12
+2026-12-01,slot2,carousel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,10,0,,,,22:25
+2026-12-01,slot2,reel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,8,0,,,,22:25
+2026-12-02,slot1,carousel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,14,0,,,,08:12
 2026-12-02,slot1,reel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,7,0,,,,08:12
-2026-12-02,slot2,carousel,"미국 650달러 재킷, 한국에선 아직 안 보인다 (KIT 081)",product,narrow,A,number,11,0,,,,12:17
-2026-12-02,slot3,carousel,브라질 선수가 1위로 비버크릭에 간다 (KIT 082),news,broad,C,number,10,0,,,,21:08
+2026-12-02,slot2,carousel,"미국 650달러 재킷, 한국에선 아직 안 보인다 (KIT 081)",product,narrow,A,number,12,0,,,,12:17
+2026-12-02,slot3,carousel,브라질 선수가 1위로 비버크릭에 간다 (KIT 082),news,broad,C,number,11,0,,,,21:08
 2026-12-03,slot1,carousel,산킷 뉴스 12월 3일 목요일 ⛰️,,broad,E,,,,,,,08:08
 2026-12-03,slot1,reel,산킷 뉴스 12월 3일 목요일 ⛰️,,broad,E,,8,0,,,,08:08
-2026-12-03,slot2,carousel,"주말 23곳 모두 비, 그래도 갈 곳 넷 (이번 주 산킷 #3)",weekly,broad,E,contrast,15,0,,,,12:10
+2026-12-03,slot2,carousel,"주말 23곳 모두 비, 그래도 갈 곳 넷 (이번 주 산킷 #3)",weekly,broad,E,contrast,16,0,,,,12:10
 2026-12-03,slot3,carousel,"브랜드는 여럿, 들여오는 곳은 하나 (KIT 083)",guide,narrow,D,number,,,,,,21:01
 2026-12-04,slot1,carousel,산킷 뉴스 12월 4일 금요일 ⛰️,,broad,E,,,,,,,08:00
 2026-12-04,slot1,reel,산킷 뉴스 12월 4일 금요일 ⛰️,,broad,E,,7,0,,,,08:00
 2026-12-04,slot2,carousel,"마무트 전자식 눈사태 에어백 배낭, 미국 1,499달러 (KIT 084)",product,narrow,A,number,,,,,,12:10
-2026-12-04,slot3,carousel,"주말 정상 날씨 #4 — 일요일 아침, 산 113곳 모두 영상 (KIT ",weekly,broad,E,number,45,0,,,,21:00
-2026-12-05,slot1,carousel,산킷 뉴스 12월 5일 토요일 ⛰️,,broad,E,,10,0,,,,08:00
+2026-12-04,slot3,carousel,"주말 정상 날씨 #4 — 일요일 아침, 산 113곳 모두 영상 (KIT ",weekly,broad,E,number,46,0,,,,21:00
+2026-12-05,slot1,carousel,산킷 뉴스 12월 5일 토요일 ⛰️,,broad,E,,11,0,,,,08:00
 2026-12-05,slot1,reel,산킷 뉴스 12월 5일 토요일 ⛰️,,broad,E,,2,0,,,,08:00
-2026-12-05,slot4,carousel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,7,0,,,,09:59
+2026-12-05,slot4,carousel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,8,0,,,,09:59
 2026-12-05,slot4,reel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,10,0,,,,09:59
-2026-12-06,slot1,carousel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,11,0,,,,07:59
+2026-12-06,slot1,carousel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,12,0,,,,07:59
 2026-12-06,slot1,reel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,6,0,,,,07:59
-2026-12-06,slot5,carousel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,18,0,,,,17:59
-2026-12-06,slot5,reel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,14,0,,,,17:59
-2026-12-07,slot1,carousel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,5,0,,,,07:59
-2026-12-07,slot1,reel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,4,0,,,,07:59
-2026-12-07,slot4,carousel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,3,0,,,,10:00
-2026-12-07,slot4,reel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,2,0,,,,10:00
+2026-12-06,slot5,carousel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,20,0,,,,17:59
+2026-12-06,slot5,reel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,16,0,,,,17:59
+2026-12-07,slot1,carousel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,8,0,,,,07:59
+2026-12-07,slot1,reel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,6,0,,,,07:59
+2026-12-07,slot2,carousel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,7,0,,,,12:09
+2026-12-07,slot2,reel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,2,0,,,,12:09
+2026-12-07,slot4,carousel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,7,0,,,,10:00
+2026-12-07,slot4,reel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,5,0,,,,10:00
