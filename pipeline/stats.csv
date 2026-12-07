@@ -152,5 +152,5 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-07,slot1,reel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,6,0,,,,07:59
 2026-12-07,slot2,carousel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,9,0,,,,12:09
 2026-12-07,slot2,reel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,3,1,,,,12:09
-2026-12-07,slot4,carousel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,9,0,,,,10:00
-2026-12-07,slot4,reel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,5,0,,,,10:00
+2026-12-07,slot4,carousel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,10,0,,,,10:00
+2026-12-07,slot4,reel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,6,0,,,,10:00
