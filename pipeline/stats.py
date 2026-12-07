@@ -80,7 +80,8 @@ try:
                     f"https://graph.facebook.com/v21.0/{mid}/comments?{cq}", timeout=30) as r:
                 for c in json.load(r).get("data", []):
                     one = (f"- [{c.get('timestamp','')[:16]}] @{c.get('username','?')}: "
-                           f"{(c.get('text') or '').strip()}  ({x.get('permalink','')})")
+                           f"{' / '.join(l.strip() for l in (c.get('text') or '').splitlines() if l.strip())}"
+                           f"  ({x.get('permalink','')})")
                     if one.strip() not in seen:
                         lines.append(one)
         except Exception as e:
