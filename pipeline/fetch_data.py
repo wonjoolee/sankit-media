@@ -256,6 +256,21 @@ def mountain_weather():
     if len(out) < len(MTN) * 0.6:
         print(f"::error::산악예보가 {len(out)}/{len(MTN)}곳밖에 안 들어왔다 — "
               f"설악산·한라산 등 주요 산이 빠졌을 수 있다")
+    # 2026-12-09: 적게 받은 회차가 많이 받은 회차를 덮어쓰고 있었다.
+    # fetch-data 가 101곳을 받아 놨는데 뉴스 빌드가 64곳으로 덮어 한라산·덕유산이
+    # 사라졌다. 같은 날 자료면 합친다 — 이번에 못 받은 지점은 있던 것을 남긴다.
+    try:
+        _old = json.load(open(os.path.join(ROOT, "data", "latest", "mountain_weather.json"),
+                              encoding="utf-8"))["data"]
+        if str(_old.get("base", ""))[:8] == bd:
+            _have = {m["name"] for m in out}
+            _kept = [m for m in _old.get("mountains", []) if m["name"] not in _have]
+            if _kept:
+                print(f"이번에 못 받은 {len(_kept)}곳은 같은 날 앞 회차 자료를 남긴다")
+                out = out + _kept
+    except Exception:
+        pass
+    print(f"저장 {len(out)}곳")
     save("latest/mountain_weather.json", {"base": bd + bt, "note": "기상청 산악예보(정상부). wsd m/s, pop %, sky 1맑음 3구름많음 4흐림", "mountains": out})
 
 if __name__ == "__main__":
