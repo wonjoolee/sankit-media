@@ -95,6 +95,10 @@ jobs:
             git commit -m "story images $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 15
           fi
       - name: 오늘의 산 (slot4) + 사진 보장
+        # 2026-12-09: 이 단계가 죽으면서 08:00 뉴스 게시까지 막혔다.
+        # 글 하나를 못 만드는 것보다 그날 게시가 통째로 멈추는 게 훨씬 나쁘다.
+        # 실패는 ::error:: 로 남기되 게시는 계속 간다.
+        continue-on-error: true
         timeout-minutes: 10
         run: |
           H=$(TZ=Asia/Seoul date +%H)
@@ -108,8 +112,13 @@ jobs:
           # 삼켜 kit.html·post.json 만 커밋됐다. 캐러셀에 올릴 이미지가 없어
           # 10시 게시가 통째로 실패했다. 여기서 직접 깔고, 실패는 그대로 터뜨린다.
           pip install -q pillow
+          # npm i 가 빠져 있었다 — npx install 은 브라우저만 받고 playwright
+          # 모듈은 깔지 않는다. render.js 의 require('playwright') 가 그래서 죽었다.
+          npm i -s playwright@1.56.1
           npx -y playwright@1.56.1 install --with-deps chromium \
             || npx -y playwright@1.56.1 install chromium
+          node -e "require('playwright').chromium.executablePath()" || {
+            echo "::error::playwright 준비 실패 — 오늘의 산을 만들지 못한다"; exit 1; }
           python3 pipeline/ensure_photo_post.py
           N=$(ls "queue/$D/slot4"/[0-9][0-9].jpg 2>/dev/null | wc -l)
           if [ "$N" -lt 3 ]; then
