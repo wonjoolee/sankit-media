@@ -46,8 +46,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-10,slot3,carousel,KIT 037 · SEOUL SUBWAY HIKES,guide,broad,,number,,,,,,20:59
 2026-11-10,slot3,reel,KIT 037 · SEOUL SUBWAY HIKES,guide,broad,,number,,,,,,20:59
 2026-11-11,slot1,carousel,"토요일 설악산·오대산·덕유산·한라산 등 23곳 모두 비, 맑은 날은 목요",news,broad,E,number,,,,,,07:29
-2026-11-11,slot1,reel,"토요일 설악산·오대산·덕유산·한라산 등 23곳 모두 비, 맑은 날은 목요",news,broad,E,number,1,0,,,,07:29
-2026-11-11,slot2,carousel,"스키장에 선 노란 표지판, 무슨 뜻일까 (KIT 040)",owner,broad,guide,question,4,0,,,,12:09
+2026-11-11,slot1,reel,"토요일 설악산·오대산·덕유산·한라산 등 23곳 모두 비, 맑은 날은 목요",news,broad,E,number,,,,,,07:29
+2026-11-11,slot2,carousel,"스키장에 선 노란 표지판, 무슨 뜻일까 (KIT 040)",owner,broad,guide,question,,,,,,12:09
 2026-11-11,slot2,reel,"스키장에 선 노란 표지판, 무슨 뜻일까 (KIT 040)",owner,broad,guide,question,3,0,,,,12:09
 2026-11-11,slot3,carousel,"핀란드 레비 월드컵 회전 개막전, 이번 주말 토·일 저녁 18시·21시(",news,broad,C,number,2,0,,,,21:00
 2026-11-12,slot1,carousel,"오늘 오대산, 비 올 확률 0% (KIT 041)",guide,broad,E,number,5,0,,,,07:29
@@ -124,7 +124,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-30,slot1,carousel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,,,,,,08:00
 2026-11-30,slot1,reel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,7,0,,,,08:00
 2026-11-30,slot2,carousel,"흘림골, 이제 예약 없이 걷는다 (KIT 078)",guide,broad,E,contrast,32,0,,,,22:38
-2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,18,0,,,,21:00
+2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,19,0,,,,21:00
 2026-12-01,slot1,reel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,6,0,,,,21:00
 2026-12-01,slot2,carousel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,10,0,,,,22:25
 2026-12-01,slot2,reel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,8,0,,,,22:25
@@ -158,5 +158,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-08,slot1,reel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,5,0,,,,08:00
 2026-12-08,slot2,carousel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,7,0,,,,12:11
 2026-12-08,slot2,reel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,15,0,,,,12:11
-2026-12-08,slot4,carousel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,6,0,,,,21:23
-2026-12-08,slot4,reel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,3,0,,,,21:23
+2026-12-08,slot4,carousel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,12,0,,,,21:23
+2026-12-08,slot4,reel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,6,0,,,,21:23
+2026-12-09,slot1,carousel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,0,0,,,,08:23
+2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,0,0,,,,08:23
