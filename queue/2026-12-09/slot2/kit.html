@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP',sans-serif;padding:40px;display:flex;flex-wrap:wrap;gap:40px;width:3600px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px;z-index:3}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px;z-index:3}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-1.5px;line-height:1.22}
+.body{position:absolute;font-size:36px;line-height:1.6;font-weight:500;letter-spacing:-.8px}
+.body b{font-weight:900}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.dark{background:#141615;color:#F4F2EC}
+.dark .foot{border-color:#F4F2EC;color:#9a9f9c}
+.dark .kick{color:#d9a441}
+/* 사진: 원본 비율 그대로, 위에 아무것도 얹지 않음 */
+.photo{position:absolute;display:block}
+.cred{position:absolute;font-size:15px;letter-spacing:2px;color:#8b8f8c}
+.ring{position:absolute;border:4px solid #141615;border-radius:50%;overflow:hidden;background:#F4F2EC}
+.tick{position:absolute;height:3px;background:#141615}
+.dark .tick{background:#F4F2EC}
+.call{position:absolute;font-size:20px;letter-spacing:2px;line-height:1.5}
+.spec{position:absolute;left:660px;right:56px}
+.spec div{border-top:2px solid #3a3d3b;padding:18px 0 20px}
+.spec small{display:block;font-size:17px;letter-spacing:3px;color:#9a9f9c}
+.spec b{display:block;font-family:'Noto Sans CJK KR',sans-serif;font-size:50px;font-weight:900;letter-spacing:-1px;line-height:1.15;margin-top:4px}
+.spec b span{font-size:24px;font-weight:500;margin-left:6px;letter-spacing:0}
+
+/* ===== 표지(01) 새 형식 (2026-11-11): 사진 한 장 + 한국어 두 줄. 키커·KIT 번호·푸터 없음 ===== */
+.cover{background:#141615;color:#F4F2EC}
+.cover .bg{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;display:block}          /* 운영자·공공누리 사진만(자르기 허용) */
+.cover .grad{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(20,22,21,0) 0%,rgba(20,22,21,.55) 45%,rgba(20,22,21,.92) 100%)}
+.cover .press{position:absolute;left:0;top:0;width:1080px;height:860px;display:flex;align-items:center;justify-content:center;background:#141615}
+.cover .press img{max-width:1080px;max-height:860px;display:block}                                            /* 프레스 사진: 원본 비율, 위에 아무것도 얹지 않음 */
+.cover .wm{color:#F4F2EC;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cover .h2l{position:absolute;left:64px;right:64px;bottom:150px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px;color:#F4F2EC;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cover .lab{position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)}
+.cover .cred{left:auto;right:64px;bottom:84px;top:auto;color:rgba(244,242,236,.6)}
+.cover .sub{position:absolute;left:64px;right:64px;bottom:128px;font-size:34px;font-weight:800;color:#F2C94C;letter-spacing:-.5px}
+.cover .sub ~ .h2l,.cover .h2l.withsub{bottom:192px}
+.cover .shade{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(20,22,21,.55),rgba(20,22,21,0))}
+</style>
+<style>
+.tbl{position:absolute;left:56px;right:56px;font-size:32px}
+.tbl .r{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #3a3d3b;padding:16px 0}
+.tbl .r b{font-weight:900;font-size:40px}
+.tbl .r span{color:#9a9f9c;font-size:26px}
+.card:not(.dark) .tbl .r{border-color:#141615}
+.card:not(.dark) .tbl .r span{color:#666}
+</style></head><body>
+
+<!-- 01 표지 -->
+<div class="card cover" id="s1">
+  <img class="bg" src="../../../assets/commons/덕유산_korea_snow_in_mt_deogyu_stairway_01.jpg" style="object-position:50% 50%">
+  <div class="shade"></div><div class="grad"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="sub">12.12(토) 아침 · 기상청 산악예보</div>
+  <div class="h2l withsub">눈 그친 토요일,<br>산 87곳이 영하</div>
+  <div class="lab">HIKE · 정상부 109개 지점</div>
+  <div class="cred">PHOTO · Byungjoon Kim · CC BY 2.0 · 덕유산 · 분위기 사진</div>
+</div>
+<!-- 02 큰 사실 하나 -->
+<div class="card dark" id="s2">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 091 · 02/05</div>
+  <div class="kick" style="top:200px">국립공원공단 · 겨울철 자연재난 대책기간 ~ 2027.3.15</div>
+  <div class="head" style="top:246px;right:56px;font-size:80px">눈이 그친 뒤가<br>더 미끄럽다</div>
+  <div class="body" style="left:56px;right:56px;top:560px;font-size:38px">
+    국립공원공단은 이번 겨울 <b>69곳</b>을 따로 지켜봅니다.
+    폭설에 고립될 수 있는 곳 <b>18곳</b>, 늘 얼어붙는 곳 <b>51곳</b>입니다.
+  </div>
+  <div class="body" style="left:56px;right:56px;top:900px;font-size:31px;color:#d9a441">
+    "겨울산은 눈이 그친 뒤에도 결빙 등 위험요인이<br>남아 있어 각별한 주의가 필요하다"<br>— 주대영 국립공원공단 이사장
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 091</span><span>국립공원공단 보도자료 2026.11.15</span></div>
+</div>
+<!-- 03 목요일까지 눈 -->
+<div class="card" id="s3">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 091 · 03/05</div>
+  <div class="kick" style="top:200px">12.10(목) · 눈 예보가 붙은 정상·고개 23곳</div>
+  <div class="head" style="top:246px;right:56px;font-size:72px">목요일까지는<br>강원 산에 눈</div>
+  <div class="tbl" style="top:500px">
+    <div class="r"><b>설악산 정상 1,708m</b><span>-5℃ ~ -2℃</span></div>
+    <div class="r"><b>한계령 1,004m</b><span>-5℃ ~ -2℃</span></div>
+    <div class="r"><b>오대산 정상 1,565m</b><span>-3℃ ~ 0℃</span></div>
+    <div class="r"><b>진고개 960m</b><span>-2℃ ~ 0℃</span></div>
+    <div class="r"><b>두문동재 1,280m</b><span>-2℃ ~ 1℃</span></div>
+  </div>
+  <div class="body" style="left:56px;right:56px;top:1010px;font-size:31px">
+    치악산 정상도 목요일 눈 예보. 금요일엔 눈 예보가 10곳으로 줄고, 토요일엔 <b>0곳</b>입니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 091</span><span>기상청 산악예보 12.9 02시 발표</span></div>
+</div>
+<!-- 04 토요일 아침 -->
+<div class="card dark" id="s4">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 091 · 04/05</div>
+  <div class="kick" style="top:200px">12.12(토) 아침 최저 · 109곳 중 87곳 영하</div>
+  <div class="head" style="top:246px;right:56px;font-size:72px">토요일 아침<br>가장 추운 곳</div>
+  <div class="tbl" style="top:500px">
+    <div class="r"><b>한계령</b><span>-9℃</span></div>
+    <div class="r"><b>설악산 정상</b><span>-8℃</span></div>
+    <div class="r"><b>가리왕산 정상</b><span>-7℃</span></div>
+    <div class="r"><b>덕유산 · 오대산 정상</b><span>-6℃</span></div>
+    <div class="r"><b>진고개 · 화악산 중봉</b><span>-6℃</span></div>
+  </div>
+  <div class="body" style="left:56px;right:56px;top:1010px;font-size:31px">
+    목요일에 내린 눈이 녹았다 얼기 좋은 날씨입니다. 아이젠은 배낭이 아니라 <b>발에</b> 있어야 합니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 091</span><span>기상청 산악예보 12.9 02시 발표</span></div>
+</div>
+<!-- 05 할 일 -->
+<div class="card dark" id="s5">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 091 · 05/05</div>
+  <div class="kick" style="top:200px">대설 특보가 뜨면 · 국립공원공단 기준</div>
+  <div class="head" style="top:246px;right:56px;font-size:66px">출발 전에<br>통제부터 본다</div>
+  <div class="tbl" style="top:480px;font-size:30px">
+    <div class="r"><b style="font-size:34px">예비특보·특보</b><span>탐방로 통제</span></div>
+    <div class="r"><b style="font-size:34px">대설주의보</b><span>일부 저지대 탐방로만 개방</span></div>
+    <div class="r"><b style="font-size:34px">산에서 눈이 많이 오면</b><span>왔던 길로 하산·대피소로</span></div>
+    <div class="r"><b style="font-size:34px">특보 해제 뒤</b><span>안전점검 끝나야 개방</span></div>
+  </div>
+  <div class="body" style="left:56px;right:56px;top:1000px;font-size:27px;line-height:1.55">
+    <b style="color:#d9a441">산킷 한 줄</b> — 눈 예보보다 다음 날 아침 기온을 봅니다. 통제 정보는 국립공원공단 누리집·SNS로 나옵니다.<br>
+    매일 아침 8시 산킷 뉴스에 산·스키장 소식을 올립니다 — 팔로우해 두세요.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 091</span><span>국립공원공단 2026.11.15 · 기상청 12.9</span></div>
+</div>
+</body></html>
