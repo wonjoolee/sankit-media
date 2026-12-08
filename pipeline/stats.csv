@@ -42,8 +42,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-10,slot1,carousel,KIT 035 · GARMIN MARQ (GEN 3),product,narrow,,number,,,,,,07:29
 2026-11-10,slot1,reel,KIT 035 · GARMIN MARQ (GEN 3),product,narrow,,number,,,,,,07:29
 2026-11-10,slot2,carousel,KIT 036 · HIGH1 RESORT 20TH SEASON,news,broad,,number,,,,,,12:09
-2026-11-10,slot2,reel,KIT 036 · HIGH1 RESORT 20TH SEASON,news,broad,,number,0,0,,,,12:09
-2026-11-10,slot3,carousel,KIT 037 · SEOUL SUBWAY HIKES,guide,broad,,number,3,0,,,,20:59
+2026-11-10,slot2,reel,KIT 036 · HIGH1 RESORT 20TH SEASON,news,broad,,number,,,,,,12:09
+2026-11-10,slot3,carousel,KIT 037 · SEOUL SUBWAY HIKES,guide,broad,,number,,,,,,20:59
 2026-11-10,slot3,reel,KIT 037 · SEOUL SUBWAY HIKES,guide,broad,,number,2,0,,,,20:59
 2026-11-11,slot1,carousel,"토요일 설악산·오대산·덕유산·한라산 등 23곳 모두 비, 맑은 날은 목요",news,broad,E,number,1,0,,,,07:29
 2026-11-11,slot1,reel,"토요일 설악산·오대산·덕유산·한라산 등 23곳 모두 비, 맑은 날은 목요",news,broad,E,number,1,0,,,,07:29
@@ -150,9 +150,11 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-06,slot5,reel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,16,0,,,,17:59
 2026-12-07,slot1,carousel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,11,0,,,,07:59
 2026-12-07,slot1,reel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,6,0,,,,07:59
-2026-12-07,slot2,carousel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,10,0,,,,12:09
-2026-12-07,slot2,reel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,3,1,,,,12:09
-2026-12-07,slot4,carousel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,13,0,,,,10:00
-2026-12-07,slot4,reel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,6,0,,,,10:00
-2026-12-08,slot1,carousel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,0,0,,,,08:00
-2026-12-08,slot1,reel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,0,0,,,,08:00
+2026-12-07,slot2,carousel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,13,0,,,,12:09
+2026-12-07,slot2,reel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,4,1,,,,12:09
+2026-12-07,slot4,carousel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,14,0,,,,10:00
+2026-12-07,slot4,reel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,7,0,,,,10:00
+2026-12-08,slot1,carousel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,5,0,,,,08:00
+2026-12-08,slot1,reel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,4,0,,,,08:00
+2026-12-08,slot2,carousel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,0,0,,,,12:11
+2026-12-08,slot2,reel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,0,0,,,,12:11
