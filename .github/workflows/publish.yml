@@ -95,17 +95,32 @@ jobs:
             git commit -m "story images $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 15
           fi
       - name: 오늘의 산 (slot4) + 사진 보장
-        timeout-minutes: 6
+        timeout-minutes: 10
         run: |
           H=$(TZ=Asia/Seoul date +%H)
           # 새벽 제작(05:23/06:23)에 먼저 기회를 주고, 07시부터 본다.
-          # 첫 게시는 08:00 이므로 그 전에 채워진다.
           if [ "$H" -lt 07 ]; then echo "제작 세션 전 — 건너뜀"; exit 0; fi
-          python3 pipeline/ensure_photo_post.py || true   # slot4 가 차 있으면 스스로 건너뛴다
           D=$(TZ=Asia/Seoul date +%F)
-          git add -A "queue/$D" 2>/dev/null || true
+          [ -d "queue/$D/slot4" ] && { echo "slot4 이미 있음 — 건너뜀"; exit 0; }
+          # 2026-12-08: render.js 는 playwright chromium 이 필요한데 그동안
+          # 뉴스 빌드 단계의 부산물로만 깔렸다. 뉴스가 이미 있는 날은 그 단계가
+          # 건너뛰어져 chromium 없이 카드를 그리려다 죽었고, '|| true' 가 그 실패를
+          # 삼켜 kit.html·post.json 만 커밋됐다. 캐러셀에 올릴 이미지가 없어
+          # 10시 게시가 통째로 실패했다. 여기서 직접 깔고, 실패는 그대로 터뜨린다.
+          pip install -q pillow
+          npx -y playwright@1.56.1 install --with-deps chromium \
+            || npx -y playwright@1.56.1 install chromium
+          python3 pipeline/ensure_photo_post.py
+          N=$(ls "queue/$D/slot4"/[0-9][0-9].jpg 2>/dev/null | wc -l)
+          if [ "$N" -lt 3 ]; then
+            echo "::error::오늘의 산 카드가 ${N}장뿐이다 — 캐러셀을 만들 수 없다"
+            rm -rf "queue/$D/slot4"
+            exit 1
+          fi
+          echo "오늘의 산 카드 ${N}장"
+          git add -A "queue/$D"
           if ! git diff --cached --quiet; then
-            bash pipeline/gitpush.sh "사진 글 자동 생성" "queue/$D"
+            bash pipeline/gitpush.sh "오늘의 산 생성" "queue/$D"
           fi
       - name: 캡션·제목 점검 (경고만, 막지 않음)
         continue-on-error: true
@@ -115,6 +130,18 @@ jobs:
           for s in queue/$D/slot*; do
             [ -d "$s" ] && python3 pipeline/post_check.py "$s"
           done
+      - name: 카드 없는 슬롯 거르기
+        run: |
+          D=$(TZ=Asia/Seoul date +%F)
+          for s in queue/$D/slot*; do
+            [ -d "$s" ] || continue
+            [ -f "$s/posted.json" ] && continue
+            N=$(ls "$s"/[0-9][0-9].jpg 2>/dev/null | wc -l)
+            if [ "$N" -eq 0 ]; then
+              echo "::error::$(basename $s) 에 카드가 한 장도 없다 — 게시하면 캐러셀 오류가 난다"
+            fi
+          done
+
       - name: Publish queued post
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
