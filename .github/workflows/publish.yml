@@ -127,9 +127,9 @@ jobs:
             exit 1
           fi
           echo "오늘의 산 카드 ${N}장"
-          git add -A "queue/$D"
+          git add -A "queue/$D" research/mountain_daily.json
           if ! git diff --cached --quiet; then
-            bash pipeline/gitpush.sh "오늘의 산 생성" "queue/$D"
+            bash pipeline/gitpush.sh "오늘의 산 생성" "queue/$D" research/mountain_daily.json
           fi
       - name: 캡션·제목 점검 (경고만, 막지 않음)
         continue-on-error: true
