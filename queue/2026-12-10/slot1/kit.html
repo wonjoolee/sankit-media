@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP','Noto Color Emoji',sans-serif;padding:40px;width:1160px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px}
+.rule{position:absolute;left:56px;right:56px;height:3px;background:#141615}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-2px;line-height:1.1;font-size:78px}
+.head em{font-style:normal;font-size:46px;font-weight:800;letter-spacing:-1px;margin-left:12px}
+.list{position:absolute;left:56px;right:52px;top:398px;bottom:118px;display:flex;flex-direction:column;justify-content:space-between}
+.sec{display:flex;align-items:center;gap:14px;font-size:19px;letter-spacing:4px;color:#8a5521;font-weight:700;margin:2px 0 -2px}
+.sec span::after{content:'';display:inline-block;vertical-align:middle;width:760px;height:2px;background:#d8d3c6;margin-left:14px}
+.nr{display:flex;align-items:flex-start;gap:4px;font-weight:700;line-height:1.36;letter-spacing:-1px;font-size:30px}
+.no{flex:0 0 58px;font-size:.72em;font-weight:700;letter-spacing:1px;color:#8a5521;padding-top:.3em}
+u{text-decoration:none;font-weight:900;color:#141615}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;
+      font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+
+.card.photo{background:#141615;color:#F4F2EC}
+.card.photo .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card.photo .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,15,.12) 0%,rgba(14,16,15,.32) 330px,rgba(14,16,15,.76) 430px,rgba(14,16,15,.82) 100%)}
+.card.photo .rule{background:#F4F2EC}
+.card.photo .kick,.card.photo .sec,.card.photo .no{color:#F2C94C}
+.card.photo .sec span::after{background:rgba(244,242,236,.28)}
+.card.photo u{color:#fff}
+.card.photo .head,.card.photo .wm,.card.photo .kit{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.card.photo .foot{color:rgba(244,242,236,.75);border-top-color:#F4F2EC}
+</style></head><body>
+<div class="card photo" id="s1"><img class="bgimg" src="../../../assets/news_bg/bg24.jpg"><div class="shade"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="rule" style="top:132px"></div>
+  <div class="kick" style="top:176px">스키장 날씨 · 국내외 업계 소식</div>
+  <div class="head" style="top:216px">12월 10일<em>목요일</em></div>
+  <div class="rule" style="top:350px;height:2px"></div>
+  <div class="list"><div class="nr"><span class="no mono">01</span><span>🎿 오늘 스키장 최저 <u>-2℃</u> 무주덕유산, 최고 <u>6℃</u> 곤지암</span></div><div class="nr"><span class="no mono">02</span><span>🥶 오늘 가장 추운 산 정상 — 설악산 1708m <u>-5℃</u>, 오대산 <u>-3℃</u></span></div><div class="nr"><span class="no mono">03</span><span>⛰️ 이번 주말 스키장 최고 <u>4℃</u> 용평 ~ <u>9℃</u> 곤지암 — 포근합니다</span></div><div class="sec"><span class="mono">업계 · 행사</span></div><div class="nr"><span class="no mono">04</span><span>🇯🇵 하쿠바 핫포오네, 계속된 비로 <u>12.8~11</u> 스키 영업 쉬어 — 곤돌라·알펜 리프트는 관광객용 운행, 12.12 이후 운영은 12.11 10시 발표</span></div><div class="nr"><span class="no mono">05</span><span>🇫🇷 알파인 월드컵 남자부 발디제르로 — <u>12.12</u> 대회전·<u>12.13</u> 회전</span></div><div class="nr"><span class="no mono">06</span><span>🇺🇸 비버크릭 버즈 오브 프레이, 여자부 <u>12.11~13</u> 활강 2번·슈퍼G 1번 — 여자 활강이 하나 늘어 이 코스에서만 12월 월드컵 <u>7</u>경기</span></div><div class="nr"><span class="no mono">07</span><span>🇨🇦 온타리오 블루마운틴, 따뜻한 날씨로 개장 늦춰 — <u>12.14</u>에 새 일정 발표</span></div><div class="nr"><span class="no mono">08</span><span>🇰🇷 강원 산지 대설특보 속 고성 향로봉 적설 <u>47.3㎝</u> — 설악산 32.3㎝·미시령 24.4㎝, 시간당 최대 4㎝</span></div><div class="nr"><span class="no mono">09</span><span>🇰🇷 스노보드 최가온, 한국체육기자연맹 선정 <u>2026</u>년 올해의 선수 — 한국 설상 첫 올림픽 금메달</span></div><div class="nr"><span class="no mono">10</span><span>🇰🇷 포근한 겨울에 아웃도어 9곳 11월 매출 <u>11.1%</u> 줄어 — 12월 첫 주 K2·코오롱스포츠·네파·블랙야크 등 7곳은 <u>36.2%</u> 감소, 무신사 경량 패딩 거래액은 70% 늘어</span></div></div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>기상청 단기예보 02시 발표 기준 · 출발 전 공식 공지 확인 · 배경 ⓒ SANKIT</span></div>
+</div>
+</body></html>
