@@ -50,8 +50,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-11,slot2,carousel,"스키장에 선 노란 표지판, 무슨 뜻일까 (KIT 040)",owner,broad,guide,question,,,,,,12:09
 2026-11-11,slot2,reel,"스키장에 선 노란 표지판, 무슨 뜻일까 (KIT 040)",owner,broad,guide,question,,,,,,12:09
 2026-11-11,slot3,carousel,"핀란드 레비 월드컵 회전 개막전, 이번 주말 토·일 저녁 18시·21시(",news,broad,C,number,,,,,,21:00
-2026-11-12,slot1,carousel,"오늘 오대산, 비 올 확률 0% (KIT 041)",guide,broad,E,number,5,0,,,,07:29
-2026-11-12,slot1,reel,"오늘 오대산, 비 올 확률 0% (KIT 041)",guide,broad,E,number,2,1,,,,07:29
+2026-11-12,slot1,carousel,"오늘 오대산, 비 올 확률 0% (KIT 041)",guide,broad,E,number,,,,,,07:29
+2026-11-12,slot1,reel,"오늘 오대산, 비 올 확률 0% (KIT 041)",guide,broad,E,number,,,,,,07:29
 2026-11-12,slot2,carousel,"이번 주 산킷 #1 — 주말 비 60%, 갈 곳 셋 (SANKIT WEE",weekly,broad,E,number,3,0,,,,12:09
 2026-11-12,slot3,carousel,"올겨울 첫 슬로프, 11월 20일 휘닉스 (KIT 043)",news,broad,list,date,1,0,,,,09:10
 2026-11-12,slot3,reel,"올겨울 첫 슬로프, 11월 20일 휘닉스 (KIT 043)",news,broad,list,date,4,0,,,,09:10
@@ -157,10 +157,12 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-08,slot1,carousel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,8,0,,,,08:00
 2026-12-08,slot1,reel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,5,0,,,,08:00
 2026-12-08,slot2,carousel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,7,0,,,,12:11
-2026-12-08,slot2,reel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,15,0,,,,12:11
-2026-12-08,slot4,carousel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,12,0,,,,21:23
-2026-12-08,slot4,reel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,6,0,,,,21:23
-2026-12-09,slot1,carousel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,0,0,,,,08:23
-2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,0,0,,,,08:23
-2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,0,0,,,,09:59
-2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,0,0,,,,09:59
+2026-12-08,slot2,reel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,16,0,,,,12:11
+2026-12-08,slot4,carousel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,15,0,,,,21:23
+2026-12-08,slot4,reel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,8,0,,,,21:23
+2026-12-09,slot1,carousel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,2,0,,,,08:23
+2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,2,0,,,,08:23
+2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,0,0,,,,12:09
+2026-12-09,slot2,reel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,0,0,,,,12:09
+2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,4,0,,,,09:59
+2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,9,0,,,,09:59
