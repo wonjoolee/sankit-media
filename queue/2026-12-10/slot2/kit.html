@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP',sans-serif;padding:40px;display:flex;flex-wrap:wrap;gap:40px;width:3600px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px;z-index:3}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px;z-index:3}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-1.5px;line-height:1.22}
+.body{position:absolute;font-size:36px;line-height:1.6;font-weight:500;letter-spacing:-.8px}
+.body b{font-weight:900}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.dark{background:#141615;color:#F4F2EC}
+.dark .foot{border-color:#F4F2EC;color:#9a9f9c}
+.dark .kick{color:#d9a441}
+/* 사진: 원본 비율 그대로, 위에 아무것도 얹지 않음 */
+.photo{position:absolute;display:block}
+.cred{position:absolute;font-size:15px;letter-spacing:2px;color:#8b8f8c}
+.ring{position:absolute;border:4px solid #141615;border-radius:50%;overflow:hidden;background:#F4F2EC}
+.tick{position:absolute;height:3px;background:#141615}
+.dark .tick{background:#F4F2EC}
+.call{position:absolute;font-size:20px;letter-spacing:2px;line-height:1.5}
+.spec{position:absolute;left:660px;right:56px}
+.spec div{border-top:2px solid #3a3d3b;padding:18px 0 20px}
+.spec small{display:block;font-size:17px;letter-spacing:3px;color:#9a9f9c}
+.spec b{display:block;font-family:'Noto Sans CJK KR',sans-serif;font-size:50px;font-weight:900;letter-spacing:-1px;line-height:1.15;margin-top:4px}
+.spec b span{font-size:24px;font-weight:500;margin-left:6px;letter-spacing:0}
+
+/* ===== 표지(01) 새 형식 (2026-11-11): 사진 한 장 + 한국어 두 줄. 키커·KIT 번호·푸터 없음 ===== */
+.cover{background:#141615;color:#F4F2EC}
+.cover .bg{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover;display:block}          /* 운영자·공공누리 사진만(자르기 허용) */
+.cover .grad{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(20,22,21,0) 0%,rgba(20,22,21,.55) 45%,rgba(20,22,21,.92) 100%)}
+.cover .press{position:absolute;left:0;top:0;width:1080px;height:860px;display:flex;align-items:center;justify-content:center;background:#141615}
+.cover .press img{max-width:1080px;max-height:860px;display:block}                                            /* 프레스 사진: 원본 비율, 위에 아무것도 얹지 않음 */
+.cover .wm{color:#F4F2EC;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.cover .h2l{position:absolute;left:64px;right:64px;bottom:150px;font-size:76px;font-weight:900;line-height:1.22;letter-spacing:-2.5px;color:#F4F2EC;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.cover .lab{position:absolute;left:64px;bottom:80px;font-size:20px;letter-spacing:4px;color:rgba(244,242,236,.85)}
+.cover .cred{left:auto;right:64px;bottom:84px;top:auto;color:rgba(244,242,236,.6)}
+.cover .sub{position:absolute;left:64px;right:64px;bottom:128px;font-size:34px;font-weight:800;color:#F2C94C;letter-spacing:-.5px}
+.cover .sub ~ .h2l,.cover .h2l.withsub{bottom:192px}
+.cover .shade{position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(20,22,21,.55),rgba(20,22,21,0))}
+</style>
+<style>
+.tbl{position:absolute;left:56px;right:56px;font-size:32px}
+.tbl .r{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #3a3d3b;padding:16px 0}
+.tbl .r b{font-weight:900;font-size:40px}
+.tbl .r span{color:#9a9f9c;font-size:26px}
+.card:not(.dark) .tbl .r{border-color:#141615}
+.card:not(.dark) .tbl .r span{color:#666}
+</style></head><body>
+
+<div class="card cover" id="s1">
+  <div class="press"><img src="../../../assets/commons/용평리조트_yongpyong_ski_resort.jpg"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="sub">이번 주말 · 국내 스키장 13곳</div>
+  <div class="h2l withsub">어디가 열었고<br>얼마인가</div>
+  <div class="lab">KIT 092</div>
+  <div class="cred">PHOTO · Mkckim · CC BY-SA 3.0 · Wikimedia Commons</div>
+</div>
+
+<div class="card dark" id="s2">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 092 · 02/06</div>
+  <div class="kick" style="top:200px">이번 주말 갈 수 있는 곳</div>
+  <div class="head" style="top:244px;right:56px;font-size:64px">강원·전북 7곳이<br>열려 있습니다</div>
+  <div class="tbl" style="top:470px">
+    <div class="r"><b>모나용평 · 휘닉스</b><span>11.22 개장</span></div>
+    <div class="r"><b>하이원</b><span>11.24</span></div>
+    <div class="r"><b>오투리조트</b><span>11.26</span></div>
+    <div class="r"><b>무주덕유산</b><span>11.27</span></div>
+    <div class="r"><b>알펜시아</b><span>11.28</span></div>
+    <div class="r"><b>비발디파크</b><span>11월 말~12월 초</span></div>
+  </div>
+  <div class="body" style="left:56px;right:56px;top:1030px;font-size:29px">
+    모나용평은 <b>12월 4일부터 야간</b>도 엽니다. 슬로프 28면·리프트 14기이고,
+    이번 시즌부터 시간대별 대신 <b>4·6·8시간권</b>을 팝니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 092</span><span>각 리조트 공지·보도</span></div>
+</div>
+
+<div class="card" id="s3">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 092 · 03/06</div>
+  <div class="kick" style="top:200px">아직 안 연 곳 — 기다려야 합니다</div>
+  <div class="head" style="top:244px;right:56px;font-size:60px">수도권은<br>12월 중순부터</div>
+  <div class="tbl" style="top:450px">
+    <div class="r"><b>엘리시안 강촌 · 웰리힐리</b><span>12월 초 목표</span></div>
+    <div class="r"><b>오크밸리</b><span>12.11 목표</span></div>
+    <div class="r"><b>곤지암</b><span>12월 중순 목표</span></div>
+    <div class="r"><b>에덴밸리(경남)</b><span>12월 중순 전망</span></div>
+    <div class="r"><b>지산 포레스트</b><span>미정</span></div>
+  </div>
+  <div class="call" style="left:56px;right:56px;top:1000px;font-size:29px;line-height:1.55">
+    '목표'는 확정이 아닙니다. 기온과 제설에 따라 바뀝니다 —
+    <b>떠나기 전날 공식 공지를 한 번 더 보십시오.</b>
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 092</span><span>12.09 기준</span></div>
+</div>
+
+<div class="card dark" id="s4">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 092 · 04/06</div>
+  <div class="kick" style="top:200px">리프트권 · 하이원 공식 요금</div>
+  <div class="head" style="top:244px;right:56px;font-size:66px">창구에서 사면<br>두 배 냅니다</div>
+  <div class="tbl" style="top:500px">
+    <div class="r"><b>3시간권</b><span>66,000원</span></div>
+    <div class="r"><b>4시간권</b><span>73,000원</span></div>
+    <div class="r"><b>7시간권</b><span>88,000원</span></div>
+    <div class="r"><b>종일권</b><span>111,000원</span></div>
+    <div class="r"><b>온라인 판매가</b><span>42,900원부터</span></div>
+  </div>
+  <div class="body" style="left:56px;right:56px;top:1040px;font-size:30px">
+    같은 리프트인데 <b>어디서 사느냐로 두 배 넘게</b> 벌어집니다.
+    휘닉스도 온라인 4시간권이 57,900원입니다.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 092</span><span>high1.com 게시 요금</span></div>
+</div>
+
+<div class="card" id="s5">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 092 · 05/06</div>
+  <div class="kick" style="top:200px">시즌권, 지금 사도 되나</div>
+  <div class="head" style="top:244px;right:56px;font-size:58px">특가는 끝났습니다<br>이제는 계산입니다</div>
+  <div class="body" style="left:56px;right:56px;top:440px;font-size:32px">
+    비발디파크 스마트 전일권은 특가 <b>418,000원에서 560,000원</b>으로
+    14만 2천 원 올랐습니다. 곤지암 얼리버드도 <b>12월 6일로 끝났습니다.</b><br><br>
+    곤지암 주말 4시간권을 열 번 사면 62만 원, 주말 시즌권은 58만 원입니다.
+    <b>열 번 넘게 갈 사람만 시즌권이 이득</b>입니다.
+  </div>
+  <div class="call" style="left:56px;right:56px;top:990px;font-size:30px;line-height:1.55">
+    시즌이 <b>3월 21일쯤 끝납니다</b>(하이원 예정). 남은 기간에 몇 번 갈지부터
+    세어 보십시오.
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 092</span><span>각 사 판매 공지</span></div>
+</div>
+
+<div class="card dark" id="s6">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">KIT 092 · 06/06</div>
+  <div class="kick" style="top:200px">가기 전에</div>
+  <div class="head" style="top:244px;right:56px;font-size:60px">슬로프는 아직<br>다 열지 않았습니다</div>
+  <div class="body" style="left:56px;right:56px;top:450px;font-size:32px">
+    개장했다고 전 슬로프가 도는 게 아닙니다. 하이원은 '제우스 3-1'부터
+    <b>15개를 순차로</b> 엽니다. 휘닉스도 초·중급 두 면으로 시작했습니다.<br><br>
+    상급 코스를 보고 가시는 거라면 <b>그 슬로프가 열렸는지</b>를 따로 확인하십시오.
+  </div>
+  <div class="call" style="left:56px;right:56px;top:1000px;font-size:30px;line-height:1.55;font-weight:700">
+    산킷 한 줄 — 값은 온라인에서, 일정은 공식 공지에서. <b>이 둘만 지켜도
+    주말 하루가 달라집니다.</b>
+  </div>
+  <div class="foot"><span class="mono">SANKIT · 092</span><span>sankitmag</span></div>
+</div>
+
+</body></html>
