@@ -160,9 +160,9 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-08,slot2,reel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,16,0,,,,12:11
 2026-12-08,slot4,carousel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,15,0,,,,21:23
 2026-12-08,slot4,reel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,8,0,,,,21:23
-2026-12-09,slot1,carousel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,2,0,,,,08:23
-2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,2,0,,,,08:23
-2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,8,0,,,,12:09
-2026-12-09,slot2,reel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,12,0,,,,12:09
-2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,7,0,,,,09:59
-2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,11,0,,,,09:59
+2026-12-09,slot1,carousel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,3,0,,,,08:23
+2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,3,0,,,,08:23
+2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,9,0,,,,12:09
+2026-12-09,slot2,reel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,15,0,,,,12:09
+2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,9,0,,,,09:59
+2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,12,0,,,,09:59
