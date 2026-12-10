@@ -55,8 +55,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-12,slot2,carousel,"이번 주 산킷 #1 — 주말 비 60%, 갈 곳 셋 (SANKIT WEE",weekly,broad,E,number,,,,,,12:09
 2026-11-12,slot3,carousel,"올겨울 첫 슬로프, 11월 20일 휘닉스 (KIT 043)",news,broad,list,date,,,,,,09:10
 2026-11-12,slot3,reel,"올겨울 첫 슬로프, 11월 20일 휘닉스 (KIT 043)",news,broad,list,date,,,,,,09:10
-2026-11-13,slot1,carousel,"주말 내내 비 예보, 부산은 오늘 밤 황령산 (KIT 044)",guide,broad,E,contrast,5,0,,,,07:29
-2026-11-13,slot1,reel,"주말 내내 비 예보, 부산은 오늘 밤 황령산 (KIT 044)",guide,broad,E,contrast,3,0,,,,07:29
+2026-11-13,slot1,carousel,"주말 내내 비 예보, 부산은 오늘 밤 황령산 (KIT 044)",guide,broad,E,contrast,,,,,,07:29
+2026-11-13,slot1,reel,"주말 내내 비 예보, 부산은 오늘 밤 황령산 (KIT 044)",guide,broad,E,contrast,,,,,,07:29
 2026-11-13,slot2,carousel,"18년 만에 처음, 비 막는 마이크로라이트 (KIT 042)",product,narrow,A,number,4,0,,,,12:09
 2026-11-13,slot2,reel,"18년 만에 처음, 비 막는 마이크로라이트 (KIT 042)",product,narrow,A,number,3,0,,,,12:09
 2026-11-13,slot3,carousel,주말 정상 날씨 #1 — 토요일은 23곳 모두 비 (KIT 045),weekly,broad,E,number,11,0,,,,20:59
@@ -168,5 +168,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,13,0,,,,09:59
 2026-12-10,slot1,carousel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,1,0,,,,08:00
 2026-12-10,slot1,reel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,3,0,,,,08:00
+2026-12-10,slot2,carousel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,0,0,,,,12:09
+2026-12-10,slot2,reel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,0,0,,,,12:09
 2026-12-10,slot4,carousel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,4,0,,,,10:00
 2026-12-10,slot4,reel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,2,0,,,,10:00
