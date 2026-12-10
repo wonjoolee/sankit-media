@@ -52,7 +52,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-11,slot3,carousel,"핀란드 레비 월드컵 회전 개막전, 이번 주말 토·일 저녁 18시·21시(",news,broad,C,number,,,,,,21:00
 2026-11-12,slot1,carousel,"오늘 오대산, 비 올 확률 0% (KIT 041)",guide,broad,E,number,,,,,,07:29
 2026-11-12,slot1,reel,"오늘 오대산, 비 올 확률 0% (KIT 041)",guide,broad,E,number,,,,,,07:29
-2026-11-12,slot2,carousel,"이번 주 산킷 #1 — 주말 비 60%, 갈 곳 셋 (SANKIT WEE",weekly,broad,E,number,3,0,,,,12:09
+2026-11-12,slot2,carousel,"이번 주 산킷 #1 — 주말 비 60%, 갈 곳 셋 (SANKIT WEE",weekly,broad,E,number,,,,,,12:09
 2026-11-12,slot3,carousel,"올겨울 첫 슬로프, 11월 20일 휘닉스 (KIT 043)",news,broad,list,date,,,,,,09:10
 2026-11-12,slot3,reel,"올겨울 첫 슬로프, 11월 20일 휘닉스 (KIT 043)",news,broad,list,date,,,,,,09:10
 2026-11-13,slot1,carousel,"주말 내내 비 예보, 부산은 오늘 밤 황령산 (KIT 044)",guide,broad,E,contrast,5,0,,,,07:29
@@ -156,15 +156,17 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-07,slot4,reel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,7,0,,,,10:00
 2026-12-08,slot1,carousel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,8,0,,,,08:00
 2026-12-08,slot1,reel,산킷 뉴스 12월 8일 화요일 ⛰️,,broad,E,,5,0,,,,08:00
-2026-12-08,slot2,carousel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,7,0,,,,12:11
+2026-12-08,slot2,carousel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,8,0,,,,12:11
 2026-12-08,slot2,reel,수요일부터 강원 스키장엔 눈 (KIT 090),news,broad,E,statement,16,0,,,,12:11
 2026-12-08,slot4,carousel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,16,0,,,,21:23
 2026-12-08,slot4,reel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,8,0,,,,21:23
 2026-12-09,slot1,carousel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,5,0,,,,08:23
-2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,3,0,,,,08:23
-2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,12,0,,,,12:09
-2026-12-09,slot2,reel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,20,0,,,,12:09
+2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,4,0,,,,08:23
+2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,13,0,,,,12:09
+2026-12-09,slot2,reel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,21,0,,,,12:09
 2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,12,0,,,,09:59
 2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,13,0,,,,09:59
-2026-12-10,slot1,carousel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,0,0,,,,08:00
-2026-12-10,slot1,reel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,0,0,,,,08:00
+2026-12-10,slot1,carousel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,1,0,,,,08:00
+2026-12-10,slot1,reel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,2,0,,,,08:00
+2026-12-10,slot4,carousel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,0,0,,,,10:00
+2026-12-10,slot4,reel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,0,0,,,,10:00
