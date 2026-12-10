@@ -164,9 +164,9 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,5,0,,,,08:23
 2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,13,0,,,,12:09
 2026-12-09,slot2,reel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,22,0,,,,12:09
-2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,13,0,,,,09:59
+2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,14,0,,,,09:59
 2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,13,0,,,,09:59
-2026-12-10,slot1,carousel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,1,0,,,,08:00
+2026-12-10,slot1,carousel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,2,0,,,,08:00
 2026-12-10,slot1,reel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,3,0,,,,08:00
 2026-12-10,slot2,carousel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,2,0,,,,12:09
 2026-12-10,slot2,reel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,3,0,,,,12:09
