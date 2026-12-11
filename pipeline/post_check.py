@@ -13,6 +13,8 @@
 """
 import json, os, re, sys
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 RITUAL = re.compile(r'(저장해\s*(두|놓)|저장하고|저장해\s*두세요|챙겨\s*두세요|꺼내\s*보세요)')
 
 def check(d):
@@ -66,48 +68,107 @@ def check(d):
                  '해외 소재라면 뉴스 줄로 돌려라')
     return w
 
-if __name__ == '__main__':
-    loud = False
-    for d in (sys.argv[1:] or ['.']):
-        w = check(d)
-        if len(w) < 3:                      # 1~2개는 예측력이 없다. 조용히 넘어간다.
-            continue
-        loud = True
-        name = f'{os.path.basename(os.path.dirname(d))}/{os.path.basename(d)}'
-        print(f'::warning::[{name}] 하위권 특징이 {len(w)}가지 겹친다 '
-              f'— 이런 글의 평균은 7.4점(중앙값 4), 보통은 14~15점이다')
-        for x in w:
-            print(f'  · {x}')
-        print('  → 다시 쓰는 편이 낫다')
-    if not loud:
-        print('캡션·제목 점검 통과')
-
 
 def check_images(slot_dir):
-    """사진 경로가 깨졌거나 표지가 너무 어두우면 막는다 (2026-12-11).
+    """사진이 깨졌거나 표지가 비었거나 남의 브랜드 사진이면 막는다 (2026-12-11).
 
-    KIT 093: 파노라마를 4:5 카드에 띄워 표지의 73%가 검은색으로 나갔다.
-    고치는 중에는 파일명을 틀려 97%가 검은색인 표지를 또 만들었다.
-    둘 다 눈으로 보기 전에는 아무도 몰랐다."""
-    import os, re, glob
+    KIT 093 이 이 세 가지를 한꺼번에 저질렀다. 표지의 73%가 빈 검은색이었고,
+    스키 장비 기사인데 스키 사진이 없었고, 하마터면 아토믹 기사에 볼클 스키
+    사진이 들어갈 뻔했다. 셋 다 눈으로 보기 전에는 아무도 몰랐다.
+
+    여기서 걸리면 그 슬롯은 올리지 않는다. 경고가 아니다."""
+    import glob
     bad = []
-    h = os.path.join(slot_dir, "kit.html")
+    h = os.path.join(slot_dir, 'kit.html')
+    used = []
     if os.path.exists(h):
-        src = open(h, encoding="utf-8").read()
+        src = open(h, encoding='utf-8').read()
         for m in re.findall(r'<img[^>]+src="([^"]+)"', src):
-            if m.startswith(("http://", "https://", "data:")):
+            if m.startswith(('http://', 'https://', 'data:')):
                 continue
+            used.append(os.path.basename(m))
             if not os.path.exists(os.path.normpath(os.path.join(slot_dir, m))):
-                bad.append("사진 파일이 없다 — 검은 카드로 나간다: " + os.path.basename(m))
-    cov = sorted(glob.glob(os.path.join(slot_dir, "01.jpg")))
-    if cov:
+                bad.append('사진 파일이 없다 — 검은 카드로 나간다: ' + os.path.basename(m))
+
+    cov = os.path.join(slot_dir, '01.jpg')
+    if os.path.exists(cov):
         try:
-            from PIL import Image
-            import numpy as np
-            a = np.array(Image.open(cov[0]).convert("L"))
-            r = (a < 40).mean() * 100
+            from PIL import Image      # numpy 는 쓰지 않는다 — 러너에 없을 수 있다
+            hgram = Image.open(cov).convert('L').histogram()
+            r = sum(hgram[:40]) / float(sum(hgram)) * 100
             if r >= 55:
-                bad.append(f"표지의 {r:.0f}%가 검은색이다 — 사진이 프레임을 못 채웠다 (58절)")
+                bad.append('표지의 %.0f%%가 검은색이다 — 사진이 프레임을 못 채웠다 (58절)' % r)
         except Exception as e:
-            bad.append("표지를 못 읽었다: %s" % e)
+            bad.append('표지를 못 읽었다: %s' % e)
+
+    bad += check_brand(slot_dir, used)
     return bad
+
+
+def _press_index():
+    p = os.path.join(ROOT, 'assets', 'press', 'index.json')
+    try:
+        return json.load(open(p, encoding='utf-8'))
+    except Exception:
+        return {}
+
+
+# 창고에 사진을 가진 브랜드. 기사에 이름이 나오면 그 브랜드 사진을 써야 한다.
+BRANDS = {
+    'Atomic': ('아토믹', 'Atomic', 'Redster', 'Cloud Q', 'Bent Decode', 'Volant'),
+    '파타고니아': ('파타고니아', 'Patagonia'),
+}
+
+
+def check_brand(slot_dir, used):
+    """제품 기사는 그 브랜드의 사진을 써야 한다 (47절·57-1절).
+
+    남의 브랜드 사진으로 때우는 것도, 사진 없이 내는 것도 막는다.
+    창고에 그 브랜드 사진이 없으면 막지 않는다 — 요청부터 해야 하는 상황이라
+    사람이 판단할 일이다."""
+    pj = os.path.join(slot_dir, 'post.json')
+    if not os.path.exists(pj):
+        return []
+    try:
+        cap = json.load(open(pj, encoding='utf-8')).get('caption', '')
+    except Exception:
+        return []
+    idx = _press_index()
+    out = []
+    for brand, words in BRANDS.items():
+        if not any(w in cap for w in words):
+            continue
+        have = [k for k, v in idx.items() if brand in str(v.get('credit', ''))]
+        if not have:
+            continue                      # 창고에 없다 — 사람이 판단한다
+        if not any(u in idx and brand in str(idx[u].get('credit', '')) for u in used):
+            out.append('%s 기사인데 %s 사진을 쓰지 않았다 — 창고에 %d장 있다 (47절). '
+                       'photos.py 로 찾아 넣어라' % (brand, brand, len(have)))
+    return out
+
+
+if __name__ == '__main__':
+    blocking, loud = [], False
+    for d in (sys.argv[1:] or ['.']):
+        name = f'{os.path.basename(os.path.dirname(d))}/{os.path.basename(d)}'
+
+        # ① 사진 — 걸리면 올리지 않는다
+        for x in check_images(d):
+            print(f'::error::[{name}] {x}')
+            blocking.append(name)
+
+        # ② 캡션·제목 — 알리기만. 1~2개는 예측력이 없어 조용히 넘어간다.
+        w = check(d)
+        if len(w) >= 3:
+            loud = True
+            print(f'::warning::[{name}] 하위권 특징이 {len(w)}가지 겹친다 '
+                  f'— 이런 글의 평균은 7.4점(중앙값 4), 보통은 14~15점이다')
+            for x in w:
+                print(f'  · {x}')
+            print('  → 다시 쓰는 편이 낫다')
+
+    if blocking:
+        print('::error::사진 점검에서 막혔다: ' + ', '.join(sorted(set(blocking))))
+        sys.exit(1)
+    if not loud:
+        print('점검 통과')

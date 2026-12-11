@@ -131,14 +131,30 @@ jobs:
           if ! git diff --cached --quiet; then
             bash pipeline/gitpush.sh "오늘의 산 생성" "queue/$D" research/mountain_daily.json
           fi
-      - name: 캡션·제목 점검 (경고만, 막지 않음)
-        continue-on-error: true
-        timeout-minutes: 2
+      - name: 사진·캡션 점검 — 사진이 걸리면 그 슬롯은 올리지 않는다
+        # continue-on-error 를 쓰지 않는다. 어제 이 단계가 '경고만'이라
+        # 표지의 73%가 검은 글이 그대로 나갔다 (EDITORIAL 39·58).
+        timeout-minutes: 5
         run: |
+          python -c "import PIL" 2>/dev/null || pip install -q pillow
           D=$(TZ=Asia/Seoul date +%F)
+          BLOCKED=0
           for s in queue/$D/slot*; do
-            [ -d "$s" ] && python3 pipeline/post_check.py "$s"
+            [ -d "$s" ] || continue
+            [ -f "$s/posted.json" ] && continue
+            [ -f "$s/post.json" ] || continue
+            if ! python3 pipeline/post_check.py "$s"; then
+              BLOCKED=1
+              echo "::error::$(basename $s) 을(를) 올리지 않는다 — 위 사유를 고치고 다시 돌려라"
+              mv "$s/post.json" "$s/post.blocked.json"   # 발행기가 못 보게 치운다
+            fi
           done
+          if [ "$BLOCKED" = 1 ]; then
+            git config user.name  "sankit-bot"
+            git config user.email "sankitmag@gmail.com"
+            git add -A "queue/$D"
+            git diff --cached --quiet || bash pipeline/gitpush.sh "사진 점검에 걸린 슬롯 보류"
+          fi
       - name: 카드 없는 슬롯 거르기
         run: |
           D=$(TZ=Asia/Seoul date +%F)
