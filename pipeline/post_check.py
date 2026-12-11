@@ -81,3 +81,33 @@ if __name__ == '__main__':
         print('  → 다시 쓰는 편이 낫다')
     if not loud:
         print('캡션·제목 점검 통과')
+
+
+def check_images(slot_dir):
+    """사진 경로가 깨졌거나 표지가 너무 어두우면 막는다 (2026-12-11).
+
+    KIT 093: 파노라마를 4:5 카드에 띄워 표지의 73%가 검은색으로 나갔다.
+    고치는 중에는 파일명을 틀려 97%가 검은색인 표지를 또 만들었다.
+    둘 다 눈으로 보기 전에는 아무도 몰랐다."""
+    import os, re, glob
+    bad = []
+    h = os.path.join(slot_dir, "kit.html")
+    if os.path.exists(h):
+        src = open(h, encoding="utf-8").read()
+        for m in re.findall(r'<img[^>]+src="([^"]+)"', src):
+            if m.startswith(("http://", "https://", "data:")):
+                continue
+            if not os.path.exists(os.path.normpath(os.path.join(slot_dir, m))):
+                bad.append("사진 파일이 없다 — 검은 카드로 나간다: " + os.path.basename(m))
+    cov = sorted(glob.glob(os.path.join(slot_dir, "01.jpg")))
+    if cov:
+        try:
+            from PIL import Image
+            import numpy as np
+            a = np.array(Image.open(cov[0]).convert("L"))
+            r = (a < 40).mean() * 100
+            if r >= 55:
+                bad.append(f"표지의 {r:.0f}%가 검은색이다 — 사진이 프레임을 못 채웠다 (58절)")
+        except Exception as e:
+            bad.append("표지를 못 읽었다: %s" % e)
+    return bad
