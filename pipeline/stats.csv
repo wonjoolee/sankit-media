@@ -176,5 +176,4 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-11,slot1,reel,산킷 뉴스 12월 11일 금요일 ⛰️,,broad,E,,8,0,,,,08:00
 2026-12-11,slot2,carousel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,4,0,,,,12:09
 2026-12-11,slot2,reel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,4,0,,,,12:09
-2026-12-11,slot4,carousel,같은 날인데 정상 기온이 15도 벌어집니다,weather,broad,A,statement,5,0,,,,10:00
-2026-12-11,slot4,reel,같은 날인데 정상 기온이 15도 벌어집니다,weather,broad,A,statement,5,0,,,,10:00
+2026-12-11,slot4,carousel,같은 날인데 정상 기온이 15도 벌어집니다,weather,broad,A,statement,5,0,,,,21:01
