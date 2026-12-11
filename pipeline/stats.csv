@@ -162,19 +162,19 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-08,slot4,reel,같은 날인데 정상 기온이 17도 벌어집니다,weather,broad,A,statement,9,0,,,,21:23
 2026-12-09,slot1,carousel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,5,0,,,,08:23
 2026-12-09,slot1,reel,산킷 뉴스 12월 9일 수요일 ⛰️,,broad,E,,5,0,,,,08:23
-2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,13,0,,,,12:09
+2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,14,0,,,,12:09
 2026-12-09,slot2,reel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,22,0,,,,12:09
 2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,15,0,,,,09:59
 2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,13,0,,,,09:59
 2026-12-10,slot1,carousel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,3,0,,,,08:00
 2026-12-10,slot1,reel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,3,0,,,,08:00
-2026-12-10,slot2,carousel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,2,0,,,,12:09
-2026-12-10,slot2,reel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,4,0,,,,12:09
+2026-12-10,slot2,carousel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,3,0,,,,12:09
+2026-12-10,slot2,reel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,6,0,,,,12:09
 2026-12-10,slot4,carousel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,8,0,,,,10:00
-2026-12-10,slot4,reel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,3,0,,,,10:00
+2026-12-10,slot4,reel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,4,0,,,,10:00
 2026-12-11,slot1,carousel,산킷 뉴스 12월 11일 금요일 ⛰️,,broad,E,,6,0,,,,08:00
-2026-12-11,slot1,reel,산킷 뉴스 12월 11일 금요일 ⛰️,,broad,E,,6,0,,,,08:00
-2026-12-11,slot2,carousel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,0,0,,,,12:09
-2026-12-11,slot2,reel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,0,0,,,,12:09
-2026-12-11,slot4,carousel,같은 날인데 정상 기온이 15도 벌어집니다,weather,broad,A,statement,3,0,,,,10:00
-2026-12-11,slot4,reel,같은 날인데 정상 기온이 15도 벌어집니다,weather,broad,A,statement,3,0,,,,10:00
+2026-12-11,slot1,reel,산킷 뉴스 12월 11일 금요일 ⛰️,,broad,E,,8,0,,,,08:00
+2026-12-11,slot2,carousel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,4,0,,,,12:09
+2026-12-11,slot2,reel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,4,0,,,,12:09
+2026-12-11,slot4,carousel,같은 날인데 정상 기온이 15도 벌어집니다,weather,broad,A,statement,5,0,,,,10:00
+2026-12-11,slot4,reel,같은 날인데 정상 기온이 15도 벌어집니다,weather,broad,A,statement,5,0,,,,10:00
