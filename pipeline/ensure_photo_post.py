@@ -30,6 +30,16 @@ def has_photo(slot):
     return bool(re.search(r'assets/(owner|press|library|commons)/', html)) \
         or os.path.exists(f'{slot}/cover.jpg')
 
+
+def _ok_shape(path):
+    """PANORAMA: 가로가 세로의 2배를 넘으면 4:5 표지에서 띠가 된다 (EDITORIAL 58)."""
+    try:
+        from PIL import Image
+        w, h = Image.open(path).size
+        return 0.6 <= w / h <= 2.0 and w >= 900
+    except Exception:
+        return True
+
 def pick_photo(words):
     """창고에서 낱말에 맞는 사진 하나. 색인에서 크레딧까지 가져온다."""
     best = None
@@ -47,6 +57,8 @@ def pick_photo(words):
                 m = idx.get(f) or {}
                 hay = (p + ' ' + str(m.get('query', ''))).lower()
                 score = sum(2 for w in words if w and w.lower() in hay)
+                if score and not _ok_shape(p):
+                    continue          # 파노라마·초소형은 표지에서 띠가 된다 (EDITORIAL 58)
                 if score and (best is None or score > best[0]):
                     best = (score, p, m.get('credit') or '사진 산킷')
     return best
@@ -141,7 +153,7 @@ def main():
     head = tmpl[:tmpl.index('<div class="card cover"')]
     rel = '../../../' + photo
     cards = f'''<div class="card cover" id="s1">
-  <div class="press"><img src="{rel}"></div>
+  <img class="bg" src="{rel}"><div class="scrim"></div>
   <div class="wm">SANKIT<i>산킷</i></div>
   <div class="sub">산악예보 · 전국 정상부 {len(rows)}곳 · {dy[4:6]}.{dy[6:]}</div>
   <div class="h2l withsub">{headline}</div>
