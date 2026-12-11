@@ -1,7 +1,17 @@
 {
  "slot": 4,
+<<<<<<< HEAD
  "posted_at": "2026-12-11T21:01:13.498069+09:00",
  "carousel_id": "18116619542237063",
  "carousel_url": "https://www.instagram.com/p/DgygEXMlWMq/",
  "carousel_note": "already live (found in recent media) - not reposted"
 }
+=======
+ "posted_at": "2026-12-11T10:00:57.232988+09:00",
+ "carousel_id": "18116619542237063",
+ "carousel_url": "https://www.instagram.com/p/DgygEXMlWMq/",
+ "reel_id": "17888890092627951",
+ "reel_url": "https://www.instagram.com/reel/DgygLUZhUUV/",
+ "story_id": "18491467411112403"
+}
+>>>>>>> 73e68ad (KIT 093 아토믹 사진판을 12/12 slot2 로 재게시 예약)
