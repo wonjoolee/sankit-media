@@ -38,6 +38,12 @@ QUERIES = [
     'Niseko ski', 'Hakuba ski', 'Sölden ski', 'Zermatt ski', 'Chamonix ski',
     'Whistler Blackcomb', 'Lake Tahoe ski', 'Aspen ski', 'Verbier ski',
     'Dolomites skiing', 'Alps ski resort', 'cross-country skiing',
+    # 2026-12-11: 창고 649장에 '스키를 타는 사람' 사진이 한 장도 없었다.
+    # 스키 장비 기사를 쓰는데 그릴 사진이 없어 표지의 73%가 검은색으로 나갔다.
+    'alpine skiing carving', 'skier carving turn', 'downhill skier piste',
+    'groomed piste skiing', 'ski slope skiers', 'skis on snow',
+    'ski equipment', 'alpine skis', 'ski boots binding', 'ski lift skiers',
+    'snowboarder slope', 'ski goggles helmet', 'ski racing slalom',
     # 자전거·하이킹 (2026-11-28 영역 확대)
     'mountain biking trail', 'road cycling peloton', 'gravel bike',
     'hiking trail mountain', 'backpacking tent mountain',
