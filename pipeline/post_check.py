@@ -152,13 +152,23 @@ if __name__ == '__main__':
     for d in (sys.argv[1:] or ['.']):
         name = f'{os.path.basename(os.path.dirname(d))}/{os.path.basename(d)}'
 
-        # ① 사진 — 걸리면 올리지 않는다
-        for x in check_images(d):
+        # ① 사진 — 걸리면 올리지 않는다.
+        # 점검기가 터지는 것도 막는 쪽으로 센다. 한 슬롯만 빠지고 하루가 멈추지는 않는다.
+        try:
+            problems = check_images(d)
+        except Exception as e:
+            problems = ['사진 점검기가 터졌다 (%s: %s) — 눈으로 확인하기 전에는 올리지 않는다'
+                        % (type(e).__name__, e)]
+        for x in problems:
             print(f'::error::[{name}] {x}')
             blocking.append(name)
 
         # ② 캡션·제목 — 알리기만. 1~2개는 예측력이 없어 조용히 넘어간다.
-        w = check(d)
+        try:
+            w = check(d)
+        except Exception as e:
+            print(f'::warning::[{name}] 캡션 점검기가 터졌다: {type(e).__name__}: {e}')
+            w = []
         if len(w) >= 3:
             loud = True
             print(f'::warning::[{name}] 하위권 특징이 {len(w)}가지 겹친다 '
