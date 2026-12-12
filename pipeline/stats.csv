@@ -146,7 +146,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-05,slot4,reel,에어백을 펴도 다섯 중 하나는 묻힌다 (KIT 086),gear,broad,A,number,11,0,,,,09:59
 2026-12-06,slot1,carousel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,14,0,,,,07:59
 2026-12-06,slot1,reel,산킷 뉴스 12월 6일 일요일 ⛰️,,broad,E,,6,0,,,,07:59
-2026-12-06,slot5,carousel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,24,0,,,,17:59
+2026-12-06,slot5,carousel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,25,0,,,,17:59
 2026-12-06,slot5,reel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,16,0,,,,17:59
 2026-12-07,slot1,carousel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,11,0,,,,07:59
 2026-12-07,slot1,reel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,6,0,,,,07:59
@@ -165,7 +165,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-09,slot2,carousel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,15,0,,,,12:09
 2026-12-09,slot2,reel,"눈 그친 토요일, 산 87곳이 영하 (KIT 091)",guide,broad,E,number,23,0,,,,12:09
 2026-12-09,slot4,carousel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,15,0,,,,09:59
-2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,13,0,,,,09:59
+2026-12-09,slot4,reel,정상이 영하인 산이 8곳 생겼습니다,weather,broad,A,statement,14,0,,,,09:59
 2026-12-10,slot1,carousel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,4,0,,,,08:00
 2026-12-10,slot1,reel,산킷 뉴스 12월 10일 목요일 ⛰️,,broad,E,,4,0,,,,08:00
 2026-12-10,slot2,carousel,어디가 열었고 얼마인가 (KIT 092),guide,broad,A,question,4,0,,,,12:09
@@ -181,6 +181,6 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-11,slot5,carousel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,2,0,,,,21:25
 2026-12-11,slot5,reel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,4,0,,,,21:25
 2026-12-12,slot1,carousel,산킷 뉴스 12월 12일 토요일 ⛰️,,broad,E,,3,0,,,,08:00
-2026-12-12,slot1,reel,산킷 뉴스 12월 12일 토요일 ⛰️,,broad,E,,3,0,,,,08:00
-2026-12-12,slot4,carousel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,6,0,,,,11:31
-2026-12-12,slot4,reel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,5,0,,,,11:31
+2026-12-12,slot1,reel,산킷 뉴스 12월 12일 토요일 ⛰️,,broad,E,,4,0,,,,08:00
+2026-12-12,slot4,carousel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,11,0,,,,11:31
+2026-12-12,slot4,reel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,8,0,,,,11:31
