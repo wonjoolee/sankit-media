@@ -66,8 +66,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-14,slot3,carousel,"11월 20일 휘닉스부터, 올겨울 스키 달력 (KIT 047)",guide,broad,E,number,,,,,,20:59
 2026-11-14,slot3,reel,"11월 20일 휘닉스부터, 올겨울 스키 달력 (KIT 047)",guide,broad,E,number,,,,,,20:59
 2026-11-15,slot1,carousel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,,,,,,07:29
-2026-11-15,slot1,reel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,13,0,,,,07:29
-2026-11-15,slot2,carousel,주말 어디 다녀오셨어요 #1 — 첫 스키는 11월? 12월?,weekly,broad,E,question,10,0,,,,12:09
+2026-11-15,slot1,reel,"오늘부터 한 달, 148구간이 닫힌다 (KIT 048)",news,broad,E,number,,,,,,07:29
+2026-11-15,slot2,carousel,주말 어디 다녀오셨어요 #1 — 첫 스키는 11월? 12월?,weekly,broad,E,question,,,,,,12:09
 2026-11-15,slot2,reel,주말 어디 다녀오셨어요 #1 — 첫 스키는 11월? 12월?,weekly,broad,E,question,3,0,,,,12:09
 2026-11-16,slot1,carousel,"사흘 비 그친 목요일, 23곳 중 22곳이 영하 (KIT 049)",news,broad,E,number,,,,,,10:00
 2026-11-16,slot1,reel,"사흘 비 그친 목요일, 23곳 중 22곳이 영하 (KIT 049)",news,broad,E,number,,,,,,10:00
@@ -182,4 +182,5 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-11,slot5,reel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,4,0,,,,21:25
 2026-12-12,slot1,carousel,산킷 뉴스 12월 12일 토요일 ⛰️,,broad,E,,3,0,,,,08:00
 2026-12-12,slot1,reel,산킷 뉴스 12월 12일 토요일 ⛰️,,broad,E,,3,0,,,,08:00
-2026-12-12,slot4,carousel,같은 날인데 정상 기온이 15도 벌어집니다,weather,broad,A,statement,7,0,,,,11:25
+2026-12-12,slot4,carousel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,1,0,,,,11:31
+2026-12-12,slot4,reel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,0,0,,,,11:31
