@@ -312,8 +312,17 @@ def live_post(post, minutes=20, limit=5):
         ts = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
         if m.get("media_type") == "VIDEO" and minutes > 60:   # 중복 검사는 피드 글(캐러셀·사진)만 본다
             continue
-        if (m.get("caption") or "").split("\n")[0].strip() == first and datetime.datetime.now(datetime.timezone.utc) - ts < datetime.timedelta(minutes=minutes):
-            return m["id"], m["permalink"]
+        if (m.get("caption") or "").split("\n")[0].strip() != first:
+            continue
+        if datetime.datetime.now(datetime.timezone.utc) - ts >= datetime.timedelta(minutes=minutes):
+            continue
+        # 2026-12-12: 「오늘의 산」은 매일 나가고 제목이 같은 날이 있다. 36시간 창이
+        # 어제 글을 오늘 것으로 보고 오늘 글을 건너뛰었다. 중복은 '같은 날'에만 센다
+        # — 기록 저장이 실패해 두 번 올라가는 사고는 언제나 같은 날 안에서 일어난다.
+        if ts.astimezone(KST).date() != now.date():
+            print("같은 제목이 %s 에 있으나 어제 글이다 — 중복으로 보지 않는다" % ts.astimezone(KST).date())
+            continue
+        return m["id"], m["permalink"]
     return None
 
 

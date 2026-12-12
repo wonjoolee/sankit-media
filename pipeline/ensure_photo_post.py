@@ -63,8 +63,16 @@ def pick_photo(words):
                     best = (score, p, m.get('credit') or '사진 산킷')
     return best
 
-def _angle(rows, prev_sub):
-    """그날 데이터에서 각도 하나를 고른다. 위에서부터 먼저 걸리는 것."""
+def _angle(rows, prev_sub, prev_tag=None):
+    """그날 데이터에 해당하는 각도를 우선순위대로 모아, 어제 쓴 것은 피해서 고른다.
+
+    2026-12-12: 정상 기온차가 이틀 연속 15도여서 제목이 글자까지 똑같이 나갔고,
+    발행기의 중복 검사가 어제 글을 오늘 것으로 보고 오늘 글을 건너뛰었다.
+
+    날씨가 이틀 같으면 각도도 같은 게 맞다. 문제는 제목이 똑같은 것이었다.
+    그래서 제목에 그날의 산 이름과 숫자를 넣어 매일 달라지게 했다.
+    어제 각도는 '보통'이 아닌 다른 각도가 있을 때만 피한다 —
+    각도를 피하려고 맥 빠진 평균 이야기로 내려가지 않는다."""
     sub  = sum(1 for _, _, w in rows if w['tmax'] < 0)
     tmax = [w['tmax'] for _, _, w in rows]
     wind = max((w.get('wsd_max') or 0) for _, _, w in rows)
@@ -72,29 +80,40 @@ def _angle(rows, prev_sub):
     avg  = sum(tmax) / len(tmax)
     spread = max(tmax) - min(tmax)
 
+    c = []
     if sub and not prev_sub:
-        return ('첫 영하', f'정상이 영하인 산이<br>{sub}곳 생겼습니다',
-                '올겨울 들어 처음입니다. 아이젠을 꺼낼 때가 됐습니다.')
+        c.append(('첫 영하', f'정상이 영하인 산이<br>{sub}곳 생겼습니다',
+                  '올겨울 들어 처음입니다. 아이젠을 꺼낼 때가 됐습니다.'))
     if sub >= len(rows) * 0.5:
-        return ('한겨울', f'정상 {len(rows)}곳 중<br>{sub}곳이 영하입니다',
-                '전국이 겨울로 들어섰습니다.')
+        c.append(('한겨울', f'정상 {len(rows)}곳 중<br>{sub}곳이 영하입니다',
+                  '전국이 겨울로 들어섰습니다.'))
     if wind >= 14:
-        return ('바람', f'정상 바람 최대<br>초속 {wind:.0f}m',
-                '초속 14m면 서 있기 어렵습니다. 능선은 피하십시오.')
+        c.append(('바람', f'정상 바람 최대<br>초속 {wind:.0f}m',
+                  '초속 14m면 서 있기 어렵습니다. 능선은 피하십시오.'))
     if pop >= 60 and avg > 0:
-        return ('비', f'오늘 산에 내리는 건<br>눈이 아니라 비입니다',
-                f'강수확률 평균 {pop:.0f}%, 정상 기온이 영상입니다. 젖은 바위가 미끄럽습니다.')
+        c.append(('비', f'오늘 산에 내리는 건<br>눈이 아니라 비입니다',
+                  f'강수확률 평균 {pop:.0f}%, 정상 기온이 영상입니다. 젖은 바위가 미끄럽습니다.'))
     if pop >= 60 and avg <= 0:
-        return ('눈', f'오늘은 정상에<br>눈이 내립니다',
-                f'강수확률 평균 {pop:.0f}%, 정상 기온이 영하입니다.')
+        c.append(('눈', f'오늘은 정상에<br>눈이 내립니다',
+                  f'강수확률 평균 {pop:.0f}%, 정상 기온이 영하입니다.'))
     if spread >= 14:
-        return ('남북차', f'같은 날인데 정상 기온이<br>{spread:.0f}도 벌어집니다',
-                '어디로 가느냐가 옷차림을 바꿉니다.')
+        _cold = min(rows, key=lambda r: r[2]['tmax'])
+        _warm = max(rows, key=lambda r: r[2]['tmax'])
+        _cn = re.sub(r'\(.*?\)', '', _cold[0]).strip()
+        _wn = re.sub(r'\(.*?\)', '', _warm[0]).strip()
+        c.append(('남북차',
+                  f'{_cn} {_cold[2]["tmax"]:.0f}도,<br>{_wn} {_warm[2]["tmax"]:.0f}도',
+                  f'같은 날인데 {spread:.0f}도 벌어집니다. 어디로 가느냐가 옷차림을 바꿉니다.'))
     if sub == 0:
-        return ('영하 없음', '오늘 산 정상,<br>영하인 곳이 없습니다',
-                '12월인데 그렇습니다.')
-    return ('보통', f'오늘 정상 평균<br>{avg:.0f}도',
-            f'영하인 곳은 {sub}곳입니다.')
+        c.append(('영하 없음', '오늘 산 정상,<br>영하인 곳이 없습니다',
+                  '12월인데 그렇습니다.'))
+    # 데이터가 어느 쪽으로도 안 기울 때
+    c.append(('보통', f'오늘 정상 평균<br>{avg:.0f}도', f'영하인 곳은 {sub}곳입니다.'))
+
+    for cand in c:
+        if cand[0] != prev_tag and cand[0] != '보통':
+            return cand
+    return c[0]
 
 
 def main():
@@ -125,13 +144,21 @@ def main():
 
     # 어제 영하 지점 수 (첫 영하를 가리려고)
     prev_sub = None
+    prev_tag = None
     pf = f'research/mountain_daily.json'
     try:
-        prev_sub = json.load(open(pf, encoding='utf-8')).get('sub')
+        _prev = json.load(open(pf, encoding='utf-8'))
+        if _prev.get('day') != day:          # 오늘 기록이면 '어제'가 아니다
+            prev_sub = _prev.get('sub')
+            prev_tag = _prev.get('tag')      # 어제 쓴 각도는 피한다
+        else:                                 # 같은 날 다시 돌린 경우
+            prev_sub = _prev.get('prev_sub')
+            prev_tag = _prev.get('prev_tag')
     except Exception:
         pass
-    tag, headline, lead = _angle(rows, prev_sub)
-    json.dump({'day': day, 'sub': sub, 'tag': tag},
+    tag, headline, lead = _angle(rows, prev_sub, prev_tag)
+    json.dump({'day': day, 'sub': sub, 'tag': tag,
+               'prev_sub': prev_sub, 'prev_tag': prev_tag},
               open(pf, 'w', encoding='utf-8'), ensure_ascii=False)
     print(f'각도: {tag}')
 
