@@ -257,7 +257,14 @@ def retry_missing():
             pj = os.path.join(d, "posted.json")
             if not os.path.exists(pj):
                 continue
-            out = json.load(open(pj, encoding="utf-8"))
+            try:
+                out = json.load(open(pj, encoding="utf-8"))
+            except Exception as e:
+                # 2026-12-12: rebase 충돌 표시가 커밋되어 깨진 posted.json 하나가
+                # 오늘의 발행 전체를 죽였다. 옛 기록이 깨졌으면 '이미 올라간 것'으로
+                # 보고 넘어간다 — 다시 올리는 것보다 건너뛰는 쪽이 안전하다.
+                print("::error::%s 를 읽을 수 없다 (%s) — 이미 올라간 것으로 보고 넘어간다" % (pj, e))
+                continue
             try:
                 age = now - datetime.datetime.fromisoformat(out["posted_at"])
             except Exception:

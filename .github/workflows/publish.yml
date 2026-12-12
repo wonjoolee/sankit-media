@@ -131,6 +131,24 @@ jobs:
           if ! git diff --cached --quiet; then
             bash pipeline/gitpush.sh "오늘의 산 생성" "queue/$D" research/mountain_daily.json
           fi
+      - name: 저장소 점검 — 충돌 표시와 깨진 json
+        # 2026-12-12: rebase 충돌 표시가 커밋된 posted.json 하나가 10시 발행을
+        # 두 번 죽였다. 막지는 않는다 — 옛 파일 하나로 오늘을 멈추지 않는다.
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          if grep -rln '^<<<<<<< \|^>>>>>>> ' --exclude-dir=.git . ; then
+            echo "::error::충돌 표시가 남은 파일이 있다 — 커밋 전에 반드시 확인하라"
+          fi
+          python3 - <<'PY'
+          import json, glob, sys
+          bad = []
+          for f in glob.glob('queue/**/*.json', recursive=True) + glob.glob('research/*.json'):
+              try: json.load(open(f, encoding='utf-8'))
+              except Exception as e: bad.append('%s — %s' % (f, e))
+          for b in bad: print('::error::깨진 json: ' + b)
+          print('json %d개 점검' % len(glob.glob('queue/**/*.json', recursive=True)))
+          PY
       - name: 사진·캡션 점검 — 사진이 걸리면 그 슬롯은 올리지 않는다
         # continue-on-error 를 쓰지 않는다. 어제 이 단계가 '경고만'이라
         # 표지의 73%가 검은 글이 그대로 나갔다 (EDITORIAL 39·58).
