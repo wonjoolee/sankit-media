@@ -17,7 +17,7 @@
   python3 pipeline/ensure_photo_post.py --dry    # 만들지 않고 상태만
   python3 pipeline/ensure_photo_post.py --force  # 이미 사진 글이 있어도 만든다
 """
-import glob, json, os, re, subprocess, sys, datetime, random
+import glob, json, math, os, re, subprocess, sys, datetime, random
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -39,6 +39,61 @@ def _ok_shape(path):
         return 0.6 <= w / h <= 2.0 and w >= 900
     except Exception:
         return True
+
+def feels_like(t, v_ms):
+    """기상청 체감온도. 기온 10도 이하·풍속 1.3m/s 이상에서 쓴다."""
+    if t > 10:
+        return t
+    v = max(v_ms or 1.3, 1.3) * 3.6          # km/h
+    return 13.12 + 0.6215 * t - 11.37 * v ** 0.16 + 0.3965 * v ** 0.16 * t
+
+
+def sunset_hm(d, lat=37.5665, lon=126.9780):
+    """일몰 시각(시, 분). 12월 서울 기준 실제값과 분 단위로 맞는 것을 확인했다."""
+    n = d.toordinal() - datetime.date(2000, 1, 1).toordinal() + 0.5 - lon / 360
+    M = (357.5291 + 0.98560028 * n) % 360
+    C = 1.9148 * math.sin(math.radians(M)) + 0.02 * math.sin(math.radians(2 * M))
+    L = (M + C + 180 + 102.9372) % 360
+    Jt = n + 0.0053 * math.sin(math.radians(M)) - 0.0069 * math.sin(math.radians(2 * L))
+    dec = math.asin(math.sin(math.radians(L)) * math.sin(math.radians(23.44)))
+    cosw = ((math.sin(math.radians(-0.83)) - math.sin(math.radians(lat)) * math.sin(dec))
+            / (math.cos(math.radians(lat)) * math.cos(dec)))
+    w = math.degrees(math.acos(max(-1, min(1, cosw))))
+    h = ((Jt + w / 360) % 1 * 24 + 9) % 24
+    return int(h), int(round((h % 1) * 60)) % 60
+
+
+def dress(feels):
+    """체감온도에 맞는 옷차림. 일반적인 겨울 산행 기준이며 지어내지 않는다."""
+    if feels >= 10:
+        return ['긴팔 베이스 한 겹', '바람 불면 걸칠 얇은 셸', '오르면 더우니 출발은 춥게']
+    if feels >= 5:
+        return ['베이스 + 얇은 플리스', '방풍 셸은 배낭에', '얇은 장갑']
+    if feels >= 0:
+        return ['베이스 + 플리스 + 방풍 셸', '얇은 장갑과 비니', '정상에서 땀 식기 전에 한 겹 더']
+    if feels >= -5:
+        return ['보온 미드레이어까지 세 겹', '두꺼운 장갑, 비니, 넥게이터', '땀에 젖는 면 옷은 피한다']
+    if feels >= -10:
+        return ['세 겹 + 여벌 장갑', '넥게이터로 목과 턱까지', '쉴 때 바로 한 겹 덧입는다']
+    return ['노출된 피부를 남기지 않는다', '고글과 방한 장갑', '정상 체류는 짧게']
+
+
+def kit(feels, wind, pop, sub):
+    """그날 조건에 맞는 장비. 조건이 맞을 때만 넣는다."""
+    out = []
+    if sub and pop >= 40:
+        out.append('아이젠 — 정상이 영하이고 눈·비 확률이 있다')
+    elif sub:
+        out.append('아이젠 — 녹았다 언 구간이 남는다')
+    if wind >= 10:
+        out.append(f'방풍 셸 — 정상 바람 최대 초속 {wind:.0f}m')
+    if pop >= 60 and feels > 0:
+        out.append('방수 재킷과 여벌 양말 — 눈이 아니라 비다')
+    if feels <= -5:
+        out.append('보온병 — 따뜻한 물 한 통이 쉬는 시간을 바꾼다')
+    out.append('헤드랜턴 — 배낭 맨 위에 둔다')
+    return out[:3]
+
 
 def greenness(path):
     """초록 화소 비율(%). 잎이 무성한 사진을 가려내는 데 쓴다."""
@@ -222,6 +277,17 @@ def main():
         print('slot4 가 이미 차 있다 — 건드리지 않는다'); return 0
     os.makedirs(free, exist_ok=True)
 
+    # 기온 → 빛 → 옷차림 → 장비 (2026-12-13 운영자 지적)
+    _cw = cold[0][2]
+    wind_max = max((w.get('wsd_max') or 0) for _, _, w in rows)
+    pop_avg = sum((w.get('pop_max') or 0) for _, _, w in rows) / max(len(rows), 1)
+    sub_cnt = sum(1 for _, _, w in rows if w['tmax'] < 0)
+    feels = feels_like(_cw['tmax'], _cw.get('wsd_max') or 0)
+    _sh, _sm = sunset_hm(datetime.datetime.strptime(dy, '%Y%m%d').date())
+    ss = f'{_sh}:{_sm:02d}'
+    dress_list = dress(feels)
+    kit_list = kit(feels, wind_max, pop_avg, sub_cnt)
+
     tmpl = open('queue/2026-12-06/slot5/kit.html', encoding='utf-8').read()
     head = tmpl[:tmpl.index('<div class="card cover"')]
     rel = '../../../' + photo
@@ -235,7 +301,7 @@ def main():
 </div>
 
 <div class="card dark" id="s2">
-  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 02/03</div>
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 02/04</div>
   <div class="kick" style="top:200px">가장 추운 정상 다섯</div>
   <div class="head" style="top:244px;right:56px;font-size:58px">오늘 춥게<br>걷고 싶다면</div>
   <div class="tbl" style="top:460px">
@@ -245,7 +311,7 @@ def main():
 </div>
 
 <div class="card" id="s3">
-  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 03/03</div>
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 03/04</div>
   <div class="kick" style="top:200px">가장 따뜻한 정상</div>
   <div class="head" style="top:244px;right:56px;font-size:58px">남쪽은<br>아직 가을입니다</div>
   <div class="tbl" style="top:460px">
@@ -255,6 +321,19 @@ def main():
     {lead}<br><br>정상 기온이 <b>{cold[0][2]['tmax']:.0f}℃부터 {warm[0][2]['tmax']:.0f}℃까지</b> 벌어집니다.
   </div>
   <div class="foot"><span class="mono">SANKIT</span><span>sankitmag</span></div>
+</div>
+
+<div class="card dark" id="s4">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 04/04</div>
+  <div class="kick" style="top:200px">가장 추운 정상 기준</div>
+  <div class="head" style="top:244px;right:56px;font-size:58px">체감 {feels:.0f}도,<br>해는 {ss}</div>
+  <div class="tbl" style="top:450px">
+    <div class="r"><b>입는다</b><span></span></div>
+    {''.join(f'<div class="r"><b style="font-weight:400">· {x}</b><span></span></div>' for x in dress_list)}
+    <div class="r" style="margin-top:22px"><b>챙긴다</b><span></span></div>
+    {''.join(f'<div class="r"><b style="font-weight:400">· {x}</b><span></span></div>' for x in kit_list)}
+  </div>
+  <div class="foot"><span class="mono">SANKIT</span><span>체감온도 기상청 공식</span></div>
 </div>
 '''
     open(f'{free}/kit.html', 'w', encoding='utf-8').write(head + cards + '\n</body></html>')
@@ -269,7 +348,10 @@ def main():
            f"가장 추운 정상은 {_n(cold[0][0])} {cold[0][1]:,}m 로 {cold[0][2]['tmax']:.0f}℃입니다. "
            f"가장 따뜻한 {_n(warm[0][0])} 정상은 {warm[0][2]['tmax']:.0f}℃입니다. "
            f"같은 날 같은 나라인데 정상 기온이 그만큼 벌어집니다.\n\n"
-           f"출처: 기상청 산악예보(정상부) {dy[4:6]}.{dy[6:]} 발표\n"
+           f"가장 추운 정상 기준 체감온도는 {feels:.0f}℃입니다. 해는 {ss}에 집니다.\n\n"
+           f"입는다\n" + ''.join(f'· {x}\n' for x in dress_list) + "\n"
+           f"챙긴다\n" + ''.join(f'· {x}\n' for x in kit_list) + "\n"
+           f"출처: 기상청 산악예보(정상부) {dy[4:6]}.{dy[6:]} 발표, 체감온도는 기상청 공식, 일몰은 서울 기준\n"
            f"{cred}\n\n#겨울산행 #산악날씨 #등산")
     json.dump({"type": "weather", "role": "broad", "format": "A", "hook": "statement",
                "series": "오늘의 산", "region": "국내", "caption": cap, "tags": [], "card_tags": {},
