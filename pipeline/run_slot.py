@@ -304,6 +304,39 @@ def retry_missing():
     return did
 
 
+def _ledger_path():
+    return os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "research", "published.json")
+
+
+def _ledger():
+    try:
+        return json.load(open(_ledger_path(), encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def ledger_has(day, slot):
+    """이미 올린 슬롯인지 장부로 확인한다 (2026-12-13).
+
+    posted.json 하나에만 기대면, 슬롯을 다시 만드느라 그 파일을 지웠을 때
+    예약 실행이 '안 올라간 글'로 보고 또 올린다. 오늘 「오늘의 산」이
+    10:01 과 12:11 에 두 번 올라갔다. 장부는 슬롯을 지워도 남는다."""
+    return str(slot) in _ledger().get(str(day), {})
+
+
+def ledger_add(day, slot, out):
+    d = _ledger()
+    d.setdefault(str(day), {})[str(slot)] = {
+        "posted_at": out.get("posted_at"),
+        "carousel_id": out.get("carousel_id"),
+        "carousel_url": out.get("carousel_url"),
+    }
+    pth = _ledger_path()
+    os.makedirs(os.path.dirname(pth), exist_ok=True)
+    json.dump(d, open(pth, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def live_post(post, minutes=20, limit=5):
     """게시 중 오류가 나도 실제로는 올라갔을 수 있다. 최근 게시물 캡션 첫 줄이 같으면 그 게시물을 돌려준다."""
     first = post["caption"].split("\n")[0].strip()
@@ -378,6 +411,12 @@ def main():
         return
     if not (T and U):
         raise SystemExit("IG_TOKEN / IG_USER_ID secrets missing")
+    _day = os.path.basename(os.path.dirname(d))
+    _slot = str(slot)
+    if ledger_has(_day, _slot) and os.environ.get("FORCE_REPOST") != "1":
+        print(f"{_day} slot{_slot} 은 장부에 이미 올렸다고 적혀 있다 — 올리지 않는다")
+        retry_missing()
+        return
     out = {"slot": slot, "posted_at": datetime.datetime.now(KST).isoformat()}
     # 중복 게시 방지(2026-11-16 KIT 049가 두 번 올라감: 게시는 됐는데 posted.json 저장 push가 충돌해 사라짐)
     # 같은 캡션 첫 줄의 게시물이 최근 36시간 안에 이미 있으면 다시 올리지 않고 기록만 한다.
@@ -387,6 +426,7 @@ def main():
         out["carousel_id"], out["carousel_url"] = dup
         out["carousel_note"] = "already live (found in recent media) - not reposted"
         json.dump(out, open(os.path.join(d, "posted.json"), "w"), ensure_ascii=False, indent=1)
+        ledger_add(_day, _slot, out)
         print("ALREADY LIVE, recorded only:", dup[1])
         retry_missing()
         return
@@ -424,6 +464,7 @@ def main():
             out["story_error"] = str(e)
             print("story failed:", e)
     json.dump(out, open(os.path.join(d, "posted.json"), "w"), ensure_ascii=False, indent=1)
+    ledger_add(_day, _slot, out)
 
 
 if __name__ == "__main__":
