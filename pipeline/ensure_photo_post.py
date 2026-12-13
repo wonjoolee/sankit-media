@@ -153,7 +153,10 @@ def pick_photo(words, avoid=None):
                 p = os.path.join(root, f)
                 m = idx.get(f) or {}
                 hay = (p + ' ' + str(m.get('query', ''))).lower()
-                score = sum(2 for w in words if w and w.lower() in hay)
+                # 첫 낱말(그날의 산 이름)이 '겨울' 같은 일반 낱말에 밀리면 안 된다
+                # (2026-12-14: 치악산을 찾는데 겨울캠핑 사진이 나왔다)
+                score = sum((10 if n == 0 else 2)
+                            for n, w in enumerate(words) if w and w.lower() in hay)
                 if score and not _ok_shape(p):
                     continue          # 파노라마·초소형은 표지에서 띠가 된다 (EDITORIAL 58)
                 if score and not _ok_season(p):
