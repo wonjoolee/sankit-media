@@ -20,6 +20,23 @@ LIMIT = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv el
 # 쓸 수 있는 라이선스만. NC(비상업)·ND(변경금지)는 카드에 글자를 얹으므로 쓰지 않는다.
 # 커먼즈는 'CC BY-SA 4.0' 처럼 공백으로 준다. 하이픈만 받던 정규식 때문에
 # CC BY 계열이 전부 버려지고 PD·CC0 만 남았다(2026-12-04 확인). 공백·하이픈 모두 받는다.
+
+try:
+    from ko_names import KO2EN
+except Exception:          # 단독 실행 대비
+    KO2EN = {}
+
+
+def with_ko(query):
+    """로마자 산 이름으로 받은 사진에 한글 이름을 같이 적어 둔다 (2026-12-14).
+    커먼즈 파일명이 로마자라 한글로 검색하면 못 찾는다."""
+    low = query.lower()
+    for ko, en in KO2EN.items():
+        if en.lower() in low and ko not in query:
+            return query + ' ' + ko
+    return query
+
+
 def lic_ok(raw):
     s = re.sub(r'[\s_-]+', ' ', (raw or '').strip().lower())
     if re.search(r'\b(nc|nd|noncommercial|non commercial|noderivs|no derivatives)\b', s):
@@ -256,7 +273,7 @@ def main():
                 open(os.path.join(OUT, name), 'wb').write(data)
             except Exception:
                 continue
-            idx[name] = {'query': q, 'page': page, 'author': author or '(미상)',
+            idx[name] = {'query': with_ko(q), 'page': page, 'author': author or '(미상)',
                          'license': lic.strip(),
                          'source': 'https://commons.wikimedia.org/wiki/' + urllib.parse.quote(page),
                          'credit': f'사진 {author or "Wikimedia Commons"} · {lic.strip()} · Wikimedia Commons'}
