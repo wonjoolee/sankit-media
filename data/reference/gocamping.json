@@ -1,6 +1,204 @@
 {
- "fetched_at": "2026-12-07T10:29:59.095220+09:00",
+ "fetched_at": "2026-12-14T06:27:13.521069+09:00",
  "data": [
+  {
+   "facltNm": "정광산 관광농원",
+   "lineIntro": "용인자연휴양림 계곡 바로 옆의 전망 좋은 캠핑장",
+   "addr1": "경기도 용인시 처인구 모현읍 초부로 215-5",
+   "induty": "일반야영장",
+   "doNm": "경기도",
+   "sigunguNm": "용인시",
+   "animalCmgCl": "불가능",
+   "homepage": "https://mirhill.modoo.at/?link=38xi9il2",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "초리풍경",
+   "lineIntro": "",
+   "addr1": "경기도 파주시 법원읍 초리골길 180",
+   "induty": "일반야영장",
+   "doNm": "경기도",
+   "sigunguNm": "파주시",
+   "animalCmgCl": "",
+   "homepage": "https://choriauto.campingt.me/3849/home/index",
+   "resveUrl": "https://choripunggyeong1.campingt.me/3568/home/index"
+  },
+  {
+   "facltNm": "캠프그라운드 화온",
+   "lineIntro": "",
+   "addr1": "충청남도 아산시 영인면 고룡산로 512-37",
+   "induty": "일반야영장",
+   "doNm": "충청남도",
+   "sigunguNm": "아산시",
+   "animalCmgCl": "가능",
+   "homepage": "https://hwaon.cpground.co.kr/",
+   "resveUrl": "https://camfit.co.kr/camp/66823d41a4e891001ec94bf9"
+  },
+  {
+   "facltNm": "캠프그라운드 화우",
+   "lineIntro": "",
+   "addr1": "경기도 안성시 원곡면 천덕산로 857-2",
+   "induty": "자동차야영장",
+   "doNm": "경기도",
+   "sigunguNm": "안성시",
+   "animalCmgCl": "불가능",
+   "homepage": "https://www.instagram.com/campground_hwawoo",
+   "resveUrl": "https://camfit.co.kr/camp/66c2e15e1b10f4001e149090"
+  },
+  {
+   "facltNm": "들살이오토캠핑장",
+   "lineIntro": "주인장의 정성과 배려가 느껴지는 깨끗하고 친절한 캠핑장.",
+   "addr1": "울산광역시 울주군 상북면 배내로 1064-4 ",
+   "induty": "자동차야영장",
+   "doNm": "울산광역시",
+   "sigunguNm": "울주군",
+   "animalCmgCl": "가능(소형견)",
+   "homepage": "http://cafe.naver.com/deulsalicamping",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "남양주윈드힐캠핑장",
+   "lineIntro": "",
+   "addr1": "경기도 남양주시 수동면 비룡로 1738-23",
+   "induty": "일반야영장",
+   "doNm": "경기도",
+   "sigunguNm": "남양주시",
+   "animalCmgCl": "가능",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "파인브라운함안",
+   "lineIntro": "",
+   "addr1": "경상남도 함안군 칠원읍 운무로 530, 포레스트 하움",
+   "induty": "일반야영장",
+   "doNm": "경상남도",
+   "sigunguNm": "함안군",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "캠핑, 다시 또 여기",
+   "lineIntro": "",
+   "addr1": "경상남도 밀양시 단장면 표충로 78-33",
+   "induty": "일반야영장",
+   "doNm": "경상남도",
+   "sigunguNm": "밀양시",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "토교힐링파크",
+   "lineIntro": "옛 학교의 추억과 자연이 함께하는 편안한 힐링 공간",
+   "addr1": "강원특별자치도 영월군 남면 토교로 301, 쌍용초등학교 토교분교",
+   "induty": "일반야영장",
+   "doNm": "강원특별자치도",
+   "sigunguNm": "영월군",
+   "animalCmgCl": "",
+   "homepage": "https://togyohealingpark.netlify.app/",
+   "resveUrl": "https://togyohealingpark.netlify.app/#guide"
+  },
+  {
+   "facltNm": "괴산군친환경에너지타운야영장",
+   "lineIntro": "",
+   "addr1": "충청북도 괴산군 괴산읍 능촌로 280",
+   "induty": "일반야영장",
+   "doNm": "충청북도",
+   "sigunguNm": "괴산군",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "정선 삼시세끼 스쿨 캠핑장",
+   "lineIntro": "",
+   "addr1": "강원특별자치도 정선군 남면 광락로 507",
+   "induty": "일반야영장",
+   "doNm": "강원특별자치도",
+   "sigunguNm": "정선군",
+   "animalCmgCl": "가능",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "아이뜰관광농원",
+   "lineIntro": "숲속에서 각종 체험과 함께 즐기는 캠핑",
+   "addr1": "충청북도 괴산군 장연면 충민로 1183",
+   "induty": "일반야영장",
+   "doNm": "충청북도",
+   "sigunguNm": "괴산군",
+   "animalCmgCl": "가능",
+   "homepage": "https://iddeul.kr/",
+   "resveUrl": "http://r.camperstory.com/resMain.hbb?reserve_path=RP&campseq=3397"
+  },
+  {
+   "facltNm": "힐링브릿지캠프",
+   "lineIntro": "청평호변 수상레저와 함께하는 럭셔리 카라반",
+   "addr1": "강원특별자치도 춘천시 남면 박암관천길 511-24",
+   "induty": "자동차야영장",
+   "doNm": "강원특별자치도",
+   "sigunguNm": "춘천시",
+   "animalCmgCl": "가능(소형견)",
+   "homepage": "http://healingbridgecamp.co.kr/",
+   "resveUrl": "http://healingbridgecamp.co.kr/"
+  },
+  {
+   "facltNm": "라라랜드",
+   "lineIntro": "오토캠핑장입니다.",
+   "addr1": "충청북도 제천시 백운면 애련로 748-56",
+   "induty": "자동차야영장",
+   "doNm": "충청북도",
+   "sigunguNm": "제천시",
+   "animalCmgCl": "가능",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "섬이림",
+   "lineIntro": "",
+   "addr1": "경기도 양평군 단월면 섬이길 309",
+   "induty": "자동차야영장",
+   "doNm": "경기도",
+   "sigunguNm": "양평군",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "멍때리개",
+   "lineIntro": "",
+   "addr1": "경상남도 거창군 북상면 덕유월성로 1383-7",
+   "induty": "자동차야영장",
+   "doNm": "경상남도",
+   "sigunguNm": "거창군",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "바다수용소",
+   "lineIntro": "",
+   "addr1": "경상남도 고성군 동해면 외산로 383",
+   "induty": "일반야영장",
+   "doNm": "경상남도",
+   "sigunguNm": "고성군",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "캠프쥬니어 178",
+   "lineIntro": "",
+   "addr1": "강원특별자치도 횡성군 공근면 영서로상창5길 210-4",
+   "induty": "일반야영장",
+   "doNm": "강원특별자치도",
+   "sigunguNm": "횡성군",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
   {
    "facltNm": "옥성 자연휴양림",
    "lineIntro": "청량감 가득한 공간에서 즐기는 캠핑",
@@ -275,17 +473,6 @@
    "animalCmgCl": "불가능",
    "homepage": "http://camping.suseong.kr",
    "resveUrl": "http://camping.suseong.kr"
-  },
-  {
-   "facltNm": "캠프그라운드 화우",
-   "lineIntro": "",
-   "addr1": "경기도 안성시 원곡면 천덕산로 857-2",
-   "induty": "자동차야영장",
-   "doNm": "경기도",
-   "sigunguNm": "안성시",
-   "animalCmgCl": "불가능",
-   "homepage": "https://www.instagram.com/campground_hwawoo",
-   "resveUrl": "https://camfit.co.kr/"
   },
   {
    "facltNm": "산정원",
@@ -866,17 +1053,6 @@
    "induty": "일반야영장",
    "doNm": "충청남도",
    "sigunguNm": "계룡시",
-   "animalCmgCl": "",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
-   "facltNm": "섬이림 오토캠핑장",
-   "lineIntro": "",
-   "addr1": "경기도 양평군 단월면 섬이길 309",
-   "induty": "자동차야영장",
-   "doNm": "경기도",
-   "sigunguNm": "양평군",
    "animalCmgCl": "",
    "homepage": "",
    "resveUrl": ""
@@ -1691,17 +1867,6 @@
    "induty": "자동차야영장",
    "doNm": "경상남도",
    "sigunguNm": "합천군",
-   "animalCmgCl": "",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
-   "facltNm": "아이힐캠핑",
-   "lineIntro": "",
-   "addr1": "충청북도 괴산군 괴산읍 능촌로 280",
-   "induty": "일반야영장",
-   "doNm": "충청북도",
-   "sigunguNm": "괴산군",
    "animalCmgCl": "",
    "homepage": "",
    "resveUrl": ""
@@ -2763,17 +2928,6 @@
    "resveUrl": "네이버"
   },
   {
-   "facltNm": "토교힐링파크",
-   "lineIntro": "",
-   "addr1": "강원특별자치도 영월군 남면 토교로 301, 쌍용초등학교 토교분교",
-   "induty": "일반야영장",
-   "doNm": "강원특별자치도",
-   "sigunguNm": "영월군",
-   "animalCmgCl": "",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
    "facltNm": "술박물관 오토캠핑장",
    "lineIntro": "도심 인근 힐링 스팟, 연접한 대한민국술테마박물관 및 구이저수지(모악산) 둘레길과 함께 답사, 체험 등 이용 가능",
    "addr1": "전북특별자치도 완주군 구이면 덕천전원길 232-57",
@@ -2835,17 +2989,6 @@
    "induty": "일반야영장",
    "doNm": "전남광주통합특별시",
    "sigunguNm": "여수시",
-   "animalCmgCl": "",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
-   "facltNm": "포레스트 하움",
-   "lineIntro": "",
-   "addr1": "경상남도 함안군 칠원읍 운무로 530, 포레스트 하움",
-   "induty": "일반야영장",
-   "doNm": "경상남도",
-   "sigunguNm": "함안군",
    "animalCmgCl": "",
    "homepage": "",
    "resveUrl": ""
@@ -3522,17 +3665,6 @@
    "resveUrl": "네이버"
   },
   {
-   "facltNm": "속초해변 국민여가 캠핑장",
-   "lineIntro": "속초시에서 운영하는 해변 캠핑장",
-   "addr1": "강원특별자치도 속초시 해오름로 177 (조양동)",
-   "induty": "자동차야영장",
-   "doNm": "강원특별자치도",
-   "sigunguNm": "속초시",
-   "animalCmgCl": "불가능",
-   "homepage": "http://reserve.sokchosiseol.or.kr/index_h.jsp",
-   "resveUrl": ""
-  },
-  {
    "facltNm": "마루벌캠핑장",
    "lineIntro": "별빛 아래, 꿈을 짓다! 감동과 설레임이 가득한 캠핑장",
    "addr1": "경기도 연천군 전곡읍 어못내길 12-7",
@@ -3594,17 +3726,6 @@
    "induty": "일반야영장",
    "doNm": "전남광주통합특별시",
    "sigunguNm": "여수시",
-   "animalCmgCl": "",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
-   "facltNm": "봉개아우름야영장",
-   "lineIntro": "",
-   "addr1": "제주특별자치도 제주시 명림로 437 (봉개동)",
-   "induty": "일반야영장",
-   "doNm": "제주특별자치도",
-   "sigunguNm": "제주시",
    "animalCmgCl": "",
    "homepage": "",
    "resveUrl": ""
@@ -4729,17 +4850,6 @@
    "sigunguNm": "당진시",
    "animalCmgCl": "가능(소형견)",
    "homepage": "http://blog.naver.com/hl4hez",
-   "resveUrl": ""
-  },
-  {
-   "facltNm": "갯골캠핑장",
-   "lineIntro": "도심이지만 숲속에 있는 기분",
-   "addr1": "경기도 시흥시 동서로 137-71 (월곶동)",
-   "induty": "일반야영장",
-   "doNm": "경기도",
-   "sigunguNm": "시흥시",
-   "animalCmgCl": "불가능",
-   "homepage": "",
    "resveUrl": ""
   },
   {
@@ -6842,17 +6952,6 @@
    "animalCmgCl": "불가능",
    "homepage": "www.1894.or.kr",
    "resveUrl": "http://www.1894.or.kr/n_camp/reservation/"
-  },
-  {
-   "facltNm": "송림 힐링캠핑장",
-   "lineIntro": "2024년 현재 개장 준비 중인 캠핑장",
-   "addr1": "경상북도 경산시 용성면 구룡로 253-5, 경산청소년예술관",
-   "induty": "자동차야영장",
-   "doNm": "경상북도",
-   "sigunguNm": "경산시",
-   "animalCmgCl": "불가능",
-   "homepage": "",
-   "resveUrl": ""
   },
   {
    "facltNm": "베네치아 야영장",
@@ -10221,17 +10320,6 @@
    "resveUrl": ""
   },
   {
-   "facltNm": "남애3리 갯마을해수욕장 야영장",
-   "lineIntro": "",
-   "addr1": "강원특별자치도 양양군 현남면 남애리 600-14",
-   "induty": "일반야영장",
-   "doNm": "강원특별자치도",
-   "sigunguNm": "양양군",
-   "animalCmgCl": "",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
    "facltNm": "신두리모래안",
    "lineIntro": "",
    "addr1": "충청남도 태안군 원북면 신두로 728",
@@ -10483,17 +10571,6 @@
    "animalCmgCl": "불가능",
    "homepage": "https://요기야.com",
    "resveUrl": "https://요기야.com"
-  },
-  {
-   "facltNm": "캠핑, 다시 또 여기",
-   "lineIntro": "",
-   "addr1": "경상남도 밀양시 단장면 표충로 78-33",
-   "induty": "일반야영장",
-   "doNm": "경상남도",
-   "sigunguNm": "밀양시",
-   "animalCmgCl": "",
-   "homepage": "",
-   "resveUrl": ""
   },
   {
    "facltNm": "논산 탑정호글램핑",
@@ -11013,17 +11090,6 @@
    "resveUrl": ""
   },
   {
-   "facltNm": "아빠가 만든 캠핑장",
-   "lineIntro": "",
-   "addr1": "강원특별자치도 영월군 북면 덕전길 240",
-   "induty": "일반야영장",
-   "doNm": "강원특별자치도",
-   "sigunguNm": "영월군",
-   "animalCmgCl": "불가능",
-   "homepage": "http://cafe.naver.com/daddycam",
-   "resveUrl": ""
-  },
-  {
    "facltNm": "고창갯벌오토캠핑&글램핑",
    "lineIntro": "세계프리미엄 갯벌 생태지구에 위치한 글램핑&오토캠핑장",
    "addr1": "전북특별자치도 고창군 심원면 두어1길 55-25",
@@ -11396,17 +11462,6 @@
    "animalCmgCl": "불가능",
    "homepage": "",
    "resveUrl": " 인스타그램 DM: @joypool"
-  },
-  {
-   "facltNm": "윈드힐글램핑카라반캠핑장",
-   "lineIntro": "",
-   "addr1": "경기도 남양주시 수동면 비룡로 1738-23",
-   "induty": "일반야영장",
-   "doNm": "경기도",
-   "sigunguNm": "남양주시",
-   "animalCmgCl": "가능",
-   "homepage": "",
-   "resveUrl": ""
   },
   {
    "facltNm": "금방아 민박 캠핑장",
@@ -12454,17 +12509,6 @@
    "resveUrl": "https://map.naver.com/p/search/%EB%9D%BC%EB%9D%BC%EB%9E%9C%EB%93%9C%20%EA%B8%88%EC%82%B0/place/1945940720?c=15.00,0,0,0,dh&isCorrectAnswer=true"
   },
   {
-   "facltNm": "라라랜드",
-   "lineIntro": "오토캠핑장입니다.",
-   "addr1": "충청북도 제천시 백운면 애련로 748-56",
-   "induty": "자동차야영장",
-   "doNm": "충청북도",
-   "sigunguNm": "제천시",
-   "animalCmgCl": "가능(소형견)",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
    "facltNm": "휴앤스테이",
    "lineIntro": "",
    "addr1": "경기도 포천시 일동면 성장로 397",
@@ -13046,17 +13090,6 @@
    "animalCmgCl": "",
    "homepage": "",
    "resveUrl": ""
-  },
-  {
-   "facltNm": "덕유산700휠링캠프",
-   "lineIntro": "피터팬이 나올 것만 같은 환상의 네버랜드 캠핑!",
-   "addr1": "전북특별자치도 무주군 무풍면 구천동로 289-55",
-   "induty": "일반야영장",
-   "doNm": "전북특별자치도",
-   "sigunguNm": "무주군",
-   "animalCmgCl": "불가능",
-   "homepage": "http://www.mujuneverland.com/",
-   "resveUrl": "http://real.pentour.com/index.php?pid=3165"
   },
   {
    "facltNm": "산우물 북 캠핑장",
@@ -15444,17 +15477,6 @@
    "animalCmgCl": "불가능",
    "homepage": "http://camp-1.com/",
    "resveUrl": "http://camp-1.com/"
-  },
-  {
-   "facltNm": "통고산 자연휴양림야영장",
-   "lineIntro": "자연 그대로의 휴양림에서 즐기는 캠핑",
-   "addr1": "경북 울진군 금강송면 불영계곡로 880",
-   "induty": "일반야영장",
-   "doNm": "경상북도",
-   "sigunguNm": "울진군",
-   "animalCmgCl": "불가능",
-   "homepage": "http://www.huyang.go.kr/forest/contentCamp.action?dprtmId=0193",
-   "resveUrl": "http://www.huyang.go.kr/main.action"
   },
   {
    "facltNm": "가평 댕댕이 애견 글램핑 앤 펜션",
@@ -19368,17 +19390,6 @@
    "induty": "일반야영장",
    "doNm": "경기도",
    "sigunguNm": "가평군",
-   "animalCmgCl": "가능",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
-   "facltNm": "서산클럽아일랜드",
-   "lineIntro": "서산 고풍저수지 아래 카라반 캠핑장",
-   "addr1": "충청남도 서산시 운산면 용장리 81-1 ",
-   "induty": "일반야영장,카라반",
-   "doNm": "충청남도",
-   "sigunguNm": "서산시",
    "animalCmgCl": "가능",
    "homepage": "",
    "resveUrl": ""
@@ -23454,17 +23465,6 @@
    "resveUrl": "http://camplink.co.kr/?camp=betsocamp"
   },
   {
-   "facltNm": "대천해수욕장 야영장",
-   "lineIntro": "대천해수욕장 아래쪽 솔숲에 조성한 국민여가캠핑장",
-   "addr1": "충남 보령시 신흑동 2116",
-   "induty": "일반야영장",
-   "doNm": "충청남도",
-   "sigunguNm": "보령시",
-   "animalCmgCl": "불가능",
-   "homepage": "http://daecheonbeach.kr/",
-   "resveUrl": ""
-  },
-  {
    "facltNm": "임진물새롬센터 오토캠핑장",
    "lineIntro": "왕징면 소재지옆 임진강변 자동차 야영장",
    "addr1": "경기 연천군 미산면 청정로1706번길 119",
@@ -25830,17 +25830,6 @@
    "resveUrl": "https://booking.naver.com/booking/3/bizes/1246085"
   },
   {
-   "facltNm": "힐링브릿지캠프",
-   "lineIntro": "청평호변 수상레저와 함께하는 럭셔리 카라반",
-   "addr1": "강원특별자치도 춘천시 남면 박암관천길 511-24",
-   "induty": "카라반",
-   "doNm": "강원도",
-   "sigunguNm": "춘천시",
-   "animalCmgCl": "가능(소형견)",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
    "facltNm": "히든밸리 춘천",
    "lineIntro": "밀리터리 컨셉의 원초적 이색 캠핑장",
    "addr1": "강원특별자치도 춘천시 남면 충효로 943-46",
@@ -26191,17 +26180,6 @@
    "animalCmgCl": "가능",
    "homepage": "http://www.gochang.go.kr/reserve/index.gochang?menuCd=DOM_000002402005000000",
    "resveUrl": "https://www.gochang.go.kr/reserve/index.gochang?menuCd=DOM_000002402005000000"
-  },
-  {
-   "facltNm": "208덕동 캠핑장",
-   "lineIntro": "계곡 물놀이를 겸할 수 있는 캠핑장",
-   "addr1": "충북 제천시 백운면 덕동로 277",
-   "induty": "일반야영장",
-   "doNm": "충청북도",
-   "sigunguNm": "제천시",
-   "animalCmgCl": "가능(소형견)",
-   "homepage": "",
-   "resveUrl": "https://www.camfit.co.kr/camp/642cf3c6e4f4fb001e6f8fe1"
   },
   {
    "facltNm": "하버드카라반",
@@ -26598,17 +26576,6 @@
    "animalCmgCl": "가능",
    "homepage": "https://gaeunmoonlight.modoo.at/",
    "resveUrl": "https://www.camfit.co.kr/camp/64ab973405f81c001e044cb7"
-  },
-  {
-   "facltNm": "캠프그라운드 화온",
-   "lineIntro": "",
-   "addr1": "충남 아산시 영인면 고룡산로 512-37",
-   "induty": "일반야영장",
-   "doNm": "충청남도",
-   "sigunguNm": "아산시",
-   "animalCmgCl": "가능",
-   "homepage": "https://campgroundhwaon.modoo.at/",
-   "resveUrl": "https://m.thankqcamping.com/resv/view.hbb?cseq=6308&go_main=Y&path=RP"
   },
   {
    "facltNm": "경산 모골캠핑장",
@@ -29504,17 +29471,6 @@
    "resveUrl": "https://bookculture1315.modoo.at/"
   },
   {
-   "facltNm": "무창포오토캠핑장",
-   "lineIntro": "",
-   "addr1": "충청남도 보령시 웅천읍 관당리 806-9번지  ",
-   "induty": "자동차야영장,카라반",
-   "doNm": "충청남도",
-   "sigunguNm": "보령시",
-   "animalCmgCl": "불가능",
-   "homepage": "",
-   "resveUrl": ""
-  },
-  {
    "facltNm": "천안 몽각산 힐링뷰 캠핑장",
    "lineIntro": "몽각산의 탁 트인 자연경관과 둘레길이 좋은 조용한 시골 캠핑장",
    "addr1": "충남 천안시 동남구 동면 덕성1길 147",
@@ -31979,17 +31935,6 @@
    "resveUrl": ""
   },
   {
-   "facltNm": "물꽃 캠핑장",
-   "lineIntro": "",
-   "addr1": "경기도 연천군 군남면 청정로 2122 ",
-   "induty": "자동차야영장",
-   "doNm": "경기도",
-   "sigunguNm": "연천군",
-   "animalCmgCl": "가능(소형견)",
-   "homepage": "http://cafe.naver.com/waterbloomcamping",
-   "resveUrl": "https://www.camfit.co.kr/camp/60fe785be2586e001e7df37a"
-  },
-  {
    "facltNm": "수원 솔내음 캠핑장",
    "lineIntro": "칠보산 입구에 위치한  글램핑과 카라반 전용 도심 야영장",
    "addr1": "경기 수원시 권선구 칠보로 2 (금곡동)",
@@ -32450,17 +32395,6 @@
    "animalCmgCl": "불가능",
    "homepage": "",
    "resveUrl": ""
-  },
-  {
-   "facltNm": "초리풍경",
-   "lineIntro": "",
-   "addr1": "경기 파주시 법원읍 초리골길 180",
-   "induty": "일반야영장",
-   "doNm": "경기도",
-   "sigunguNm": "파주시",
-   "animalCmgCl": "",
-   "homepage": "https://choripunggyeong1.campingt.me",
-   "resveUrl": "https://choripunggyeong1.campingt.me/3568/home/index"
   },
   {
    "facltNm": "청계호수 자작나무숲 캠핑장",
@@ -32997,6 +32931,72 @@
    "induty": "일반야영장",
    "doNm": "경기도",
    "sigunguNm": "연천군",
+   "animalCmgCl": "가능(소형견)",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "가평 구름산 카라반",
+   "lineIntro": "",
+   "addr1": "경기 가평군 상면 수목원로 238-81",
+   "induty": "일반야영장,카라반",
+   "doNm": "경기도",
+   "sigunguNm": "가평군",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "우디안캠핑",
+   "lineIntro": "",
+   "addr1": "경기 가평군 가평읍 태봉두밀로406번길 93-17",
+   "induty": "일반야영장",
+   "doNm": "경기도",
+   "sigunguNm": "가평군",
+   "animalCmgCl": "가능",
+   "homepage": "",
+   "resveUrl": "https://naver.me/FErBVlIE"
+  },
+  {
+   "facltNm": "일루 글램핑 스파",
+   "lineIntro": "",
+   "addr1": "경기 가평군 북면 멱골로 116-6",
+   "induty": "글램핑",
+   "doNm": "경기도",
+   "sigunguNm": "가평군",
+   "animalCmgCl": "불가능",
+   "homepage": "https://illoogram.modoo.at",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "바다랑 캠핑장",
+   "lineIntro": "",
+   "addr1": "경남 통영시 용남면 원평길 916",
+   "induty": "일반야영장",
+   "doNm": "경상남도",
+   "sigunguNm": "통영시",
+   "animalCmgCl": "",
+   "homepage": "",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "더 상상 글램핑",
+   "lineIntro": "",
+   "addr1": "경기 가평군 가평읍 경반안로 357-5",
+   "induty": "일반야영장",
+   "doNm": "경기도",
+   "sigunguNm": "가평군",
+   "animalCmgCl": "",
+   "homepage": "http:\\/\\/xn--bj0b14h95deyla0072a.com\\/",
+   "resveUrl": ""
+  },
+  {
+   "facltNm": "(주)구들택 겨울숲 지점",
+   "lineIntro": "",
+   "addr1": "경기 가평군 설악면 봉미산안길13번길 176-51",
+   "induty": "일반야영장",
+   "doNm": "경기도",
+   "sigunguNm": "가평군",
    "animalCmgCl": "가능(소형견)",
    "homepage": "",
    "resveUrl": ""

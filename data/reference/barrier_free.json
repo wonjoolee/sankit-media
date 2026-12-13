@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T10:29:59.095220+09:00",
+ "fetched_at": "2026-12-14T06:27:13.521069+09:00",
  "data": [
   {
    "title": "가경 터미널시장",
@@ -570,7 +570,7 @@
   },
   {
    "title": "갈비스토리",
-   "addr1": "전북특별자치도 군산시 하나운1길 15",
+   "addr1": "전북특별자치도 군산시 하나운1길 15 (나운동)",
    "areacode": "",
    "contentid": "2568281",
    "contenttypeid": "39"
@@ -2781,6 +2781,13 @@
    "contenttypeid": "14"
   },
   {
+   "title": "경기도청소년수련원",
+   "addr1": "경기도 안산시 단원구 선감로 255 (선감동)",
+   "areacode": "",
+   "contentid": "4181454",
+   "contenttypeid": "28"
+  },
+  {
    "title": "경기도해양수산자원연구소민물고기생태학습관",
    "addr1": "경기도 양평군 용문면 상광길 23-2",
    "areacode": "",
@@ -4146,6 +4153,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "고려조삼계탕",
+   "addr1": "전남광주통합특별시 남구 효우로130번길 20",
+   "areacode": "",
+   "contentid": "2859071",
+   "contenttypeid": "39"
+  },
+  {
    "title": "고려천도공원",
    "addr1": "인천 강화군 송해면 당산리 388-7",
    "areacode": "",
@@ -4721,7 +4735,7 @@
   },
   {
    "title": "고원화목원",
-   "addr1": "전북특별자치도 진안군 백운면 덕현리 678-3",
+   "addr1": "전북특별자치도 진안군 백운면 덕현로 45-54",
    "areacode": "",
    "contentid": "2774110",
    "contenttypeid": "12"
@@ -5044,7 +5058,7 @@
   {
    "title": "곡성기차마을전통시장 (3, 8일)",
    "addr1": "전남광주통합특별시 곡성군 곡성읍 곡성로 856",
-   "areacode": "38",
+   "areacode": "",
    "contentid": "1434518",
    "contenttypeid": "38"
   },
@@ -5701,7 +5715,7 @@
   },
   {
    "title": "광교호수공원",
-   "addr1": "경기도 수원시 영통구 광교호수로 165 (하동)",
+   "addr1": "경기도 수원시 영통구 광교호수로 57 (하동)",
    "areacode": "",
    "contentid": "2662855",
    "contenttypeid": "12"
@@ -5950,6 +5964,13 @@
    "areacode": "",
    "contentid": "1976858",
    "contenttypeid": "38"
+  },
+  {
+   "title": "광양만권 경제자유구역홍보관",
+   "addr1": "전남광주통합특별시 광양시 광양읍 인덕로 1100",
+   "areacode": "",
+   "contentid": "4177310",
+   "contenttypeid": "14"
   },
   {
    "title": "광양매화문화관",
@@ -6657,6 +6678,13 @@
    "areacode": "",
    "contentid": "3455122",
    "contenttypeid": "14"
+  },
+  {
+   "title": "구로시장",
+   "addr1": "서울특별시 구로구 구로동로22길 17-4 (구로동)",
+   "areacode": "",
+   "contentid": "4181148",
+   "contenttypeid": "38"
   },
   {
    "title": "구로아트밸리 예술극장",
@@ -8787,13 +8815,6 @@
    "contenttypeid": "39"
   },
   {
-   "title": "그집앞",
-   "addr1": "강원특별자치도 평창군 대관령면 솔봉로 296",
-   "areacode": "32",
-   "contentid": "2771421",
-   "contenttypeid": "39"
-  },
-  {
    "title": "근대문화체험관 계산예가",
    "addr1": "대구광역시 중구 서성로 6-1",
    "areacode": "",
@@ -9235,7 +9256,7 @@
    "contenttypeid": "39"
   },
   {
-   "title": "금오랜드 놀이동산",
+   "title": "금오랜드",
    "addr1": "경상북도 구미시 금오산로 339",
    "areacode": "",
    "contentid": "2626809",
@@ -9621,7 +9642,7 @@
   },
   {
    "title": "기지제·기지제 수변공원",
-   "addr1": "전북특별자치도 전주시 덕진구 장동 1094",
+   "addr1": "전북특별자치도 전주시 덕진구 기지로 115 (장동)",
    "areacode": "",
    "contentid": "2783878",
    "contenttypeid": "12"
@@ -9989,6 +10010,13 @@
    "areacode": "",
    "contentid": "3057862",
    "contenttypeid": "14"
+  },
+  {
+   "title": "김수환 추기경 사랑과 나눔공원",
+   "addr1": "대구광역시 군위군 군위읍 군위금성로 270",
+   "areacode": "",
+   "contentid": "2757084",
+   "contenttypeid": "12"
   },
   {
    "title": "김여사네",
@@ -10446,7 +10474,7 @@
    "contenttypeid": "39"
   },
   {
-   "title": "까펠라 모텔",
+   "title": "까펠라모텔",
    "addr1": "대전광역시 유성구 한밭대로492번길 16-32",
    "areacode": "",
    "contentid": "138836",
@@ -10961,6 +10989,13 @@
    "addr1": "경상북도 경주시 감포읍 동해안로 1915",
    "areacode": "",
    "contentid": "128679",
+   "contenttypeid": "12"
+  },
+  {
+   "title": "나주 구 남평역",
+   "addr1": "전남광주통합특별시 나주시 남평읍 동촌로 313",
+   "areacode": "",
+   "contentid": "975798",
    "contenttypeid": "12"
   },
   {
@@ -11914,13 +11949,6 @@
    "areacode": "",
    "contentid": "2766281",
    "contenttypeid": "38"
-  },
-  {
-   "title": "남평역(나주)",
-   "addr1": "전남광주통합특별시 나주시 남평읍 동촌로 313",
-   "areacode": "",
-   "contentid": "975798",
-   "contenttypeid": "12"
   },
   {
    "title": "남평한우촌",
@@ -13204,7 +13232,7 @@
    "contenttypeid": "12"
   },
   {
-   "title": "농부마켓 & 농부밥상",
+   "title": "농부마켓(청양로컬푸드협동조합)",
    "addr1": "충청남도 청양군 대치면 칠갑산로 704-18",
    "areacode": "",
    "contentid": "2523267",
@@ -13223,13 +13251,6 @@
    "areacode": "",
    "contentid": "126580",
    "contenttypeid": "12"
-  },
-  {
-   "title": "농업과학관",
-   "addr1": "전북특별자치도 전주시 덕진구 농생명로 300 (중동)",
-   "areacode": "",
-   "contentid": "130712",
-   "contenttypeid": "14"
   },
   {
    "title": "농업기술센터",
@@ -13274,6 +13295,13 @@
    "contenttypeid": "39"
   },
   {
+   "title": "농촌진흥청 농업과학관",
+   "addr1": "전북특별자치도 전주시 덕진구 농생명로 300 (중동)",
+   "areacode": "",
+   "contentid": "130712",
+   "contenttypeid": "14"
+  },
+  {
    "title": "농촌테마공원 도도리파크",
    "addr1": "세종특별자치시 조치원읍 문예회관길 27",
    "areacode": "",
@@ -13286,13 +13314,6 @@
    "areacode": "35",
    "contentid": "2770645",
    "contenttypeid": "12"
-  },
-  {
-   "title": "누닝 펫푸드카페",
-   "addr1": "인천광역시 서해구 청라커낼로 270 (청라동)",
-   "areacode": "",
-   "contentid": "2603720",
-   "contenttypeid": "39"
   },
   {
    "title": "누들플랫폼",
@@ -13440,6 +13461,13 @@
    "areacode": "",
    "contentid": "3456907",
    "contenttypeid": "14"
+  },
+  {
+   "title": "느러지전망관람대",
+   "addr1": "전남광주통합특별시 나주시 동강면 동강로 307-194",
+   "areacode": "",
+   "contentid": "2748755",
+   "contenttypeid": "12"
   },
   {
    "title": "느티골산림욕장",
@@ -14492,7 +14520,7 @@
    "contenttypeid": "14"
   },
   {
-   "title": "당진시 수산물 유통센터",
+   "title": "당진시수산물유통센터",
    "addr1": "충청남도 당진시 석문면 장고항로 334-48",
    "areacode": "",
    "contentid": "2037022",
@@ -14632,13 +14660,6 @@
    "contenttypeid": "12"
   },
   {
-   "title": "대관령 한우실비식당",
-   "addr1": "강원특별자치도 평창군 대관령면 대관령로 116",
-   "areacode": "32",
-   "contentid": "2773251",
-   "contenttypeid": "39"
-  },
-  {
    "title": "대관령박물관",
    "addr1": "강원특별자치도 강릉시 성산면 대관령옛길 1",
    "areacode": "",
@@ -14685,13 +14706,6 @@
    "addr1": "인천광역시 계양구 벌말로601번길 1 (하야동)",
    "areacode": "",
    "contentid": "4167764",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "대관원",
-   "addr1": "제주특별자치도 제주시 신대로13길 3",
-   "areacode": "",
-   "contentid": "820903",
    "contenttypeid": "39"
   },
   {
@@ -15385,13 +15399,6 @@
    "addr1": "경기도 안산시 단원구 대부황금로 1546 (대부북동)",
    "areacode": "",
    "contentid": "2656733",
-   "contenttypeid": "12"
-  },
-  {
-   "title": "대산계곡",
-   "addr1": "강원특별자치도 횡성군 서원면 옥계사일1길 21",
-   "areacode": "",
-   "contentid": "2714778",
    "contenttypeid": "12"
   },
   {
@@ -16250,7 +16257,7 @@
   },
   {
    "title": "대황강 자연휴식공원",
-   "addr1": "전남광주통합특별시 곡성군 석곡면 석곡2길 13",
+   "addr1": "전남광주통합특별시 곡성군 석곡면 석곡리",
    "areacode": "",
    "contentid": "2674979",
    "contenttypeid": "12"
@@ -17194,13 +17201,6 @@
    "contenttypeid": "32"
   },
   {
-   "title": "도곡 원네스 스파·리조트",
-   "addr1": "전남광주통합특별시 화순군 도곡면 온천1길 45",
-   "areacode": "",
-   "contentid": "127932",
-   "contenttypeid": "12"
-  },
-  {
    "title": "도곡시장",
    "addr1": "서울특별시 강남구 역삼동",
    "areacode": "",
@@ -17222,7 +17222,7 @@
    "contenttypeid": "39"
   },
   {
-   "title": "도남서원",
+   "title": "도남서원(상주)",
    "addr1": "경상북도 상주시 도남2길 91 (도남동)",
    "areacode": "",
    "contentid": "128741",
@@ -18013,6 +18013,13 @@
    "contenttypeid": "14"
   },
   {
+   "title": "동도원",
+   "addr1": "제주특별자치도 서귀포시 이어도로 189 (대포동)",
+   "areacode": "",
+   "contentid": "2858485",
+   "contenttypeid": "39"
+  },
+  {
    "title": "동두천 중앙시장",
    "addr1": "경기도 동두천시 생연동 609-27",
    "areacode": "",
@@ -18186,13 +18193,6 @@
    "areacode": "",
    "contentid": "2558135",
    "contenttypeid": "39"
-  },
-  {
-   "title": "동문공설시장",
-   "addr1": "제주특별자치도 제주시 일도일동",
-   "areacode": "",
-   "contentid": "2860687",
-   "contenttypeid": "38"
   },
   {
    "title": "동문수산시장",
@@ -18489,7 +18489,7 @@
    "contenttypeid": "39"
   },
   {
-   "title": "동자북마을 (동자북역사문화마을)",
+   "title": "동자북마을(동자북역사문화마을)",
    "addr1": "충청남도 서천군 한산면 신성로 36-31",
    "areacode": "",
    "contentid": "1965356",
@@ -18622,6 +18622,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "동해 논골담길",
+   "addr1": "강원특별자치도 동해시 묵호진동 18",
+   "areacode": "",
+   "contentid": "4180519",
+   "contenttypeid": "12"
+  },
+  {
    "title": "동해농장식당",
    "addr1": "울산광역시 북구 무룡로 177",
    "areacode": "",
@@ -18714,7 +18721,7 @@
   },
   {
    "title": "동호서당·동호유적공원",
-   "addr1": "대구 동구 동내동 1139",
+   "addr1": "대구광역시 동구 동내동 1139",
    "areacode": "",
    "contentid": "2677773",
    "contenttypeid": "12"
@@ -19488,6 +19495,13 @@
    "areacode": "",
    "contentid": "2679716",
    "contenttypeid": "12"
+  },
+  {
+   "title": "딜라이트 담양",
+   "addr1": "전남광주통합특별시 담양군 월산면 화방송정길 21-14",
+   "areacode": "",
+   "contentid": "2978178",
+   "contenttypeid": "14"
   },
   {
    "title": "딜라이트 호텔",
@@ -20351,13 +20365,6 @@
    "contenttypeid": "39"
   },
   {
-   "title": "락식향",
-   "addr1": "전남광주통합특별시 목포시 하당로68번길 9 (상동)",
-   "areacode": "",
-   "contentid": "729728",
-   "contenttypeid": "39"
-  },
-  {
    "title": "락원이북만두",
    "addr1": "경기도 김포시 김포한강1로97번길 32-22 (장기동)",
    "areacode": "",
@@ -20992,13 +20999,6 @@
    "addr1": "서울특별시 중구 남대문로 81 (소공동)",
    "areacode": "",
    "contentid": "273806",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "롯데백화점 부산본점",
-   "addr1": "부산광역시 부산진구 가야대로 772",
-   "areacode": "",
-   "contentid": "132607",
    "contenttypeid": "38"
   }
  ]

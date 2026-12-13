@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T10:29:59.095220+09:00",
+ "fetched_at": "2026-12-14T06:27:13.521069+09:00",
  "data": [
   {
    "crsKorNm": "남파랑길 1코스",
@@ -505,7 +505,7 @@
    "brdDiv": "DNWW",
    "crsSummary": "- 해남에서 완도대교를 지나 완도항까지 연결되는 구간으로 완도군의 핵심 관광 콘텐츠인 청해진 유적지, 장보고공원, 장보고 기념관 등을 체험할 수 있는 코스<br>- 완도 해양생태전시관, 전복거리 등을 경유하며 완도대교와 해남의 달마산, 남해안의 수려한 해안경관을 즐기며 완도의 매력을 오롯이 느낄 수 있는 걷기 좋은 코스",
    "crsTourInfo": "- 전통시장의 풍성함과 정을 느낄 수 있는 해남의 남창5일장<br>- 장보고 대사와 서남해안의 중심지 청해진 완도를 이해할 수 있는 '장보고기념관'<br>- 해조류센터 주변 등대와 활어회센터",
-   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2024/12/b84f83b82977415a928122fca9175805.gpx"
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2026/12/6b3eb2da8c044164a1710fe9780f19e7.gpx"
   },
   {
    "crsKorNm": "남파랑길 87코스",
@@ -516,7 +516,18 @@
    "brdDiv": "DNWW",
    "crsSummary": "- 완도항, 다도해 일출공원, 완도타워, 자갈해변 등을 지나 청해포구 촬영장까지 연결되는 코스<br>- 완도군의 남쪽 해안가를 따라 남해안의 아름다운 해안 풍광을 감상할 수 있으며 숲길, 마을길, 해안길 등 변화무쌍한 경관을 감상할 수 있는 구간",
    "crsTourInfo": "- 완도 해조류센터의에서 볼 수 있는 계단 폭포<br>- 다도해의 아름다운 전경과 영암의 월출산과 제주도까지 한눈에 바라볼 수 있는 '완도타워'",
-   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005204.gpx"
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/file/2026/12/be00ae9e4e2d497d91616a5b90ff721d.gpx"
+  },
+  {
+   "crsKorNm": "남파랑길 88코스",
+   "crsDstnc": "15",
+   "crsTotlRqrmHour": "450",
+   "crsLevel": "3",
+   "sigun": "전남 완도군",
+   "brdDiv": "DNWW",
+   "crsSummary": "- 상왕봉, 완도수목원, 완도대교까지 걷는 구간으로 상황봉 일원에서 조망하는 남해안의 전경이 특히 아름다운 코스<br>- 상왕봉 정상에서 바라보는 완도군, 남해안의 풍광이 백미이며, 코스 중간에 입지한 완도수목원을 통해 계절마다 다른 자연의 아름다움을 느낄 수 있는 구간<br>- 대부분 숲길로 난이도가 조금 높은 구간",
+   "crsTourInfo": "- 역사드라마 촬영의 메카 해신 드라마 세트장<br>- 다도해의 풍경을 조망할 수 있는 상왕봉<br>- 전남 유일의 남대림 수목원으로 상록활엽수로는 세계 최고 최대의 집단 자생지인 완도수목원",
+   "gpxpath": "https://www.durunubi.kr/editImgUp.do?filePath=/data/koreamobility/course/summap/T_CRS_MNG0000005205.gpx"
   },
   {
    "crsKorNm": "서해랑길 37코스",
