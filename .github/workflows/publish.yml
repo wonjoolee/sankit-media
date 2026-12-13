@@ -8,6 +8,10 @@ on:
       slot:
         description: "slot 1~5 (비우면 예약 시간 기준)"
         required: false
+      force_repost:
+        description: '중복 검사를 건너뛰고 다시 올린다 (잘못 나간 글 교체용)'
+        required: false
+        default: '0'
       dry_run:
         description: "1이면 게시하지 않고 확인만"
         required: false
@@ -193,6 +197,7 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run }}
           NO_REEL: ${{ github.event.inputs.feed_only }}
           NO_STORY: ${{ github.event.inputs.feed_only }}
+          FORCE_REPOST: ${{ github.event.inputs.force_repost }}
         run: python pipeline/run_slot.py
       - name: Post to Threads
         if: always()

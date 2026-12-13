@@ -381,7 +381,8 @@ def main():
     out = {"slot": slot, "posted_at": datetime.datetime.now(KST).isoformat()}
     # 중복 게시 방지(2026-11-16 KIT 049가 두 번 올라감: 게시는 됐는데 posted.json 저장 push가 충돌해 사라짐)
     # 같은 캡션 첫 줄의 게시물이 최근 36시간 안에 이미 있으면 다시 올리지 않고 기록만 한다.
-    dup = live_post(post, minutes=36 * 60, limit=25)
+    # FORCE_REPOST: 잘못 나간 글을 고쳐 다시 올릴 때만 쓴다(운영자가 원본을 지운다).
+    dup = None if os.environ.get("FORCE_REPOST") == "1" else live_post(post, minutes=36 * 60, limit=25)
     if dup:
         out["carousel_id"], out["carousel_url"] = dup
         out["carousel_note"] = "already live (found in recent media) - not reposted"

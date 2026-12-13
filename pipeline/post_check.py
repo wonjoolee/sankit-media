@@ -11,7 +11,7 @@
 그 아래에서 잔소리를 하면 아무도 안 보게 되고, 그러면 3개일 때도 안 본다.
 막지는 않는다. 사람이 보고 판단한다.
 """
-import json, os, re, sys
+import datetime, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -100,6 +100,19 @@ def check_images(slot_dir):
                 bad.append('표지의 %.0f%%가 검은색이다 — 사진이 프레임을 못 채웠다 (58절)' % r)
         except Exception as e:
             bad.append('표지를 못 읽었다: %s' % e)
+
+    # 계절 — 12~2월에 초록이 무성한 표지는 막는다 (2026-12-13)
+    if os.path.exists(cov) and datetime.datetime.now().month in (12, 1, 2):
+        try:
+            from PIL import Image
+            b_ = Image.open(cov).convert('RGB').resize((64, 64)).tobytes()
+            n = len(b_) // 3
+            g = sum(1 for i in range(0, len(b_), 3)
+                    if b_[i+1] > b_[i] + 12 and b_[i+1] > b_[i+2] + 12) / n * 100
+            if g >= 6:
+                bad.append('표지의 %.0f%%가 초록이다 — 겨울 기사에 여름 사진이다 (60절)' % g)
+        except Exception:
+            pass
 
     bad += check_brand(slot_dir, used)
     return bad

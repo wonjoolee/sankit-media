@@ -40,9 +40,51 @@ def _ok_shape(path):
     except Exception:
         return True
 
-def pick_photo(words):
+def greenness(path):
+    """초록 화소 비율(%). 잎이 무성한 사진을 가려내는 데 쓴다."""
+    from PIL import Image
+    b = Image.open(path).convert('RGB').resize((64, 64)).tobytes()
+    n = len(b) // 3
+    return sum(1 for i in range(0, len(b), 3)
+               if b[i+1] > b[i] + 12 and b[i+1] > b[i+2] + 12) / n * 100
+
+
+def _ok_season(path, month=None):
+    """12~2월에는 초록이 무성한 사진을 표지로 쓰지 않는다 (2026-12-13).
+
+    12월 산 기온 기사 표지에 초록 잎이 무성한 설악산 곰 동상 사진이
+    이틀 연속 올라갔다. 밝기와 비율만 보던 점검은 그걸 통과시켰다."""
+    if month is None:
+        month = datetime.datetime.now(KST).month
+    if month not in (12, 1, 2):
+        return True
+    try:
+        return greenness(path) < 6
+    except Exception:
+        return True
+
+
+def recent_covers(days=7):
+    """최근 며칠간 표지로 쓴 사진 이름. 같은 사진이 이틀 연속 나가는 것을 막는다
+    (2026-12-13: 눈 덮인 설악산 한 장이 이틀 연속 표지로 나갈 뻔했다)."""
+    out = set()
+    today = datetime.datetime.now(KST).date()
+    for i in range(1, days + 1):
+        d = (today - datetime.timedelta(days=i)).strftime('%Y-%m-%d')
+        for h in glob.glob(f'queue/{d}/slot*/kit.html'):
+            try:
+                t = open(h, encoding='utf-8').read()
+            except Exception:
+                continue
+            for m in re.findall(r'<img[^>]+src="([^"]+)"', t):
+                out.add(os.path.basename(m))
+    return out
+
+
+def pick_photo(words, avoid=None):
     """창고에서 낱말에 맞는 사진 하나. 색인에서 크레딧까지 가져온다."""
     best = None
+    avoid = avoid if avoid is not None else recent_covers()
     for d in PHOTO_DIRS:
         idx = {}
         ip = os.path.join(d, 'index.json')
@@ -59,6 +101,10 @@ def pick_photo(words):
                 score = sum(2 for w in words if w and w.lower() in hay)
                 if score and not _ok_shape(p):
                     continue          # 파노라마·초소형은 표지에서 띠가 된다 (EDITORIAL 58)
+                if score and not _ok_season(p):
+                    continue          # 겨울에 초록 사진은 쓰지 않는다 (EDITORIAL 60)
+                if score and f in avoid:
+                    continue          # 최근에 표지로 쓴 사진은 다시 쓰지 않는다
                 if score and (best is None or score > best[0]):
                     best = (score, p, m.get('credit') or '사진 산킷')
     return best
