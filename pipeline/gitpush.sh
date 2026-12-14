@@ -22,9 +22,13 @@ for i in 1 2 3 4 5; do
   if git pull --rebase --autostash -q 2>/dev/null && git push -q 2>/dev/null; then
     echo "푸시 성공 (시도 $i)"; exit 0
   fi
-  # 충돌이면 생성물은 우리 것을 쓴다
+  # 충돌이면 생성물은 우리 것을 쓴다.
+  # 2026-12-14: 리베이스 중에는 --ours 가 '원격', --theirs 가 '우리가 만든 것'이다.
+  # 그동안 --ours 를 써서 반대로 원격 것을 남기고 있었다. 빈 저장소로 직접 시험해
+  # 확인했다(--ours → REMOTE, --theirs → OURS). posted.json 이 이렇게 버려지면
+  # 글은 올라가고 기록이 안 남아 다음 실행이 또 올린다.
   if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
-    git checkout --ours -- "${PATHS[@]}" 2>/dev/null
+    git checkout --theirs -- "${PATHS[@]}" 2>/dev/null
     git add -- "${PATHS[@]}" 2>/dev/null
     if GIT_EDITOR=true git rebase --continue 2>/dev/null && git push -q 2>/dev/null; then
       echo "푸시 성공 (충돌 해소, 시도 $i)"; exit 0

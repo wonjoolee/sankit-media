@@ -55,7 +55,7 @@ jobs:
           git config user.name "SANKIT bot"
           git config user.email "sankit-bot@users.noreply.github.com"
           git add data queue
-          git diff --cached --quiet || (git commit -m "news $D (backstop)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 10)
+          bash pipeline/gitpush.sh "news $D (backstop)" queue && sleep 10
       - name: Make reels where missing (모든 글을 릴스로도 — 2026-11-27)
         continue-on-error: true
         timeout-minutes: 8       # 12/02 07:47 실행이 여기서 25분 넘게 멈춰 08:00 뉴스를 막았다
@@ -84,7 +84,7 @@ jobs:
             git config user.name "SANKIT bot"
             git config user.email "sankit-bot@users.noreply.github.com"
             git add queue
-            git commit -m "auto reels $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 10
+            bash pipeline/gitpush.sh "auto reels $(TZ=Asia/Seoul date +%F-%H%M)" queue && sleep 10
           fi
       - name: Make 9:16 story images where missing
         continue-on-error: true
@@ -96,7 +96,7 @@ jobs:
             git config user.name "SANKIT bot"
             git config user.email "sankit-bot@users.noreply.github.com"
             git add queue
-            git commit -m "story images $(TZ=Asia/Seoul date +%F-%H%M)" && (for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done) && sleep 15
+            bash pipeline/gitpush.sh "story images $(TZ=Asia/Seoul date +%F-%H%M)" queue && sleep 15
           fi
       - name: 오늘의 산 (slot4) + 사진 보장
         # 2026-12-09: 이 단계가 죽으면서 08:00 뉴스 게시까지 막혔다.
@@ -227,4 +227,4 @@ jobs:
           git config user.name "SANKIT bot"
           git config user.email "sankit-bot@users.noreply.github.com"
           git add queue research/published.json pipeline/stats.csv pipeline/stats_last.txt pipeline/followers.csv research/exposure.csv research/comments.md || true
-          git diff --cached --quiet || (git commit -m "posted $(TZ=Asia/Seoul date +%F-%H%M)" && for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push && break; sleep $((i*7)); done)
+          bash pipeline/gitpush.sh "posted $(TZ=Asia/Seoul date +%F-%H%M)" queue research/published.json pipeline/stats.csv pipeline/stats_last.txt pipeline/followers.csv research/exposure.csv research/comments.md
