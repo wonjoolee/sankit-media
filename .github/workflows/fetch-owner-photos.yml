@@ -49,7 +49,10 @@ jobs:
           mkdir -p "$OUT"
           if [ -n "$FOLDER" ]; then
             echo "폴더 받기: $FOLDER"
-            gdown --folder "https://drive.google.com/drive/folders/$FOLDER" -O "$OUT" || true
+            # 2026-12-14: || true 가 실패를 삼켜, 0장을 받고도 success 로 끝났다.
+  # 비공개 폴더는 gdown 이 못 받는다. 그때는 드라이브 커넥터로 받아야 한다.
+  gdown --folder "https://drive.google.com/drive/folders/$FOLDER" -O "$OUT" \
+    || { echo "::error::gdown 이 폴더를 받지 못했다 — 링크 공개가 아니면 커넥터로 받아야 한다"; exit 1; }
           fi
           if [ -n "$FILES" ]; then
             echo "$FILES" | tr ',' '\n' | sed 's/[[:space:]]//g' | grep -v '^$' | while read -r ID; do
