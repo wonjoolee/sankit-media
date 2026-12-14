@@ -11,9 +11,27 @@ WD = ['월','화','수','목','금','토','일']
 
 # 2026-11-28 운영자 지시: 뉴스 배경을 매일 다르게 — 운영자 드라이브의 산·스키장 사진(assets/news_bg).
 # 날짜로 고르므로 같은 날은 같은 사진, 다음 날은 다음 사진(사진 수만큼 돌고 반복).
-def pick_bg(d0, outdir):
+def pick_bg(d0, outdir, lead=''):
+    """표지 배경. 머리기사에 산 이름이 있으면 그 산 사진을 쓴다 (EDITORIAL 58-1).
+
+    2026-12-14: 머리기사가 '제주 한라산 눈꽃버스'인데 배경은 외국 스키장이었다."""
+    if os.environ.get('NEWS_NO_BG') == '1':
+        return None
+    if lead:
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            from ko_names import KO2EN
+            import ensure_photo_post as epp
+            for ko in sorted(KO2EN, key=len, reverse=True):
+                if ko in lead:
+                    hit = epp.pick_photo([ko, '겨울'])
+                    if hit:
+                        return os.path.relpath(hit[1], outdir)
+                    break
+        except Exception as e:
+            print('머리기사 사진 찾기 실패:', e)
     bgs = sorted(glob.glob('assets/news_bg/*.jpg'))
-    if not bgs or os.environ.get('NEWS_NO_BG') == '1':
+    if not bgs:
         return None
     return os.path.relpath(bgs[d0.toordinal() % len(bgs)], outdir)
 
@@ -29,6 +47,45 @@ BG_CSS = '''
 .card.photo .foot{{color:rgba(244,242,236,.75);border-top-color:#F4F2EC}}
 '''
 
+def lead_line(lines):
+    """썸네일에 들어갈 머리기사 한 줄 (2026-12-14 운영자 지적).
+
+    피드 격자에서 뉴스 칸이 깨알 글씨 덩어리로 보였다. 12월 발행의 36%가
+    뉴스인데 평균 좋아요는 9.2 로 최하위였다. 읽히지 않는 표지는 눌리지 않는다.
+    목록은 둘째 장으로 민다."""
+    body = [l for l in lines if not l.startswith('## ')]
+    if not body:
+        return '', ''
+
+    def score(l):
+        """국내 소식과 '가서 할 수 있는 일'을 앞세운다.
+
+        2026-12-14: 처음엔 낱말만 보고 골라서 '고자, 비버크릭 여자 슈퍼G 우승'
+        이 머리기사가 됐다. 한국 독자의 계획을 바꾸지 않는 소식이다.
+        같은 날 목록에 '제주 한라산 눈꽃버스 12.19 첫 출발'이 있었다."""
+        sc = 0
+        if '🇰🇷' in l:
+            sc += 10                      # 국내 소식
+        if re.search(r'\d{1,2}\.\d{1,2}', l):
+            sc += 6                       # 날짜가 박혀 있다 = 가서 할 수 있다
+        if any(k in l for k in ('개장', '첫 출발', '운행 시작', '열어', '개통', '예약',
+                                '무료', '셔틀', '버스', '축제')):
+            sc += 5                       # 독자가 움직일 수 있는 일
+        if any(k in l for k in ('확보', '바뀐', '인수', '매각', '중단', '폐지')):
+            sc += 3                       # 업계 변화
+        if any(k in l for k in ('기온', '℃', '예보', '최저', '최고')):
+            sc -= 4                       # 날씨는 둘째 장에서 본다
+        return sc
+
+    pick = max(body, key=score)
+    t = re.sub(r'<[^>]+>', '', pick)
+    t = re.sub(r'^[^\w가-힣]+', '', t).strip()
+    if ' — ' in t:
+        a, b = t.split(' — ', 1)
+        return a.strip(), b.strip()
+    return t, ''
+
+
 def main(outdir, d0, story=False):
     n = json.load(open('data/latest/news_lines.json'))
     lines = n['lines'][:13]
@@ -43,7 +100,9 @@ def main(outdir, d0, story=False):
     else:
         CW, CH, TOP, BOT = 1080, 1350, 398, 1232
         fs = 34 if len(body) <= 9 else (30 if len(body) <= 11 else 27)
-    bg = pick_bg(d0, outdir)
+    _lead, _leadsub = lead_line(lines)
+    _cnt = len([l for l in lines if not l.startswith('## ')])
+    bg = pick_bg(d0, outdir, _lead + ' ' + _leadsub)
     rows, k = [], 0
     for l in lines:
         if l.startswith('## '):
@@ -76,8 +135,22 @@ body{{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP','Noto Co
 u{{text-decoration:none;font-weight:900;color:#141615}}
 .foot{{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;
       font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}}
+.lead{{position:absolute;left:56px;right:56px;bottom:230px;font-size:76px;font-weight:900;
+      letter-spacing:-3px;line-height:1.14}}
+.leadsub{{position:absolute;left:56px;right:56px;bottom:150px;font-size:34px;font-weight:700;
+      letter-spacing:-1px;line-height:1.3;opacity:.82}}
 {extra_css}</style></head><body>
 <div class="card{' photo' if bg else ''}" id="s1">{bg_html}
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="rule" style="top:{132 if not story else 300}px"></div>
+  <div class="kick" style="top:{176 if not story else 344}px">{d0.month}월 {d0.day}일 {WD[d0.weekday()]}요일 · 스키장 날씨와 업계 소식</div>
+  <div class="lead">{_lead}</div>
+  <div class="leadsub">{_leadsub}</div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>오늘의 소식 {_cnt}건</span></div>
+</div>
+
+<div class="card{' photo' if bg else ''}" id="s2">{bg_html}
   <div class="wm">SANKIT<i>산킷</i></div>
   <div class="kit mono">NEWS</div>
   <div class="rule" style="top:{132 if not story else 300}px"></div>

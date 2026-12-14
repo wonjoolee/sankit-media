@@ -101,18 +101,26 @@ def check_images(slot_dir):
         except Exception as e:
             bad.append('표지를 못 읽었다: %s' % e)
 
-    # 계절 — 12~2월에 초록이 무성한 표지는 막는다 (2026-12-13)
-    if os.path.exists(cov) and datetime.datetime.now().month in (12, 1, 2):
-        try:
-            from PIL import Image
-            b_ = Image.open(cov).convert('RGB').resize((64, 64)).tobytes()
-            n = len(b_) // 3
-            g = sum(1 for i in range(0, len(b_), 3)
-                    if b_[i+1] > b_[i] + 12 and b_[i+1] > b_[i+2] + 12) / n * 100
-            if g >= 6:
-                bad.append('표지의 %.0f%%가 초록이다 — 겨울 기사에 여름 사진이다 (60절)' % g)
-        except Exception:
-            pass
+    # 계절 — 12~2월 표지는 이름·검색어에 겨울 낱말이 있어야 한다 (60절, 2026-12-14 개정)
+    # 색으로 맞히려다 세 번 틀렸다. 단풍·철쭉은 초록 검사를 통과했고,
+    # 밝기 검사는 흐린 하늘을 눈으로 셌다. 이름이 더 정확하다.
+    if datetime.datetime.now().month in (12, 1, 2) and used:
+        W = ('winter', 'snow', '설경', '겨울', '눈', 'seolgyeong', '雪',
+             'ski', '스키', 'piste', 'frost', '상고대', '빙')
+        idx = {}
+        for src in ('commons', 'press'):
+            try:
+                idx.update(json.load(open(os.path.join(ROOT, 'assets', src, 'index.json'),
+                                          encoding='utf-8')))
+            except Exception:
+                pass
+        cover = used[0].lower()
+        q = str((idx.get(used[0]) or {}).get('query', '')).lower()
+        # 보도자료 사진은 브랜드가 계절을 책임진다 — 이름 규칙을 적용하지 않는다
+        is_press = '사진 제공' in str((idx.get(used[0]) or {}).get('credit', ''))
+        if not is_press and not any(w in cover or w in q for w in W):
+            bad.append('겨울 기사인데 표지 사진 이름에 겨울 낱말이 없다 — '
+                       '계절이 맞는지 눈으로 확인하라 (60절): ' + used[0][:50])
 
     bad += check_brand(slot_dir, used)
     return bad

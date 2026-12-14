@@ -104,20 +104,28 @@ def greenness(path):
                if b[i+1] > b[i] + 12 and b[i+1] > b[i+2] + 12) / n * 100
 
 
-def _ok_season(path, month=None):
-    """12~2월에는 초록이 무성한 사진을 표지로 쓰지 않는다 (2026-12-13).
+WINTER_WORDS = ('winter', 'snow', '설경', '겨울', '눈', 'seolgyeong', '雪',
+                'ski', '스키', 'piste', 'frost', '상고대', '빙')
 
-    12월 산 기온 기사 표지에 초록 잎이 무성한 설악산 곰 동상 사진이
-    이틀 연속 올라갔다. 밝기와 비율만 보던 점검은 그걸 통과시켰다."""
+
+def _ok_season(path, month=None, idx=None):
+    """12~2월 표지는 이름이나 검색어에 겨울 낱말이 있어야 한다 (2026-12-14).
+
+    색으로 계절을 맞히려다 세 번 틀렸다. 초록 검사는 단풍과 철쭉을 통과시켰고
+    (12월 설경 기사에 보라색 철쭉 한라산이 걸렸다), 밝기·채도 검사는 흐린 하늘을
+    눈으로 셌다(눈 없는 곰 동상 56%, 눈 덮인 겨울 설악산 4%).
+
+    눈으로 34장을 확인했더니 이름·검색어에 겨울 낱말이 든 사진은 실제로 겨울이었다.
+    픽셀보다 이름이 정확하다."""
     if month is None:
         month = datetime.datetime.now(KST).month
     if month not in (12, 1, 2):
         return True
-    try:
-        return greenness(path) < 6
-    except Exception:
-        return True
-
+    f = os.path.basename(path).lower()
+    q = ''
+    if idx is not None:
+        q = str((idx.get(os.path.basename(path)) or {}).get('query', '')).lower()
+    return any(w in f or w in q for w in WINTER_WORDS)
 
 def recent_covers(days=7):
     """최근 며칠간 표지로 쓴 사진 이름. 같은 사진이 이틀 연속 나가는 것을 막는다
@@ -159,7 +167,7 @@ def pick_photo(words, avoid=None):
                             for n, w in enumerate(words) if w and w.lower() in hay)
                 if score and not _ok_shape(p):
                     continue          # 파노라마·초소형은 표지에서 띠가 된다 (EDITORIAL 58)
-                if score and not _ok_season(p):
+                if score and not _ok_season(p, idx=idx):
                     continue          # 겨울에 초록 사진은 쓰지 않는다 (EDITORIAL 60)
                 if score and f in avoid:
                     continue          # 최근에 표지로 쓴 사진은 다시 쓰지 않는다
