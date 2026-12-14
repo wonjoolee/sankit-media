@@ -12,7 +12,13 @@ PATHS=("$@"); [ ${#PATHS[@]} -eq 0 ] && PATHS=(queue data research)
 git config user.name  "${GIT_BOT_NAME:-SANKIT bot}"
 git config user.email "${GIT_BOT_EMAIL:-sankit-bot@users.noreply.github.com}"
 
-git add -- "${PATHS[@]}" 2>/dev/null
+# 2026-12-14: 경로 하나라도 없으면 git add 가 통째로 실패(코드 128)하고
+# 아무것도 스테이지되지 않는다. 그러면 "바뀐 것 없음"으로 조용히 끝나
+# posted.json 이 커밋되지 않고, 다음 실행이 또 올린다. 하나씩 넣는다.
+for _p in "${PATHS[@]}"; do
+  [ -e "$_p" ] || { echo "   건너뜀(없음): $_p"; continue; }
+  git add -- "$_p" 2>/dev/null || echo "   add 실패: $_p"
+done
 if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
 git commit -q -m "$MSG" || { echo "커밋할 것 없음"; exit 0; }
 
