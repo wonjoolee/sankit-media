@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP','Noto Color Emoji',sans-serif;padding:40px;width:1160px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px}
+.rule{position:absolute;left:56px;right:56px;height:3px;background:#141615}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-2px;line-height:1.1;font-size:78px}
+.head em{font-style:normal;font-size:46px;font-weight:800;letter-spacing:-1px;margin-left:12px}
+.list{position:absolute;left:56px;right:52px;top:398px;bottom:118px;display:flex;flex-direction:column;justify-content:space-between}
+.sec{display:flex;align-items:center;gap:14px;font-size:19px;letter-spacing:4px;color:#8a5521;font-weight:700;margin:2px 0 -2px}
+.sec span::after{content:'';display:inline-block;vertical-align:middle;width:760px;height:2px;background:#d8d3c6;margin-left:14px}
+.nr{display:flex;align-items:flex-start;gap:4px;font-weight:700;line-height:1.36;letter-spacing:-1px;font-size:30px}
+.no{flex:0 0 58px;font-size:.72em;font-weight:700;letter-spacing:1px;color:#8a5521;padding-top:.3em}
+u{text-decoration:none;font-weight:900;color:#141615}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;
+      font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.lead{position:absolute;left:56px;right:56px;bottom:230px;font-size:76px;font-weight:900;
+      letter-spacing:-3px;line-height:1.14}
+.leadsub{position:absolute;left:56px;right:56px;bottom:150px;font-size:34px;font-weight:700;
+      letter-spacing:-1px;line-height:1.3;opacity:.82}
+
+.card.photo{background:#141615;color:#F4F2EC}
+.card.photo .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card.photo .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,15,.12) 0%,rgba(14,16,15,.32) 330px,rgba(14,16,15,.76) 430px,rgba(14,16,15,.82) 100%)}
+.card.photo .rule{background:#F4F2EC}
+.card.photo .kick,.card.photo .sec,.card.photo .no{color:#F2C94C}
+.card.photo .sec span::after{background:rgba(244,242,236,.28)}
+.card.photo u{color:#fff}
+.card.photo .head,.card.photo .wm,.card.photo .kit{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.card.photo .foot{color:rgba(244,242,236,.75);border-top-color:#F4F2EC}
+</style></head><body>
+<div class="card photo" id="s1"><img class="bgimg" src="../../../assets/news_bg/bg45a.jpg"><div class="shade"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="rule" style="top:132px"></div>
+  <div class="kick" style="top:176px">12월 15일 화요일 · 스키장 날씨와 업계 소식</div>
+  <div class="lead">벤츠코리아, 용평리조트 스키장에 겨울 라운지 열어</div>
+  <div class="leadsub">GLS·V-클래스 전시</div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>오늘의 소식 10건</span></div>
+</div>
+
+<div class="card photo" id="s2"><img class="bgimg" src="../../../assets/news_bg/bg45a.jpg"><div class="shade"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="rule" style="top:132px"></div>
+  <div class="kick" style="top:176px">스키장 날씨 · 국내외 업계 소식</div>
+  <div class="head" style="top:216px">12월 15일<em>화요일</em></div>
+  <div class="rule" style="top:350px;height:2px"></div>
+  <div class="list"><div class="nr"><span class="no mono">01</span><span>🌧️ 모레 비 예보 스키장 <u>12곳</u> — 용평 · 하이원 · 휘닉스 · 비발디파크</span></div><div class="nr"><span class="no mono">02</span><span>🥶 오늘 가장 추운 산 정상 — 설악산 1708m <u>-7℃</u>, 오대산 <u>-5℃</u></span></div><div class="nr"><span class="no mono">03</span><span>🎿 오늘 스키장 최저 <u>-4℃</u> 용평, 최고 <u>8℃</u> 곤지암</span></div><div class="sec"><span class="mono">업계 · 행사</span></div><div class="nr"><span class="no mono">04</span><span>🇺🇸 뉴욕 토겐버그 스키장, 다시 여는 데 <u>200만 달러</u> 넘게 들 듯 — 새 주인은 <u>2027-28</u> 시즌 복귀 계획</span></div><div class="nr"><span class="no mono">05</span><span>🇯🇵 🚲 오다 히지리, 시클로크로스 전일본 선수권 <u>5</u>연패 — 여자부는 와타베 하루카가 두 번째 우승</span></div><div class="nr"><span class="no mono">06</span><span>🇬🇧 🚲 글래스고 시클로크로스 월드컵, 남자 판토런하우트 우승·여자 카사솔라 <u>2</u>연승 — 진흙탕 코스</span></div><div class="nr"><span class="no mono">07</span><span>🇪🇺 유럽·캐나다 스키장 <u>150</u>곳에 리프트권 시스템 대는 업체, 사이버 공격받아 — 고객 정보 피해 우려</span></div><div class="nr"><span class="no mono">08</span><span>🇰🇷 스키장 업계 "<u>12~1</u>월 전력 피크 요금 적용 빼 달라" — 고온·겨울비로 제설 차질</span></div><div class="nr"><span class="no mono">09</span><span>🇰🇷 스노보드 유승은, 월드컵 슬로프스타일 <u>4</u>위 — 한국 선수 역대 최고 성적</span></div><div class="nr"><span class="no mono">10</span><span>🇰🇷 벤츠코리아, 용평리조트 스키장에 겨울 라운지 열어 — GLS·V-클래스 전시</span></div></div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>기상청 단기예보 02시 발표 기준 · 출발 전 공식 공지 확인 · 배경 ⓒ SANKIT</span></div>
+</div>
+</body></html>
