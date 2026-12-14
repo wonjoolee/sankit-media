@@ -20,3 +20,10 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra
       - name: 자가점검
         run: python pipeline/health.py
+
+      - name: 내가 만든 장치가 실제로 도는지
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 pipeline/selfcheck.py
