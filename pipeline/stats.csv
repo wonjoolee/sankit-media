@@ -76,8 +76,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-16,slot3,carousel,"PCT에서 가장 많이 쓴 텐트, 왜 한국엔 없을까 (KIT 051)",whynot,narrow,A,number,,,,,,21:00
 2026-11-17,slot1,carousel,"한라산, 수요일부터 나흘 내리 눈 예보 (KIT 053)",news,broad,E,number,,,,,,07:29
 2026-11-17,slot1,reel,"한라산, 수요일부터 나흘 내리 눈 예보 (KIT 053)",news,broad,E,number,,,,,,07:29
-2026-11-17,slot2,carousel,"18분이면 1,458m, 케이블카로 가는 겨울 산 (KIT 050)",guide,broad,E,number,19,0,,,,12:09
-2026-11-17,slot2,reel,"18분이면 1,458m, 케이블카로 가는 겨울 산 (KIT 050)",guide,broad,E,number,4,0,,,,12:09
+2026-11-17,slot2,carousel,"18분이면 1,458m, 케이블카로 가는 겨울 산 (KIT 050)",guide,broad,E,number,,,,,,12:09
+2026-11-17,slot2,reel,"18분이면 1,458m, 케이블카로 가는 겨울 산 (KIT 050)",guide,broad,E,number,,,,,,12:09
 2026-11-17,slot3,carousel,"프리라이드 챔피언의 스키, 왜 한국엔 없을까 (KIT 054)",whynot,narrow,A,question,14,0,,,,21:00
 2026-11-17,slot5,carousel,낙엽이 다 떨어지기 전에 브롬톤을 타자고요 :) (KIT 055),owner,narrow,news,question,22,1,,,,22:09
 2026-11-17,slot5,reel,낙엽이 다 떨어지기 전에 브롬톤을 타자고요 :) (KIT 055),owner,narrow,news,question,4,0,,,,22:09
@@ -150,7 +150,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-06,slot5,reel,"12월 6일, 정상이 영하인 산은 한 곳도 없었다 (KIT 087)",weather,broad,A,statement,16,0,,,,17:59
 2026-12-07,slot1,carousel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,11,0,,,,07:59
 2026-12-07,slot1,reel,산킷 뉴스 12월 7일 월요일 ⛰️,,broad,E,,6,0,,,,07:59
-2026-12-07,slot2,carousel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,14,0,,,,12:09
+2026-12-07,slot2,carousel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,15,0,,,,12:09
 2026-12-07,slot2,reel,세계 아웃도어는 지금 호황이다 (KIT 089),industry,broad,A,statement,4,1,,,,12:09
 2026-12-07,slot4,carousel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,15,0,,,,10:00
 2026-12-07,slot4,reel,"이 브랜드, 한국에서 누가 파나 (KIT 088)",guide,broad,A,question,7,0,,,,10:00
@@ -189,6 +189,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-13,slot4,carousel,"설악산 -2도, 장산 13도",weather,broad,A,statement,6,0,,,,12:11
 2026-12-13,slot4,reel,"설악산 -2도, 장산 13도",weather,broad,A,statement,11,0,,,,12:11
 2026-12-14,slot1,carousel,산킷 뉴스 12월 14일 월요일 ⛰️,,broad,E,,5,0,,,,08:01
-2026-12-14,slot1,reel,산킷 뉴스 12월 14일 월요일 ⛰️,,broad,E,,5,0,,,,08:01
-2026-12-14,slot4,carousel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,1,0,,,,10:02
-2026-12-14,slot4,reel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,2,0,,,,10:02
+2026-12-14,slot1,reel,산킷 뉴스 12월 14일 월요일 ⛰️,,broad,E,,6,0,,,,08:01
+2026-12-14,slot2,carousel,상판이 스테인리스인 스키가 있습니다,gear,deep,A,statement,0,0,,,,12:10
+2026-12-14,slot2,reel,상판이 스테인리스인 스키가 있습니다,gear,deep,A,statement,0,0,,,,12:10
+2026-12-14,slot4,carousel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,2,0,,,,10:02
+2026-12-14,slot4,reel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,3,0,,,,10:02
