@@ -1,0 +1,27 @@
+{
+ "mode": "press",
+ "credit": "PHOTO · Atomic ⓒSilvano Zeiter  ·  @SANKITMAG",
+ "scenes": [
+  {
+   "img": "/home/runner/work/sankit-media/sankit-media/assets/press/atomic_volant_zeiter_6843.jpg",
+   "sec": 5.5,
+   "kick": "SANKIT · SANKIT",
+   "lines": [
+    "상판이 스테인리스인",
+    "스키가 있습니다"
+   ]
+  },
+  {
+   "img": "/home/runner/work/sankit-media/sankit-media/assets/press/atomic_volant_bp2_1389.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  },
+  {
+   "img": "/home/runner/work/sankit-media/sankit-media/assets/press/atomic_volant_zeiter_7034.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  }
+ ]
+}
