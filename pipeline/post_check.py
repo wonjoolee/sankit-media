@@ -108,7 +108,7 @@ def check_images(slot_dir):
         W = ('winter', 'snow', '설경', '겨울', '눈', 'seolgyeong', '雪',
              'ski', '스키', 'piste', 'frost', '상고대', '빙')
         idx = {}
-        for src in ('commons', 'press'):
+        for src in ('commons', 'press', 'owner', 'library'):   # 2026-12-15: owner 를 빼먹어 운영자 사진이 오탐됐다
             try:
                 idx.update(json.load(open(os.path.join(ROOT, 'assets', src, 'index.json'),
                                           encoding='utf-8')))
@@ -127,11 +127,14 @@ def check_images(slot_dir):
 
 
 def _press_index():
-    p = os.path.join(ROOT, 'assets', 'press', 'index.json')
-    try:
-        return json.load(open(p, encoding='utf-8'))
-    except Exception:
-        return {}
+    out = {}
+    for src in ('press', 'owner'):
+        p = os.path.join(ROOT, 'assets', src, 'index.json')
+        try:
+            out.update(json.load(open(p, encoding='utf-8')))
+        except Exception:
+            pass
+    return out
 
 
 # 창고에 사진을 가진 브랜드. 기사에 이름이 나오면 그 브랜드 사진을 써야 한다.
