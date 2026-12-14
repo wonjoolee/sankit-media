@@ -95,6 +95,29 @@ def c3_duplicate_env():
         ok('env: 중복 없음')
 
 
+def c3b_workflows_parse():
+    """워크플로 yaml 이 깨지면 그 워크플로는 영영 안 돈다 (2026-12-14).
+
+    들여쓰기를 날린 편집 때문에 fetch-owner-photos.yml 이 파싱되지 않았고,
+    푸시마다 '경로 이름'으로 실패 알림이 갔다. 깨진 워크플로는 실행 자체가 안 된다."""
+    try:
+        import yaml
+    except ImportError:
+        ok('워크플로 yaml 확인 건너뜀 (yaml 없음)')
+        return
+    bad = []
+    for f in sorted(glob.glob('.github/workflows/*.yml')):
+        try:
+            yaml.safe_load(open(f, encoding='utf-8'))
+        except Exception as e:
+            bad.append('%s 가 파싱되지 않는다 — 실행 자체가 안 된다: %s'
+                       % (os.path.basename(f), str(e).split('\n')[0]))
+    for b in bad:
+        BAD.append(b)
+    if not bad:
+        ok('워크플로 yaml 모두 파싱됨')
+
+
 def c4_conflict_markers():
     out = subprocess.run(['grep', '-rln', '-e', '^<<<<<<< ', '-e', '^>>>>>>> ',
                           '--exclude-dir=.git', '.'], capture_output=True, text=True)
@@ -173,7 +196,7 @@ def c8_today_posted():
 
 
 def main():
-    for fn in (c1_referenced_files_exist, c2_dead_code_below_main, c3_duplicate_env,
+    for fn in (c1_referenced_files_exist, c2_dead_code_below_main, c3_duplicate_env, c3b_workflows_parse,
                c4_conflict_markers, c5_broken_json, c6_ledger_current,
                c7_guards_ran_recently, c8_today_posted):
         try:
