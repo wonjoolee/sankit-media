@@ -163,63 +163,65 @@ def write_post(outdir, D):
         rel = os.path.relpath(hit[1], outdir)
         cred = hit[0] if isinstance(hit[0], str) else ''
 
-    tmpl = open(os.path.join(ROOT, 'queue/2026-12-06/slot5/kit.html'), encoding='utf-8').read()
-    head = tmpl[:tmpl.index('<div class="card cover"')]
+    import paper
+    head = paper.HEAD
     no = next_no()
     sub_sat, sub_sun = len(sa['sub']), len(su['sub'])
     wet_sat, wet_sun = len(sa['pop60']), len(su['pop60'])
     where = (' ' + D['where']) if D['where'] else ''
 
+    def day_card(n, label, s_, sub, wet, lede):
+        return f'''<div class="card" id="s{n}">
+  <div class="m sans mast" style="top:70px">SANKIT<i>산킷</i></div>
+  <div class="folio sans" style="top:70px">0{n} / 04</div>
+  <div class="m rule" style="top:118px"></div>
+  <div class="m sans kicker" style="top:176px">{label}</div>
+  <div class="m h2" style="top:218px">아침 영하<br>{sub}곳</div>
+  <div class="m" style="top:430px">
+    <div class="row"><b>강수확률 60% 이상</b><span class="sans">{wet}곳</span></div>
+    <div class="row"><b>눈 예보</b><span class="sans">{len(s_['snow'])}곳</span></div>
+    <div class="row"><b>초속 14m 이상 바람</b><span class="sans">{len(s_['wind'])}곳</span></div>
+    <div class="row" style="border-bottom:none"><b>정상 평균</b><span class="sans">{s_['avg']:+.0f}도</span></div>
+  </div>
+  <div class="m rule" style="top:756px;opacity:.14"></div>
+  <div class="m lede" style="top:812px">{lede}</div>
+  <div class="foot sans"><span>주말 정상 날씨</span><span>기상청 산악예보 {D['base'][4:6]}.{D['base'][6:8]} 발표</span></div>
+</div>
+'''
+
     def tbl(rows):
-        return ''.join('<div class="r"><b>%s</b><span>%+.0f도</span></div>'
+        return ''.join('<div class="row"><b>%s</b><span class="sans">%+.0f도</span></div>'
                        % (r[0], r[2]['tmax']) for r in rows)
 
-    cards = f'''<div class="card cover" id="s1">
-  {'<img class="bg" src="%s"><div class="scrim"></div>' % rel if rel else ''}
-  <div class="wm">SANKIT<i>산킷</i></div>
-  <div class="sub">주말 정상 날씨 · 산악예보 {sa['n']}개 지점</div>
-  <div class="h2l withsub">{sat.month}.{sat.day}~{sun.day} 주말,<br>{best}{where}입니다</div>
-  <div class="lab">KIT {no}</div>
-  {'<div class="cred">PHOTO · %s</div>' % cred if cred else ''}
+    lede_sat = ('비나 눈이 올 만한 곳이 한 군데도 없습니다. 대신 아침 영하가 %d곳입니다.'
+                % sub_sat) if wet_sat == 0 else ('%d곳 중 %d곳에 비나 눈이 예보돼 있습니다.'
+                                                 % (sa['n'], wet_sat))
+    lede_sun = ('비나 눈이 올 만한 곳이 한 군데도 없습니다. 아침 영하는 %d곳입니다.'
+                % sub_sun) if wet_sun == 0 else ('%d곳 중 %d곳에 비나 눈이 예보돼 있습니다.'
+                                                 % (su['n'], wet_sun))
+
+    cards = f'''<div class="card" id="s1">
+  {'<img src="%s" style="position:absolute;left:0;top:0;width:1080px;height:640px;object-fit:cover">' % rel if rel else ''}
+  <div class="m sans mast" style="top:690px">SANKIT<i>산킷</i></div>
+  <div class="m rule" style="top:737px"></div>
+  <div class="m sans kicker" style="top:775px">주말 정상 날씨 · 산악예보 {sa['n']}개 지점</div>
+  <div class="m h" style="top:826px">{sat.month}.{sat.day}~{sun.day} 주말,<br>{best}{where}입니다</div>
+  {'<div class="m cap sans" style="top:1070px">사진 %s</div>' % cred if cred else ''}
+  <div class="foot sans"><span>KIT {no}</span><span>기상청 산악예보</span></div>
 </div>
 
-<div class="card dark" id="s2">
-  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">주말 정상 날씨 · 02/04</div>
-  <div class="kick" style="top:200px">토요일 {sat.month}.{sat.day}</div>
-  <div class="head" style="top:244px;right:56px;font-size:56px">아침 영하<br>{sub_sat}곳</div>
-  <div class="tbl" style="top:450px">
-    <div class="r"><b>강수확률 60% 이상</b><span>{wet_sat}곳</span></div>
-    <div class="r"><b>눈 예보</b><span>{len(sa['snow'])}곳</span></div>
-    <div class="r"><b>초속 14m 이상 바람</b><span>{len(sa['wind'])}곳</span></div>
-    <div class="r"><b>정상 평균</b><span>{sa['avg']:+.0f}도</span></div>
-  </div>
-  <div class="foot"><span class="mono">SANKIT</span><span>기상청 산악예보</span></div>
-</div>
-
-<div class="card dark" id="s3">
-  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">주말 정상 날씨 · 03/04</div>
-  <div class="kick" style="top:200px">일요일 {sun.month}.{sun.day}</div>
-  <div class="head" style="top:244px;right:56px;font-size:56px">아침 영하<br>{sub_sun}곳</div>
-  <div class="tbl" style="top:450px">
-    <div class="r"><b>강수확률 60% 이상</b><span>{wet_sun}곳</span></div>
-    <div class="r"><b>눈 예보</b><span>{len(su['snow'])}곳</span></div>
-    <div class="r"><b>초속 14m 이상 바람</b><span>{len(su['wind'])}곳</span></div>
-    <div class="r"><b>정상 평균</b><span>{su['avg']:+.0f}도</span></div>
-  </div>
-  <div class="foot"><span class="mono">SANKIT</span><span>기상청 산악예보</span></div>
-</div>
-
-<div class="card dark" id="s4">
-  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">주말 정상 날씨 · 04/04</div>
-  <div class="kick" style="top:200px">{best} 기준</div>
-  <div class="head" style="top:244px;right:56px;font-size:54px">가장 추운 곳과<br>가장 따뜻한 곳</div>
-  <div class="tbl" style="top:450px">{tbl(D['cold'])}
-    <div class="r" style="margin-top:20px"></div>{tbl(D['warm'])}
-  </div>
-  <div class="body" style="left:56px;right:56px;top:1120px;font-size:29px">
-    해는 <b>{D['sse'] or '17시대'}</b>에 집니다. 돌아올 시각부터 정하십시오.
-  </div>
-  <div class="foot"><span class="mono">SANKIT</span><span>기상청 산악예보</span></div>
+''' + day_card(2, f'토요일 {sat.month}.{sat.day}', sa, sub_sat, wet_sat, lede_sat) \
+   + day_card(3, f'일요일 {sun.month}.{sun.day}', su, sub_sun, wet_sun, lede_sun) \
+   + f'''<div class="card" id="s4">
+  <div class="m sans mast" style="top:70px">SANKIT<i>산킷</i></div>
+  <div class="folio sans" style="top:70px">04 / 04</div>
+  <div class="m rule" style="top:118px"></div>
+  <div class="m sans kicker" style="top:176px">{best} 기준</div>
+  <div class="m h2" style="top:218px;font-size:60px">가장 추운 곳과<br>가장 따뜻한 곳</div>
+  <div class="m" style="top:420px">{tbl(D['cold'])}<div style="height:34px"></div>{tbl(D['warm'])}</div>
+  <div class="m rule" style="top:1090px;opacity:.14"></div>
+  <div class="m lede" style="top:1140px">해는 {D['sse'] or '17시대'}에 집니다. 돌아올 시각부터 정하십시오.</div>
+  <div class="foot sans"><span>주말 정상 날씨</span><span>기상청 산악예보</span></div>
 </div>
 '''
     open(os.path.join(outdir, 'kit.html'), 'w', encoding='utf-8').write(
