@@ -10,6 +10,7 @@ from PIL import Image
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import re
 import news, news_card, news_reel
 
 WD = ['월','화','수','목','금','토','일']
@@ -39,25 +40,38 @@ def main(outdir, d0):
     _sec = lines.index('## 업계 · 행사') + 1 if '## 업계 · 행사' in lines else len(lines)
     news_seen.record(d0, lines[_sec:], news.SOURCES)
 
-    # 카드 사진
-    shot = os.path.join(outdir, '01.png')
-    subprocess.run(['node', '-e', f'''
+    # 카드 사진 — kit.html 에 있는 카드를 전부 찍는다.
+    # 2026-12-14: 표지(머리기사) 카드를 앞에 넣었는데 여기서 #s1 한 장만 찍고
+    # 있었다. 그대로 뒀으면 뉴스가 제목만 나가고 목록이 통째로 사라졌다.
+    _html = open(os.path.join(outdir, 'kit.html'), encoding='utf-8').read()
+    _ids = re.findall(r'id="(s\d+)"', _html)
+    if not _ids:
+        _ids = ['s1']
+    for _n, _sid in enumerate(_ids, 1):
+        shot = os.path.join(outdir, '%02d.png' % _n)
+        subprocess.run(['node', '-e', f'''
 const {{chromium}}=require('playwright');
 (async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1200,height:1500}}}});
 await p.goto('file://{os.path.abspath(outdir)}/kit.html');await p.waitForTimeout(900);
-await p.locator('#s1').screenshot({{path:'{shot}'}});await b.close();}})()'''], check=True)
-    Image.open(shot).convert('RGB').save(os.path.join(outdir, '01.jpg'), 'JPEG', quality=92)
-    os.remove(shot)
+await p.locator('#{_sid}').screenshot({{path:'{shot}'}});await b.close();}})()'''], check=True)
+        Image.open(shot).convert('RGB').save(
+            os.path.join(outdir, '%02d.jpg' % _n), 'JPEG', quality=92)
+        os.remove(shot)
+    print('뉴스 카드 %d장 찍음: %s' % (len(_ids), ', '.join(_ids)))
 
     # 스토리 — 릴스를 스토리로 올리면 1~2초 만에 넘겨 아무것도 전달되지 않는다.
     # 9:16 전용 카드를 따로 만든다(run_slot은 story.jpg를 릴스보다 먼저 쓴다).
     try:
         news_card.main(outdir, d0, story=True)
+        # 스토리는 9:16 이라 표지 카드 배치를 확인하지 못했다. 전에 쓰던 목록
+        # 카드를 그대로 쓴다 (2026-12-14). 확인한 뒤에 바꾼다.
+        _st_html = open(os.path.join(outdir, 'story.html'), encoding='utf-8').read()
+        _story_sel = '#s2' if 'id="s2"' in _st_html else '#s1'
         subprocess.run(['node', '-e', f'''
 const {{chromium}}=require('playwright');
 (async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1200,height:2050}}}});
 await p.goto('file://{os.path.abspath(outdir)}/story.html');await p.waitForTimeout(700);
-await p.locator('#s1').screenshot({{path:'{outdir}/_st.png'}});await b.close();}})()'''], check=True)
+await p.locator('{_story_sel}').screenshot({{path:'{outdir}/_st.png'}});await b.close();}})()'''], check=True)
         Image.open(os.path.join(outdir, '_st.png')).convert('RGB').save(
             os.path.join(outdir, 'story.jpg'), 'JPEG', quality=92)
         os.remove(os.path.join(outdir, '_st.png'))
