@@ -31,6 +31,17 @@ def pick_bg(d0, outdir, lead=''):
         except Exception as e:
             print('머리기사 사진 찾기 실패:', e)
     bgs = sorted(glob.glob('assets/news_bg/*.jpg'))
+    # 2026-12-16: 12~2월에는 겨울 사진만 쓴다 — 아니면 post_check 60절 계절 검사에 걸려
+    # 뉴스 전체가 보류된다(12-15 bg45a 항공 사진으로 실제 보류). 설명은 assets/news_bg/index.json.
+    if d0.month in (12, 1, 2):
+        try:
+            import json as _j
+            _idx = _j.load(open('assets/news_bg/index.json', encoding='utf-8'))
+            _w = [b for b in bgs if any(w in _idx.get(os.path.basename(b), {}).get('query', '')
+                                        for w in ('겨울', 'snow', '설경', 'ski'))]
+            bgs = _w or bgs
+        except Exception as e:
+            print('news_bg 색인 읽기 실패:', e)
     if not bgs:
         return None
     return os.path.relpath(bgs[d0.toordinal() % len(bgs)], outdir)

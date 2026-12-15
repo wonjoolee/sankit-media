@@ -108,7 +108,7 @@ def check_images(slot_dir):
         W = ('winter', 'snow', '설경', '겨울', '눈', 'seolgyeong', '雪',
              'ski', '스키', 'piste', 'frost', '상고대', '빙')
         idx = {}
-        for src in ('commons', 'press', 'owner', 'library'):   # 2026-12-15: owner 를 빼먹어 운영자 사진이 오탐됐다
+        for src in ('commons', 'press', 'owner', 'library', 'news_bg'):   # 2026-12-15: owner 를 빼먹어 운영자 사진이 오탐됐다 · 12-16: news_bg 추가
             try:
                 idx.update(json.load(open(os.path.join(ROOT, 'assets', src, 'index.json'),
                                           encoding='utf-8')))
