@@ -82,8 +82,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-17,slot5,carousel,낙엽이 다 떨어지기 전에 브롬톤을 타자고요 :) (KIT 055),owner,narrow,news,question,,,,,,22:09
 2026-11-17,slot5,reel,낙엽이 다 떨어지기 전에 브롬톤을 타자고요 :) (KIT 055),owner,narrow,news,question,,,,,,22:09
 2026-11-18,slot1,carousel,"강원 스키장 6곳 오늘 눈, 내일 아침은 -7℃ (KIT 056)",news,broad,E,number,,,,,,07:29
-2026-11-18,slot1,reel,"강원 스키장 6곳 오늘 눈, 내일 아침은 -7℃ (KIT 056)",news,broad,E,number,3,0,,,,07:29
-2026-11-18,slot3,carousel,"유타에 이번 주 1m 눈 예보, 파크시티 금요일 개장 (KIT 057)",news,broad,D,number,19,0,,,,21:00
+2026-11-18,slot1,reel,"강원 스키장 6곳 오늘 눈, 내일 아침은 -7℃ (KIT 056)",news,broad,E,number,,,,,,07:29
+2026-11-18,slot3,carousel,"유타에 이번 주 1m 눈 예보, 파크시티 금요일 개장 (KIT 057)",news,broad,D,number,,,,,,21:00
 2026-11-19,slot1,carousel,"일요일 모나용평 개장, 리프트권 1만 원 (KIT 058)",news,broad,E,number,,,,,,07:29
 2026-11-19,slot2,carousel,"포항 불꽃, 순창 떡볶이, 그리고 산 셋 (이번 주 산킷 #2)",weekly,broad,E,statement,,,,,,12:09
 2026-11-19,slot3,carousel,"아크테릭스, 내년 가을 서울에 4층 매장 연다 (KIT 059)",news,narrow,D,number,17,0,,,,21:00
@@ -192,9 +192,11 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-14,slot1,reel,산킷 뉴스 12월 14일 월요일 ⛰️,,broad,E,,7,0,,,,08:01
 2026-12-14,slot2,carousel,상판이 스테인리스인 스키가 있습니다,gear,deep,A,statement,4,0,,,,12:10
 2026-12-14,slot2,reel,상판이 스테인리스인 스키가 있습니다,gear,deep,A,statement,3,0,,,,12:10
-2026-12-14,slot3,carousel,"내일, 산불통제가 끝납니다",guide,broad,A,number,17,0,,,,21:01
+2026-12-14,slot3,carousel,"내일, 산불통제가 끝납니다",guide,broad,A,number,18,0,,,,21:01
 2026-12-14,slot3,reel,"내일, 산불통제가 끝납니다",guide,broad,A,number,15,0,,,,21:01
 2026-12-14,slot4,carousel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,9,0,,,,10:02
 2026-12-14,slot4,reel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,7,0,,,,10:02
-2026-12-15,slot4,carousel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,1,0,,,,20:18
-2026-12-15,slot4,reel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,0,0,,,,20:18
+2026-12-15,slot2,carousel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,1,0,,,,21:06
+2026-12-15,slot2,reel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,0,0,,,,21:06
+2026-12-15,slot4,carousel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,6,0,,,,20:18
+2026-12-15,slot4,reel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,3,0,,,,20:18
