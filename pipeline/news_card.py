@@ -97,6 +97,24 @@ def lead_line(lines):
     return t, ''
 
 
+SEASON_WORDS = ('눈', '설', '스키', '겨울', '산행', '등산', '한파', '빙', '결빙', '적설',
+                '정상', '산불', '국립공원', '리조트', '슬로프', '아이젠', '동계')
+
+
+def pick_one_line(lines):
+    """산킷 한 줄 — 나열 중에서 오늘 하나를 고르는 것이 편집부의 판단이다(지침서 3절).
+    산킷은 계절의 매거진이므로 계절에 닿는 줄을 먼저 고른다."""
+    body = [l for l in lines if not l.startswith('## ')]
+    sec = lines.index('## 업계 · 행사') + 1 if '## 업계 · 행사' in lines else 0
+    etc = [l for l in lines[sec:] if not l.startswith('## ')]
+    kr = [l for l in etc if l.startswith(('🇰🇷', '🚫'))]
+    s_kr = [l for l in kr if any(w in l for w in SEASON_WORDS)]
+    s_any = [l for l in body if any(w in l for w in SEASON_WORDS)]
+    pick = (s_kr or s_any or kr or etc or body or [''])[0]
+    pick = re.sub(r'^[^가-힣A-Za-z0-9]+', '', pick).strip()
+    return pick
+
+
 def main(outdir, d0, story=False):
     n = json.load(open('data/latest/news_lines.json'))
     lines = n['lines'][:13]
@@ -125,6 +143,7 @@ def main(outdir, d0, story=False):
 
     extra_css = BG_CSS.format(h1=(330 if not story else 500), h2=(430 if not story else 600)).replace('{{','{').replace('}}','}') if bg else ''
     bg_html = f'<img class="bgimg" src="{bg}"><div class="shade"></div>' if bg else ''
+    _one = pick_one_line(lines)
     doc = f'''<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><style>
 *{{box-sizing:border-box;margin:0;padding:0}}
@@ -171,6 +190,15 @@ u{{text-decoration:none;font-weight:900;color:#141615}}
   <div class="list">{''.join(rows)}</div>
   <div class="foot"><span class="mono">SANKIT · NEWS</span><span>기상청 단기예보 {when} 발표 기준 · 출발 전 공식 공지 확인{' · 배경 ⓒ SANKIT' if bg else ''}</span></div>
 </div>
+{'' if story else f"""
+<div class="card" id="s3">
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="kick" style="top:470px">산킷 한 줄</div>
+  <div class="lead" style="top:530px;bottom:auto;font-size:54px;line-height:1.34">오늘 하나만 본다면<br>이 줄입니다.</div>
+  <div class="leadsub" style="bottom:560px;font-size:32px;opacity:1">{_one}</div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>sankitmag</span></div>
+</div>"""}
 </body></html>'''
     name = 'story.html' if story else 'kit.html'
     open(f'{outdir}/{name}', 'w', encoding='utf-8').write(doc)

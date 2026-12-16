@@ -302,6 +302,9 @@ def main():
     tmpl = open('queue/2026-12-06/slot5/kit.html', encoding='utf-8').read()
     head = tmpl[:tmpl.index('<div class="card cover"')]
     rel = '../../../' + photo
+    def _n(x):                      # 지점 이름에서 (정상)·(관리사무소) 를 뗀다
+        return re.sub(r"\(.*?\)", "", x).strip()
+
     cards = f'''<div class="card cover" id="s1">
   <img class="bg" src="{rel}"><div class="scrim"></div>
   <div class="wm">SANKIT<i>산킷</i></div>
@@ -312,7 +315,7 @@ def main():
 </div>
 
 <div class="card dark" id="s2">
-  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 02/04</div>
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 02/05</div>
   <div class="kick" style="top:200px">가장 추운 정상 다섯</div>
   <div class="head" style="top:244px;right:56px;font-size:58px">오늘 춥게<br>걷고 싶다면</div>
   <div class="tbl" style="top:460px">
@@ -322,7 +325,7 @@ def main():
 </div>
 
 <div class="card" id="s3">
-  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 03/04</div>
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 03/05</div>
   <div class="kick" style="top:200px">가장 따뜻한 정상</div>
   <div class="head" style="top:244px;right:56px;font-size:58px">남쪽은<br>아직 가을입니다</div>
   <div class="tbl" style="top:460px">
@@ -335,7 +338,7 @@ def main():
 </div>
 
 <div class="card dark" id="s4">
-  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 04/04</div>
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 04/05</div>
   <div class="kick" style="top:200px">가장 추운 정상 기준</div>
   <div class="head" style="top:244px;right:56px;font-size:58px">체감 {feels:.0f}도,<br>해는 {ss}</div>
   <div class="tbl" style="top:450px">
@@ -346,11 +349,20 @@ def main():
   </div>
   <div class="foot"><span class="mono">SANKIT</span><span>체감온도 기상청 공식</span></div>
 </div>
+
+<div class="card dark" id="s5">
+  <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 05/05</div>
+  <div class="kick" style="top:470px">산킷 한 줄</div>
+  <div class="head" style="top:520px;left:56px;right:56px;font-size:52px;line-height:1.38">
+    {_n(cold[0][0])} 정상이 {cold[0][2]['tmax']:.0f}℃.<br>{(kit_list[0].split(' — ')[0].strip() if kit_list else '헤드랜턴')} 하나는<br>배낭에 넣고 출발하십시오.
+  </div>
+  <div class="call" style="left:56px;right:56px;top:1130px;font-size:26px;line-height:1.55;opacity:.72">
+    계절이 바뀌는 곳을 매일 아침 8시에 한 장으로.
+  </div>
+  <div class="foot"><span class="mono">SANKIT</span><span>sankitmag</span></div>
+</div>
 '''
     open(f'{free}/kit.html', 'w', encoding='utf-8').write(head + cards + '\n</body></html>')
-
-    def _n(x):                      # 지점 이름에서 (정상)·(관리사무소) 를 뗀다
-        return re.sub(r"\(.*?\)", "", x).strip()
 
     cap = (f"{headline.replace('<br>', ' ')}\n"
            f"{', '.join(_n(n) for n, _, _ in cold[:3])} 등 "
@@ -364,8 +376,14 @@ def main():
            f"챙긴다\n" + ''.join(f'· {x}\n' for x in kit_list) + "\n"
            f"출처: 기상청 산악예보(정상부) {dy[4:6]}.{dy[6:]} 발표, 체감온도는 기상청 공식, 일몰은 서울 기준\n"
            f"{cred}\n\n#겨울산행 #산악날씨 #등산")
+    # 산킷 한 줄 — 오늘 숫자에서 나오는 행동 결론 하나 (지침서 5·6절)
+    _kit1 = kit_list[0].split(' — ')[0].strip() if kit_list else '헤드랜턴'
+    one_line = (f"{_n(cold[0][0])} 정상이 {cold[0][2]['tmax']:.0f}℃입니다. "
+                f"{_kit1} 하나는 배낭에 넣고 출발하십시오")
+
     json.dump({"type": "weather", "role": "broad", "format": "A", "hook": "statement",
                "series": "오늘의 산", "region": "국내", "caption": cap, "tags": [], "card_tags": {},
+               "one_line": one_line,
                "보낼 사람": "주말에 어느 산으로 갈지 정하는 중인 사람에게 — 어디가 추운지 한눈에 보라고",
                "note": ("ensure_photo_post.py 가 자동으로 만들었다. 그날 사진 있는 글이 "
                         "정규 슬롯이다(2026-12-07 운영자 결정, 하루 3건 구성). "

@@ -402,6 +402,17 @@ def main():
         return
     post = json.load(open(os.path.join(d, "post.json"), encoding="utf-8"))
     post["caption"] = trim_tags(post["caption"])
+    # 지침서 6절 캡션 구조를 올리기 직전에 맞춘다 — 만드는 쪽이 빠뜨려도 여기서 들어간다.
+    # (2026-12-16: 최근 10건 중 「산킷 한 줄」 0건, 팔로우 유도 0건이었다)
+    try:
+        import caption as _cap
+        post["caption"] = _cap.finalize(
+            post["caption"],
+            one_line=post.get("one_line"),
+            weekday=datetime.datetime.now(KST).weekday(),
+        )
+    except Exception as _e:
+        print("::warning::캡션 구조 정리 실패:", _e)
     if post.get("reel_caption"):
         post["reel_caption"] = trim_tags(post["reel_caption"])
     if DRY:

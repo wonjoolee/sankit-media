@@ -99,6 +99,7 @@ await p.locator('{_story_sel}').screenshot({{path:'{outdir}/_st.png'}});await b.
            "날씨 숫자는 기상청 단기예보를 그대로 옮긴 것입니다. "
            "산에 가시기 전 공식 공지를 한 번 더 확인하세요.\n\n"
            "매일 아침 이 한 장으로 정리해 드립니다. 저장해 두시면 출발 전에 꺼내 보기 좋습니다.\n\n"
+           f"출처: 기상청 단기예보와 각 기관·업체 공식 발표, {d0.month}월 {d0.day}일 기준\n\n"
            + tags)
 
     # 쓰레드는 목록이 아니라 한 가지를 먼저 세운다.
@@ -109,7 +110,18 @@ await p.locator('{_story_sel}').screenshot({{path:'{outdir}/_st.png'}});await b.
     while th_len(th) > 490 and th.count('\n\n') > 3:
         th = th.rsplit('\n\n', 2)[0] + "\n\n오늘 어디 가십니까?"
 
-    json.dump({"caption": cap, "tags": [], "role": "broad", "format": "E"},
+    # 산킷 한 줄 — 나열 중에서 오늘 하나를 고르는 것이 편집부의 판단이다(지침서 3절).
+    # 산킷은 계절의 매거진이다(지침서 1절) — 계절에 닿는 줄을 먼저 고른다.
+    _SEASON = ('눈', '설', '스키', '겨울', '산행', '등산', '한파', '빙', '결빙', '적설',
+               '정상', '산불', '국립공원', '리조트', '슬로프', '아이젠', '동계')
+    _kr = [l for l in etc if l.startswith(('🇰🇷', '🚫'))]
+    _season_kr = [l for l in _kr if any(w in l for w in _SEASON)]
+    _season_any = [l for l in (etc + wx) if any(w in l for w in _SEASON)]
+    _pick = (_season_kr or _season_any or _kr or etc or wx or [''])[0]
+    _pick = re.sub(r'^[^가-힣A-Za-z0-9]+', '', _pick).split(' — ')[0].strip()
+    one_line = f"오늘 하나만 본다면 이 줄입니다. {_pick}" if _pick else None
+
+    json.dump({"caption": cap, "tags": [], "role": "broad", "format": "E", "one_line": one_line},
               open(os.path.join(outdir, 'post.json'), 'w'), ensure_ascii=False, indent=1)
     json.dump({"text": th, "image": "01.jpg"},
               open(os.path.join(outdir, 'threads.json'), 'w'), ensure_ascii=False, indent=1)

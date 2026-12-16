@@ -171,6 +171,29 @@ def check_brand(slot_dir, used):
     return out
 
 
+def check_doctrine(slot_dir):
+    """지침서 10절 체크리스트 중 글만 보고 확인할 수 있는 것 — 걸리면 올리지 않는다.
+
+    run_slot 이 올리기 직전에 caption.finalize() 로 팔로우 유도·다음 코너 예고·
+    해시태그 개수는 맞춰 준다. 그래서 여기서는 기계가 대신 써 줄 수 없는 두 가지만 본다:
+    한 줄 판단과 출처. (2026-12-16 측정: 최근 10건 중 한 줄 판단 0건)
+    """
+    pj = os.path.join(slot_dir, 'post.json')
+    if not os.path.exists(pj):
+        return []
+    try:
+        post = json.load(open(pj, encoding='utf-8'))
+    except Exception as e:
+        return ['post.json 을 읽지 못했다: %s' % e]
+    cap = post.get('caption') or ''
+    bad = []
+    if not (post.get('one_line') or re.search(r'산킷 한 줄', cap)):
+        bad.append('한 줄 판단이 없다 — post.json 에 one_line 을 넣거나 캡션에 「산킷 한 줄」을 적는다 (지침서 3·10절)')
+    if not re.search(r'출처\s*[:：]', cap):
+        bad.append('출처가 없다 — 어디서 가져온 숫자·소식인지와 발표 날짜를 적는다 (지침서 4절)')
+    return bad
+
+
 if __name__ == '__main__':
     blocking, loud = [], False
     for d in (sys.argv[1:] or ['.']):
@@ -187,7 +210,17 @@ if __name__ == '__main__':
             print(f'::error::[{name}] {x}')
             blocking.append(name)
 
-        # ② 캡션·제목 — 알리기만. 1~2개는 예측력이 없어 조용히 넘어간다.
+        # ② 지침서 체크리스트 — 걸리면 올리지 않는다.
+        try:
+            dp = check_doctrine(d)
+        except Exception as e:
+            dp = ['지침서 점검기가 터졌다 (%s: %s) — 눈으로 확인하기 전에는 올리지 않는다'
+                  % (type(e).__name__, e)]
+        for x in dp:
+            print(f'::error::[{name}] {x}')
+            blocking.append(name)
+
+        # ③ 캡션·제목 — 알리기만. 1~2개는 예측력이 없어 조용히 넘어간다.
         try:
             w = check(d)
         except Exception as e:
@@ -202,7 +235,7 @@ if __name__ == '__main__':
             print('  → 다시 쓰는 편이 낫다')
 
     if blocking:
-        print('::error::사진 점검에서 막혔다: ' + ', '.join(sorted(set(blocking))))
+        print('::error::발행 전 점검에서 막혔다: ' + ', '.join(sorted(set(blocking))))
         sys.exit(1)
     if not loud:
         print('점검 통과')
