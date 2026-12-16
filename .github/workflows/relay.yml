@@ -48,9 +48,10 @@ jobs:
               raise SystemExit(f"알 수 없는 슬롯: {slot}")
           now = datetime.now(KST)
           target = now.replace(hour=at[slot][0], minute=at[slot][1], second=30, microsecond=0)
-          if now > target + timedelta(hours=3):
-              # 이 슬롯 시각이 한참 지났다 — 오늘 남은 다음 슬롯으로 넘어간다
-              print(f"slot {slot} 시각이 지남 ({now:%H:%M})")
+          GRACE = timedelta(minutes=75)   # 늦어도 75분 안에만 따라잡는다 (2026-12-16: 21시 자리를 23시에 올릴 뻔했다)
+          if now > target + GRACE or now.hour >= 22:
+              # 이 슬롯 시각이 지났다 — 늦게 올리느니 올리지 않고 다음 슬롯으로 넘어간다
+              print(f"slot {slot} 시각이 지남 ({now:%H:%M}) — 늦은 발행은 하지 않는다")
               if slot in nxt:
                   subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/actions/workflows/relay.yml/dispatches",
                                   "-f", "ref=main", "-f", f"inputs[slot]={nxt[slot]}"], check=True)
