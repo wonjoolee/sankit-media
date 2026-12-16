@@ -183,16 +183,20 @@ jobs:
           python -c "import PIL" 2>/dev/null || pip install -q pillow
           D=$(TZ=Asia/Seoul date +%F)
           BLOCKED=0
+          N=0
+          echo "발행 전 점검 시작 $D"
           for s in queue/$D/slot*; do
             [ -d "$s" ] || continue
             [ -f "$s/posted.json" ] && continue
             [ -f "$s/post.json" ] || continue
+            N=$((N+1))
             if ! python3 pipeline/post_check.py "$s"; then
               BLOCKED=1
               echo "::error::$(basename $s) 을(를) 올리지 않는다 — 위 사유를 고치고 다시 돌려라"
               mv "$s/post.json" "$s/post.blocked.json"   # 발행기가 못 보게 치운다
             fi
           done
+          echo "발행 전 점검 끝 — 본 슬롯 $N개, 막힌 것 $BLOCKED"
           if [ "$BLOCKED" = 1 ]; then
             git config user.name  "sankit-bot"
             git config user.email "sankitmag@gmail.com"

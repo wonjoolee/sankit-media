@@ -174,7 +174,8 @@ def c7_guards_ran_recently():
                                  capture_output=True, text=True, timeout=180).stdout
         except Exception:
             continue
-        if '점검 통과' in log or '사진 점검에서 막혔다' in log:
+        if ('발행 전 점검 끝' in log or '점검 통과' in log
+                or '발행 전 점검에서 막혔다' in log or '사진 점검에서 막혔다' in log):
             seen += 1
     if seen:
         ok('사진 게이트가 최근 발행 %d/%d회에서 돌았다' % (seen, min(3, len(ids))))
