@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # relay.yml 을 부르기 위해 (2026-12-16)
 
 concurrency:
   group: sankit-publish
@@ -64,3 +65,9 @@ jobs:
         run: |
           git add queue || true
           git diff --cached --quiet || (git commit -m "alert posted $(TZ=Asia/Seoul date +%F-%H%M)" && git pull --rebase -q && git push)
+
+      - name: 정시 게시 릴레이 시작 (08:00 → 10:00 → 12:10 → 18:00 → 21:00)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/relay.yml/dispatches -f ref=main -f 'inputs[slot]=1' || true

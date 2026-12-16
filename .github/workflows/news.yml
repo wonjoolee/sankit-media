@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write   # 다른 워크플로와 같다. 없으면 커밋 push가 403으로 막힌다(11/27 05:3x 실패)
+  actions: write   # relay.yml 을 부르기 위해 (2026-12-16)
 
 concurrency:
   group: sankit-news
@@ -70,3 +71,9 @@ jobs:
         if: steps.g.outputs.go == '1' && github.event.inputs.selftest != '1'
         run: |
           bash pipeline/gitpush.sh "news ${{ steps.g.outputs.d }}" data queue research/news_used.csv
+
+      - name: 정시 게시 릴레이 시작 (08:00 → 10:00 → 12:10 → 18:00 → 21:00)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/relay.yml/dispatches -f ref=main -f 'inputs[slot]=1' || true
