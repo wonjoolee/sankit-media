@@ -48,6 +48,10 @@ def lic_ok(raw):
 OK_LIC = BAD = None             # 옛 이름을 쓰는 곳이 있으면 즉시 터지게 둔다
 
 QUERIES = [
+    # 2026-12-18: 겨울 철새 길(두루누비) 기사 — 창고에 두루미·철원 사진이 0장이었다
+    'Cheorwon crane', 'red-crowned crane Korea', 'white-naped crane Korea',
+    'Cheorwon winter', 'Hantan River Cheorwon', 'Songjiho Goseong', 'Gimpo Aegibong',
+    'Gangjin bay', 'Haenam Gocheonam',
     # 국내 산·스키장
     '설악산', '북한산', '지리산', '한라산', '덕유산', '오대산', '태백산', '소백산',
     '용평리조트', '하이원', '알펜시아', '곤지암리조트', '무주덕유산리조트',
