@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-18T01:18:51.704655+09:00",
+ "fetched_at": "2026-12-18T06:44:37.349659+09:00",
  "data": {
-  "base": "202612172300",
+  "base": "202612180500",
   "note": "기상청 산악예보(정상부). wsd m/s, pop %, sky 1맑음 3구름많음 4흐림",
   "mountains": [
    {
@@ -15,27 +15,29 @@
       "sky_max": 4.0,
       "sre": "07:37",
       "sse": "17:37",
-      "tmin": -11.0,
+      "tmin": -10.0,
       "tmax": -6.0,
-      "wsd_max": 8.7
+      "wsd_max": 8.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:37",
       "sse": "17:37",
-      "tmin": -13.0,
+      "tmin": -12.0,
       "tmax": -7.0,
-      "wsd_max": 5.2
+      "wsd_max": 5.1
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:38",
       "sse": "17:38",
       "tmin": -11.0,
-      "tmax": -5.0,
-      "wsd_max": 4.0
+      "tmax": -6.0,
+      "wsd_max": 3.5
      },
      "20261221": {
       "pop_max": 60.0,
@@ -43,7 +45,7 @@
       "sre": "07:39",
       "sse": "17:39",
       "tmin": -9.0,
-      "tmax": -5.0,
+      "tmax": -6.0,
       "wsd_max": 2.0
      },
      "20261222": {
@@ -52,10 +54,6 @@
       "tmin": -9.0,
       "tmax": -9.0,
       "wsd_max": 2.0
-     },
-     "20261217": {
-      "sre": "07:36",
-      "sse": "17:36"
      }
     }
    },
@@ -72,34 +70,36 @@
       "sse": "17:36",
       "tmin": -9.0,
       "tmax": -4.0,
-      "wsd_max": 6.7
+      "wsd_max": 6.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:36",
       "sse": "17:36",
-      "tmin": -12.0,
-      "tmax": -5.0,
-      "wsd_max": 2.8
+      "tmin": -13.0,
+      "tmax": -4.0,
+      "wsd_max": 2.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:37",
       "sse": "17:37",
-      "tmin": -8.0,
+      "tmin": -9.0,
       "tmax": -4.0,
-      "wsd_max": 3.6
+      "wsd_max": 2.8
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "sre": "07:37",
       "sse": "17:37",
-      "tmin": -8.0,
+      "tmin": -7.0,
       "tmax": -4.0,
-      "wsd_max": 1.5
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 10.0,
@@ -107,10 +107,6 @@
       "tmin": -7.0,
       "tmax": -7.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:35",
-      "sse": "17:35"
      }
     }
    },
@@ -124,35 +120,37 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -8.0,
-      "tmax": -3.0,
-      "wsd_max": 6.5
+      "tmax": -2.0,
+      "wsd_max": 7.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -12.0,
       "tmax": -3.0,
-      "wsd_max": 2.4
+      "wsd_max": 1.9
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -7.0,
       "tmax": -2.0,
-      "wsd_max": 3.7
+      "wsd_max": 2.9
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": -2.0,
-      "wsd_max": 1.4
+      "tmin": -6.0,
+      "tmax": -3.0,
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 10.0,
       "sky_max": 1.0,
-      "tmin": -5.0,
-      "tmax": -5.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
       "wsd_max": 1.0
      }
     }
@@ -168,9 +166,9 @@
       "sky_max": 4.0,
       "sre": "07:36",
       "sse": "17:36",
-      "tmin": -6.0,
+      "tmin": -5.0,
       "tmax": 0.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.6
      },
      "20261219": {
       "pop_max": 30.0,
@@ -178,17 +176,17 @@
       "sre": "07:37",
       "sse": "17:37",
       "tmin": -8.0,
-      "tmax": -2.0,
-      "wsd_max": 2.2
+      "tmax": -1.0,
+      "wsd_max": 2.6
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:38",
       "sse": "17:38",
-      "tmin": -5.0,
-      "tmax": 2.0,
-      "wsd_max": 2.8
+      "tmin": -6.0,
+      "tmax": 3.0,
+      "wsd_max": 2.1
      },
      "20261221": {
       "pop_max": 30.0,
@@ -202,13 +200,9 @@
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -4.0,
-      "tmax": -4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:36",
-      "sse": "17:36"
      }
     }
    },
@@ -221,28 +215,28 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -3.0,
       "tmax": 2.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -6.0,
       "tmax": 1.0,
-      "wsd_max": 2.3
+      "wsd_max": 2.6
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 3.0,
-      "wsd_max": 2.9
+      "tmin": -4.0,
+      "tmax": 4.0,
+      "wsd_max": 2.2
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -4.0,
       "tmax": 2.0,
       "wsd_max": 1.0
      },
@@ -264,30 +258,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
+      "tmin": -8.0,
       "tmax": -3.0,
-      "wsd_max": 6.5
+      "wsd_max": 6.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
-      "tmax": -4.0,
-      "wsd_max": 2.7
+      "tmin": -11.0,
+      "tmax": -3.0,
+      "wsd_max": 2.6
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "sno": "1.0cm 미만",
+      "tmin": -8.0,
       "tmax": -3.0,
-      "wsd_max": 5.2
+      "wsd_max": 4.6
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -8.0,
       "tmax": -4.0,
-      "wsd_max": 2.7
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 10.0,
@@ -307,30 +303,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
+      "tmin": -8.0,
       "tmax": -2.0,
-      "wsd_max": 4.1
+      "wsd_max": 3.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -12.0,
-      "tmax": -3.0,
-      "wsd_max": 1.8
+      "tmax": -2.0,
+      "wsd_max": 1.6
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
-      "tmax": -1.0,
-      "wsd_max": 3.9
+      "sno": "1.0cm 미만",
+      "tmin": -9.0,
+      "tmax": 0.0,
+      "wsd_max": 3.6
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": -1.0,
-      "wsd_max": 1.3
+      "tmin": -6.0,
+      "tmax": -2.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -350,36 +348,36 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
-      "tmax": -3.0,
-      "wsd_max": 4.5
+      "tmin": -9.0,
+      "tmax": -4.0,
+      "wsd_max": 4.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -12.0,
       "tmax": -5.0,
-      "wsd_max": 3.1
+      "wsd_max": 3.6
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
+      "tmin": -10.0,
       "tmax": -1.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.3
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
       "tmin": -9.0,
       "tmax": -3.0,
-      "wsd_max": 1.6
+      "wsd_max": 1.5
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
       "wsd_max": 1.0
      }
     }
@@ -393,23 +391,23 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -4.0,
       "tmax": 2.0,
-      "wsd_max": 3.3
+      "wsd_max": 2.7
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -7.0,
       "tmax": 1.0,
-      "wsd_max": 2.1
+      "wsd_max": 2.7
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": 4.0,
-      "wsd_max": 2.9
+      "tmin": -6.0,
+      "tmax": 5.0,
+      "wsd_max": 2.8
      },
      "20261221": {
       "pop_max": 20.0,
@@ -421,8 +419,8 @@
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -4.0,
-      "tmax": -4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -436,29 +434,29 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 3.4
+      "wsd_max": 3.1
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -6.0,
       "tmax": 2.0,
-      "wsd_max": 2.4
+      "wsd_max": 3.0
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 5.0,
-      "wsd_max": 2.8
+      "wsd_max": 2.5
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
       "tmin": -5.0,
-      "tmax": 3.0,
+      "tmax": 2.0,
       "wsd_max": 1.0
      },
      "20261222": {
@@ -479,36 +477,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -11.0,
+      "tmin": -9.0,
       "tmax": -5.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -14.0,
-      "tmax": -5.0,
-      "wsd_max": 2.0
+      "tmax": -4.0,
+      "wsd_max": 1.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
-      "tmax": -4.0,
-      "wsd_max": 4.1
+      "sno": "1.0cm 미만",
+      "tmin": -9.0,
+      "tmax": -3.0,
+      "wsd_max": 4.2
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -11.0,
-      "tmax": -5.0,
-      "wsd_max": 1.8
+      "tmin": -9.0,
+      "tmax": -4.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -11.0,
-      "tmax": -11.0,
+      "tmin": -10.0,
+      "tmax": -10.0,
       "wsd_max": 1.0
      }
     }
@@ -522,9 +522,9 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
+      "tmin": -7.0,
       "tmax": -3.0,
-      "wsd_max": 4.4
+      "wsd_max": 4.2
      },
      "20261219": {
       "pop_max": 30.0,
@@ -534,18 +534,20 @@
       "wsd_max": 2.2
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": -2.0,
-      "wsd_max": 4.2
+      "sno": "1.0cm 미만",
+      "tmin": -8.0,
+      "tmax": -1.0,
+      "wsd_max": 4.1
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
+      "tmin": -7.0,
       "tmax": -3.0,
-      "wsd_max": 1.7
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -565,30 +567,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -3.0,
       "tmax": 2.0,
-      "wsd_max": 7.6
+      "wsd_max": 6.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "tmin": -8.0,
       "tmax": 1.0,
-      "wsd_max": 3.3
+      "wsd_max": 2.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "sno": "1.0cm 미만",
+      "tmin": -4.0,
       "tmax": 0.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.0
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 1.0,
-      "wsd_max": 1.9
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -608,30 +612,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": -1.0,
-      "wsd_max": 8.8
+      "tmin": -6.0,
+      "tmax": 0.0,
+      "wsd_max": 7.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
+      "tmin": -11.0,
       "tmax": -1.0,
-      "wsd_max": 4.0
+      "wsd_max": 4.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "sno": "1.0cm 미만",
+      "tmin": -7.0,
       "tmax": -2.0,
-      "wsd_max": 5.0
+      "wsd_max": 4.3
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
+      "tmin": -7.0,
       "tmax": -1.0,
-      "wsd_max": 2.6
+      "wsd_max": 1.8
      },
      "20261222": {
       "pop_max": 0.0,
@@ -651,36 +657,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": 0.0,
+      "tmin": -6.0,
+      "tmax": -1.0,
       "wsd_max": 5.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -10.0,
-      "tmax": -2.0,
-      "wsd_max": 3.1
+      "tmax": -1.0,
+      "wsd_max": 3.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "sno": "1.0cm 미만",
+      "tmin": -7.0,
       "tmax": 0.0,
-      "wsd_max": 4.8
+      "wsd_max": 4.7
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -6.0,
       "tmax": 0.0,
-      "wsd_max": 2.5
+      "wsd_max": 1.6
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -5.0,
-      "tmax": -5.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
       "wsd_max": 1.0
      }
     }
@@ -694,30 +702,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -12.0,
+      "tmin": -11.0,
       "tmax": -7.0,
-      "wsd_max": 7.1
+      "wsd_max": 7.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -14.0,
+      "tmin": -13.0,
       "tmax": -7.0,
-      "wsd_max": 3.4
+      "wsd_max": 3.0
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -11.0,
+      "sno": "1.0cm 미만",
+      "tmin": -13.0,
       "tmax": -6.0,
-      "wsd_max": 3.2
+      "wsd_max": 2.8
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
+      "tmin": -10.0,
       "tmax": -6.0,
-      "wsd_max": 1.4
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -746,27 +756,27 @@
       "sky_max": 4.0,
       "tmin": -7.0,
       "tmax": 0.0,
-      "wsd_max": 2.0
+      "wsd_max": 2.7
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -6.0,
       "tmax": 3.0,
-      "wsd_max": 3.1
+      "wsd_max": 2.9
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -6.0,
       "tmax": 1.0,
-      "wsd_max": 1.1
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -5.0,
-      "tmax": -5.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
       "wsd_max": 1.0
      }
     }
@@ -780,28 +790,28 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -5.0,
       "tmax": -1.0,
-      "wsd_max": 4.2
+      "wsd_max": 4.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
+      "tmin": -8.0,
       "tmax": -2.0,
-      "wsd_max": 2.5
+      "wsd_max": 2.8
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": 1.0,
-      "wsd_max": 3.0
+      "tmin": -6.0,
+      "tmax": 2.0,
+      "wsd_max": 2.3
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -6.0,
       "tmax": -1.0,
       "wsd_max": 1.0
      },
@@ -823,36 +833,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
-      "tmax": -3.0,
-      "wsd_max": 4.8
+      "tmin": -8.0,
+      "tmax": -2.0,
+      "wsd_max": 5.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -12.0,
+      "tmin": -13.0,
       "tmax": -3.0,
-      "wsd_max": 2.2
+      "wsd_max": 2.3
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "sno": "1.0cm 미만",
+      "tmin": -7.0,
       "tmax": -1.0,
-      "wsd_max": 4.1
+      "wsd_max": 3.8
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
+      "tmin": -6.0,
       "tmax": -2.0,
-      "wsd_max": 1.6
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -6.0,
-      "tmax": -6.0,
+      "tmin": -8.0,
+      "tmax": -8.0,
       "wsd_max": 1.0
      }
     }
@@ -866,36 +878,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
-      "tmax": -2.0,
-      "wsd_max": 4.5
+      "tmin": -6.0,
+      "tmax": -1.0,
+      "wsd_max": 3.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
-      "tmax": -2.0,
-      "wsd_max": 2.1
+      "tmin": -9.0,
+      "tmax": -1.0,
+      "wsd_max": 2.3
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
-      "tmax": 0.0,
+      "sno": "1.0cm 미만",
+      "tmin": -7.0,
+      "tmax": 1.0,
       "wsd_max": 3.8
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
-      "tmax": -2.0,
-      "wsd_max": 1.4
+      "tmin": -5.0,
+      "tmax": -1.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
       "wsd_max": 1.0
      }
     }
@@ -909,36 +923,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
+      "tmin": -9.0,
       "tmax": -3.0,
-      "wsd_max": 4.3
+      "wsd_max": 3.7
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -12.0,
-      "tmax": -3.0,
+      "tmin": -13.0,
+      "tmax": -2.0,
       "wsd_max": 1.9
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
+      "sno": "1.0cm 미만",
+      "tmin": -10.0,
       "tmax": -1.0,
-      "wsd_max": 3.4
+      "wsd_max": 3.1
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
+      "tmin": -9.0,
       "tmax": -1.0,
-      "wsd_max": 1.3
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -8.0,
-      "tmax": -8.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
       "wsd_max": 1.0
      }
     }
@@ -952,23 +968,23 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "tmin": -5.0,
       "tmax": 0.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -8.0,
       "tmax": -1.0,
-      "wsd_max": 2.5
+      "wsd_max": 2.9
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -5.0,
-      "tmax": 2.0,
-      "wsd_max": 3.5
+      "tmax": 3.0,
+      "wsd_max": 2.8
      },
      "20261221": {
       "pop_max": 30.0,
@@ -995,36 +1011,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
+      "tmin": -8.0,
       "tmax": -3.0,
-      "wsd_max": 5.1
+      "wsd_max": 4.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -11.0,
-      "tmax": -4.0,
+      "tmax": -3.0,
       "wsd_max": 2.2
      },
      "20261220": {
+      "pcp": "1.9mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
-      "tmax": -2.0,
-      "wsd_max": 4.2
+      "sno": "1.0cm 미만",
+      "tmin": -9.0,
+      "tmax": -1.0,
+      "wsd_max": 4.0
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -7.0,
       "tmax": -3.0,
-      "wsd_max": 1.7
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -8.0,
-      "tmax": -8.0,
+      "tmin": -7.0,
+      "tmax": -7.0,
       "wsd_max": 1.0
      }
     }
@@ -1040,28 +1058,30 @@
       "sky_max": 4.0,
       "tmin": -8.0,
       "tmax": -3.0,
-      "wsd_max": 7.5
+      "wsd_max": 7.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -12.0,
-      "tmax": -4.0,
-      "wsd_max": 3.4
+      "tmin": -13.0,
+      "tmax": -3.0,
+      "wsd_max": 2.9
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -9.0,
       "tmax": -4.0,
-      "wsd_max": 3.4
+      "wsd_max": 2.4
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
-      "tmax": -4.0,
-      "wsd_max": 1.7
+      "tmin": -8.0,
+      "tmax": -3.0,
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -1081,36 +1101,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
+      "tmin": -8.0,
       "tmax": -3.0,
-      "wsd_max": 6.8
+      "wsd_max": 6.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
+      "tmin": -12.0,
       "tmax": -3.0,
-      "wsd_max": 2.8
+      "wsd_max": 2.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "sno": "1.0cm 미만",
+      "tmin": -9.0,
       "tmax": -2.0,
-      "wsd_max": 5.3
+      "wsd_max": 4.8
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -8.0,
       "tmax": -3.0,
-      "wsd_max": 2.8
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 10.0,
       "sky_max": 1.0,
-      "tmin": -8.0,
-      "tmax": -8.0,
+      "tmin": -9.0,
+      "tmax": -9.0,
       "wsd_max": 1.0
      }
     }
@@ -1126,18 +1148,20 @@
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": -1.0,
-      "wsd_max": 4.4
+      "wsd_max": 4.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -8.0,
       "tmax": -1.0,
-      "wsd_max": 2.2
+      "wsd_max": 2.4
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -5.0,
       "tmax": 0.0,
       "wsd_max": 4.2
@@ -1145,9 +1169,9 @@
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "tmin": -5.0,
       "tmax": -1.0,
-      "wsd_max": 1.4
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -1167,36 +1191,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -6.0,
       "tmax": -1.0,
-      "wsd_max": 7.1
+      "wsd_max": 6.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
-      "tmax": -2.0,
-      "wsd_max": 2.4
+      "tmin": -10.0,
+      "tmax": -1.0,
+      "wsd_max": 2.2
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "sno": "1.0cm 미만",
+      "tmin": -8.0,
       "tmax": -2.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.2
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
+      "tmin": -8.0,
       "tmax": -2.0,
-      "wsd_max": 1.8
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -8.0,
+      "tmax": -8.0,
       "wsd_max": 1.0
      }
     }
@@ -1210,36 +1236,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -6.0,
       "tmax": -2.0,
-      "wsd_max": 5.0
+      "wsd_max": 4.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -9.0,
       "tmax": -3.0,
-      "wsd_max": 2.7
+      "wsd_max": 3.0
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "sno": "1.0cm 미만",
+      "tmin": -7.0,
       "tmax": 0.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.4
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -6.0,
       "tmax": -2.0,
-      "wsd_max": 1.2
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
       "wsd_max": 1.0
      }
     }
@@ -1253,7 +1281,7 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -12.0,
+      "tmin": -10.0,
       "tmax": -4.0,
       "wsd_max": 4.6
      },
@@ -1265,24 +1293,26 @@
       "wsd_max": 2.0
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -8.0,
       "tmax": -2.0,
-      "wsd_max": 4.1
+      "wsd_max": 3.7
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
-      "tmax": -3.0,
-      "wsd_max": 1.2
+      "tmin": -7.0,
+      "tmax": -4.0,
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -8.0,
+      "tmax": -8.0,
       "wsd_max": 1.0
      }
     }
@@ -1296,30 +1326,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -3.0,
       "tmax": 2.0,
-      "wsd_max": 4.4
+      "wsd_max": 3.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": 1.0,
-      "wsd_max": 2.5
+      "tmin": -6.0,
+      "tmax": 2.0,
+      "wsd_max": 2.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 3.0,
-      "wsd_max": 3.8
+      "sno": "1.0cm 미만",
+      "tmin": -4.0,
+      "tmax": 4.0,
+      "wsd_max": 3.6
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -3.0,
       "tmax": 2.0,
-      "wsd_max": 1.4
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -1339,30 +1371,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
-      "tmax": 0.0,
-      "wsd_max": 4.2
+      "tmin": -4.0,
+      "tmax": 1.0,
+      "wsd_max": 3.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -7.0,
       "tmax": 0.0,
-      "wsd_max": 2.2
+      "wsd_max": 2.4
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 3.9
+      "sno": "1.0cm 미만",
+      "tmin": -5.0,
+      "tmax": 2.0,
+      "wsd_max": 3.7
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -4.0,
       "tmax": 1.0,
-      "wsd_max": 1.5
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -1382,36 +1416,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
-      "tmax": -1.0,
-      "wsd_max": 4.1
+      "tmin": -5.0,
+      "tmax": 0.0,
+      "wsd_max": 3.7
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -8.0,
-      "tmax": -1.0,
-      "wsd_max": 1.8
+      "tmax": 0.0,
+      "wsd_max": 1.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": 0.0,
-      "wsd_max": 4.1
+      "sno": "1.0cm 미만",
+      "tmin": -6.0,
+      "tmax": 1.0,
+      "wsd_max": 4.0
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "tmin": -4.0,
       "tmax": -1.0,
-      "wsd_max": 1.8
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -1425,9 +1461,9 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 4.0
+      "wsd_max": 3.4
      },
      "20261219": {
       "pop_max": 30.0,
@@ -1437,18 +1473,20 @@
       "wsd_max": 2.2
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
-      "tmax": 4.0,
-      "wsd_max": 3.7
+      "sno": "1.0cm 미만",
+      "tmin": -3.0,
+      "tmax": 5.0,
+      "wsd_max": 3.6
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 1.1
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -1468,36 +1506,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
-      "tmax": -4.0,
-      "wsd_max": 7.1
+      "tmin": -8.0,
+      "tmax": -3.0,
+      "wsd_max": 6.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -11.0,
+      "tmin": -12.0,
       "tmax": -4.0,
       "wsd_max": 2.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
+      "sno": "1.0cm 미만",
+      "tmin": -9.0,
       "tmax": -3.0,
-      "wsd_max": 5.1
+      "wsd_max": 4.6
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -8.0,
-      "tmax": -4.0,
-      "wsd_max": 2.3
+      "tmax": -3.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -8.0,
-      "tmax": -8.0,
+      "tmin": -9.0,
+      "tmax": -9.0,
       "wsd_max": 1.0
      }
     }
@@ -1511,36 +1551,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": 0.0,
-      "wsd_max": 6.8
+      "tmin": -6.0,
+      "tmax": 1.0,
+      "wsd_max": 6.7
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -9.0,
       "tmax": 0.0,
-      "wsd_max": 2.3
+      "wsd_max": 2.6
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": 0.0,
-      "wsd_max": 4.0
+      "sno": "1.0cm 미만",
+      "tmin": -6.0,
+      "tmax": -1.0,
+      "wsd_max": 3.7
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 0.0,
-      "wsd_max": 1.6
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -5.0,
-      "tmax": -5.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
       "wsd_max": 1.0
      }
     }
@@ -1554,30 +1596,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -4.0,
       "tmax": 1.0,
-      "wsd_max": 8.1
+      "wsd_max": 7.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -8.0,
       "tmax": 0.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "sno": "1.0cm 미만",
+      "tmin": -5.0,
       "tmax": -1.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.0
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 0.0,
-      "wsd_max": 1.9
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -1600,26 +1644,26 @@
       "sre": "07:42",
       "sse": "17:42",
       "tmin": -4.0,
-      "tmax": 2.0,
-      "wsd_max": 3.6
+      "tmax": 1.0,
+      "wsd_max": 3.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:42",
       "sse": "17:42",
-      "tmin": -6.0,
+      "tmin": -7.0,
       "tmax": 0.0,
-      "wsd_max": 3.6
+      "wsd_max": 4.0
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:43",
       "sse": "17:43",
-      "tmin": -6.0,
-      "tmax": 4.0,
-      "wsd_max": 2.1
+      "tmin": -7.0,
+      "tmax": 3.0,
+      "wsd_max": 2.4
      },
      "20261221": {
       "pop_max": 20.0,
@@ -1628,7 +1672,7 @@
       "sse": "17:43",
       "tmin": -5.0,
       "tmax": 2.0,
-      "wsd_max": 1.8
+      "wsd_max": 1.5
      },
      "20261222": {
       "pop_max": 20.0,
@@ -1636,10 +1680,6 @@
       "tmin": -3.0,
       "tmax": -3.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:41",
-      "sse": "17:41"
      }
     }
    },
@@ -1654,34 +1694,34 @@
       "sky_max": 4.0,
       "tmin": -7.0,
       "tmax": -2.0,
-      "wsd_max": 4.0
+      "wsd_max": 3.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -11.0,
       "tmax": -3.0,
-      "wsd_max": 2.9
+      "wsd_max": 3.3
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -9.0,
-      "tmax": 1.0,
-      "wsd_max": 2.6
+      "tmax": 2.0,
+      "wsd_max": 2.0
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -8.0,
-      "tmax": -1.0,
+      "tmin": -9.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -6.0,
-      "tmax": -6.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -1695,23 +1735,23 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 3.2
+      "wsd_max": 3.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 3.0,
-      "wsd_max": 3.2
+      "wsd_max": 3.4
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 5.0,
-      "wsd_max": 1.6
+      "wsd_max": 1.8
      },
      "20261221": {
       "pop_max": 30.0,
@@ -1739,29 +1779,29 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 3.0,
-      "wsd_max": 3.3
+      "tmax": 2.0,
+      "wsd_max": 3.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 0.0,
-      "wsd_max": 3.5
+      "wsd_max": 3.8
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 3.0,
-      "wsd_max": 1.9
+      "wsd_max": 2.4
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
       "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 1.6
+      "wsd_max": 1.4
      },
      "20261222": {
       "pop_max": 0.0,
@@ -1783,34 +1823,34 @@
       "sky_max": 4.0,
       "tmin": -4.0,
       "tmax": 2.0,
-      "wsd_max": 3.5
+      "wsd_max": 3.1
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -6.0,
       "tmax": 1.0,
-      "wsd_max": 3.0
+      "wsd_max": 3.4
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -6.0,
       "tmax": 5.0,
-      "wsd_max": 2.1
+      "wsd_max": 1.8
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 2.0,
       "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -3.0,
-      "tmax": -3.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -1825,35 +1865,35 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -8.0,
-      "tmax": -2.0,
-      "wsd_max": 3.8
+      "tmax": -3.0,
+      "wsd_max": 3.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -12.0,
       "tmax": -4.0,
-      "wsd_max": 2.6
+      "wsd_max": 2.9
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -10.0,
       "tmax": 1.0,
-      "wsd_max": 2.4
+      "wsd_max": 1.7
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -10.0,
+      "tmin": -11.0,
       "tmax": -2.0,
       "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -1869,28 +1909,28 @@
       "sky_max": 4.0,
       "tmin": -4.0,
       "tmax": 2.0,
-      "wsd_max": 3.7
+      "wsd_max": 3.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
-      "tmax": 0.0,
-      "wsd_max": 3.7
+      "tmin": -7.0,
+      "tmax": 1.0,
+      "wsd_max": 4.1
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "tmin": -7.0,
       "tmax": 4.0,
-      "wsd_max": 2.2
+      "wsd_max": 2.5
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
       "tmin": -5.0,
       "tmax": 2.0,
-      "wsd_max": 1.8
+      "wsd_max": 1.6
      },
      "20261222": {
       "pop_max": 20.0,
@@ -1910,21 +1950,21 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -4.0,
       "tmax": 1.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -7.0,
       "tmax": 0.0,
-      "wsd_max": 3.7
+      "wsd_max": 4.0
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "tmin": -7.0,
       "tmax": 4.0,
       "wsd_max": 2.3
      },
@@ -1932,8 +1972,8 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -6.0,
-      "tmax": 2.0,
-      "wsd_max": 1.2
+      "tmax": 1.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -1953,29 +1993,29 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
-      "tmax": 1.0,
-      "wsd_max": 3.8
+      "tmin": -5.0,
+      "tmax": 0.0,
+      "wsd_max": 3.7
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -9.0,
-      "tmax": -1.0,
-      "wsd_max": 3.1
+      "tmin": -8.0,
+      "tmax": 0.0,
+      "wsd_max": 3.3
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -8.0,
       "tmax": 4.0,
-      "wsd_max": 2.1
+      "wsd_max": 1.7
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -6.0,
-      "tmax": 1.0,
+      "tmin": -7.0,
+      "tmax": 0.0,
       "wsd_max": 1.0
      },
      "20261222": {
@@ -1998,34 +2038,34 @@
       "sky_max": 4.0,
       "tmin": -6.0,
       "tmax": -1.0,
-      "wsd_max": 3.4
+      "wsd_max": 2.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -9.0,
       "tmax": -3.0,
-      "wsd_max": 2.8
+      "wsd_max": 3.4
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": 1.0,
-      "wsd_max": 2.3
+      "tmin": -9.0,
+      "tmax": 2.0,
+      "wsd_max": 1.9
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -7.0,
-      "tmax": -1.0,
+      "tmin": -8.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -6.0,
-      "tmax": -6.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -2041,28 +2081,28 @@
       "sky_max": 4.0,
       "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 3.2
+      "wsd_max": 2.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -5.0,
-      "tmax": 1.0,
-      "wsd_max": 3.2
+      "tmax": 2.0,
+      "wsd_max": 3.4
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 4.0,
-      "wsd_max": 1.8
+      "tmin": -6.0,
+      "tmax": 3.0,
+      "wsd_max": 2.1
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -3.0,
+      "tmin": -4.0,
       "tmax": 3.0,
-      "wsd_max": 1.2
+      "wsd_max": 1.1
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2083,29 +2123,29 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 3.0,
-      "wsd_max": 4.9
+      "tmax": 2.0,
+      "wsd_max": 4.7
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -5.0,
-      "tmax": 0.0,
-      "wsd_max": 5.5
+      "tmax": 1.0,
+      "wsd_max": 5.9
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -6.0,
       "tmax": 3.0,
-      "wsd_max": 4.2
+      "wsd_max": 4.8
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
       "tmin": -4.0,
       "tmax": 2.0,
-      "wsd_max": 3.3
+      "wsd_max": 2.7
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2141,13 +2181,15 @@
       "wsd_max": 3.9
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:38",
       "sse": "17:38",
       "tmin": -6.0,
-      "tmax": 0.0,
-      "wsd_max": 3.1
+      "tmax": 1.0,
+      "wsd_max": 3.0
      },
      "20261221": {
       "pop_max": 30.0,
@@ -2155,8 +2197,8 @@
       "sre": "07:39",
       "sse": "17:39",
       "tmin": -5.0,
-      "tmax": 0.0,
-      "wsd_max": 1.8
+      "tmax": 1.0,
+      "wsd_max": 2.1
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2164,10 +2206,6 @@
       "tmin": -5.0,
       "tmax": -5.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:36",
-      "sse": "17:36"
      }
     }
    },
@@ -2182,34 +2220,34 @@
       "sky_max": 4.0,
       "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 3.7
+      "wsd_max": 3.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 4.1
-     },
-     "20261220": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 2.0,
-      "wsd_max": 3.0
+      "wsd_max": 4.3
+     },
+     "20261220": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -6.0,
+      "tmax": 3.0,
+      "wsd_max": 3.1
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -4.0,
       "tmax": 4.0,
-      "wsd_max": 2.0
+      "wsd_max": 2.4
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -2.0,
-      "tmax": -2.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -2223,30 +2261,30 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 3.0,
-      "wsd_max": 4.1
+      "tmin": -2.0,
+      "tmax": 2.0,
+      "wsd_max": 4.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -6.0,
       "tmax": 0.0,
-      "wsd_max": 3.9
+      "wsd_max": 4.1
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -6.0,
-      "tmax": 1.0,
-      "wsd_max": 2.2
+      "tmax": 2.0,
+      "wsd_max": 3.1
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -5.0,
-      "tmax": 2.0,
-      "wsd_max": 1.4
+      "tmax": 3.0,
+      "wsd_max": 1.8
      },
      "20261222": {
       "pop_max": 10.0,
@@ -2268,7 +2306,7 @@
       "sky_max": 4.0,
       "sre": "07:35",
       "sse": "17:35",
-      "tmin": -5.0,
+      "tmin": -4.0,
       "tmax": 1.0,
       "wsd_max": 4.9
      },
@@ -2279,36 +2317,34 @@
       "sse": "17:35",
       "tmin": -7.0,
       "tmax": -1.0,
-      "wsd_max": 3.4
+      "wsd_max": 3.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:36",
       "sse": "17:36",
-      "tmin": -5.0,
-      "tmax": 0.0,
-      "wsd_max": 2.4
+      "tmin": -6.0,
+      "tmax": 2.0,
+      "wsd_max": 1.8
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:36",
       "sse": "17:36",
-      "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 1.1
+      "tmin": -5.0,
+      "tmax": 1.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -4.0,
-      "tmax": -4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:34",
-      "sse": "17:34"
      }
     }
    },
@@ -2323,9 +2359,9 @@
       "sky_max": 4.0,
       "sre": "07:35",
       "sse": "17:35",
-      "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 4.7
+      "tmin": -3.0,
+      "tmax": 1.0,
+      "wsd_max": 4.5
      },
      "20261219": {
       "pop_max": 30.0,
@@ -2334,23 +2370,25 @@
       "sse": "17:35",
       "tmin": -6.0,
       "tmax": -1.0,
-      "wsd_max": 3.1
+      "wsd_max": 3.4
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:36",
       "sse": "17:36",
-      "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 2.3
+      "tmin": -5.0,
+      "tmax": 2.0,
+      "wsd_max": 1.8
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:37",
       "sse": "17:37",
-      "tmin": -3.0,
+      "tmin": -5.0,
       "tmax": 0.0,
       "wsd_max": 1.0
      },
@@ -2360,10 +2398,6 @@
       "tmin": -3.0,
       "tmax": -3.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:34",
-      "sse": "17:34"
      }
     }
    },
@@ -2376,36 +2410,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 5.3
+      "tmin": -3.0,
+      "tmax": 1.0,
+      "wsd_max": 5.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -7.0,
-      "tmax": -1.0,
-      "wsd_max": 3.8
+      "tmax": -2.0,
+      "wsd_max": 3.6
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": -2.0,
-      "wsd_max": 3.0
+      "sno": "1.0cm 미만",
+      "tmin": -6.0,
+      "tmax": -1.0,
+      "wsd_max": 1.8
      },
      "20261221": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": -1.0,
-      "wsd_max": 2.0
+      "tmin": -6.0,
+      "tmax": 0.0,
+      "wsd_max": 1.3
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -4.0,
-      "tmax": -4.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -2423,7 +2459,7 @@
       "sse": "17:35",
       "tmin": 1.0,
       "tmax": 8.0,
-      "wsd_max": 4.6
+      "wsd_max": 4.9
      },
      "20261219": {
       "pop_max": 30.0,
@@ -2432,25 +2468,25 @@
       "sse": "17:35",
       "tmin": -1.0,
       "tmax": 4.0,
-      "wsd_max": 5.4
+      "wsd_max": 5.0
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:36",
       "sse": "17:36",
-      "tmin": -2.0,
+      "tmin": -3.0,
       "tmax": 4.0,
-      "wsd_max": 4.0
+      "wsd_max": 4.3
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:36",
       "sse": "17:36",
-      "tmin": 0.0,
+      "tmin": -2.0,
       "tmax": 5.0,
-      "wsd_max": 2.8
+      "wsd_max": 3.5
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2458,10 +2494,6 @@
       "tmin": 0.0,
       "tmax": 0.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:34",
-      "sse": "17:34"
      }
     }
    },
@@ -2476,28 +2508,28 @@
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 8.0,
-      "wsd_max": 4.6
+      "wsd_max": 4.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 4.0,
-      "wsd_max": 5.4
+      "wsd_max": 5.0
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "tmin": -3.0,
       "tmax": 4.0,
-      "wsd_max": 4.0
+      "wsd_max": 4.3
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "tmin": -2.0,
       "tmax": 5.0,
-      "wsd_max": 2.8
+      "wsd_max": 3.5
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2519,34 +2551,36 @@
       "sky_max": 4.0,
       "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 4.4
+      "wsd_max": 4.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
       "tmax": 2.0,
-      "wsd_max": 4.0
+      "wsd_max": 4.1
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -3.0,
       "tmax": 1.0,
-      "wsd_max": 3.1
+      "wsd_max": 3.0
      },
      "20261221": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 2.2
+      "tmax": 2.0,
+      "wsd_max": 2.4
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -3.0,
-      "tmax": -3.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
       "wsd_max": 1.0
      }
     }
@@ -2568,22 +2602,24 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 4.0,
-      "wsd_max": 4.9
+      "tmax": 3.0,
+      "wsd_max": 4.3
      },
      "20261220": {
+      "pcp": "1.7mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 3.3
+      "wsd_max": 3.4
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -2.0,
-      "tmax": 4.0,
-      "wsd_max": 2.3
+      "tmax": 5.0,
+      "wsd_max": 2.2
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2604,29 +2640,30 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 4.7
+      "tmax": 6.0,
+      "wsd_max": 4.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "tmin": -3.0,
       "tmax": 3.0,
       "wsd_max": 4.9
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 3.3
+      "tmax": 3.0,
+      "wsd_max": 3.9
      },
      "20261221": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
-      "tmax": 2.0,
-      "wsd_max": 2.5
+      "tmin": -3.0,
+      "tmax": 3.0,
+      "wsd_max": 2.7
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2646,30 +2683,31 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
-      "tmax": 9.0,
-      "wsd_max": 4.6
+      "tmin": 3.0,
+      "tmax": 10.0,
+      "wsd_max": 4.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 7.0,
-      "wsd_max": 4.6
+      "wsd_max": 5.1
      },
      "20261220": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": 2.0,
-      "tmax": 6.0,
-      "wsd_max": 4.6
-     },
-     "20261221": {
+      "pcp": "1.7mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 6.0,
-      "wsd_max": 3.9
+      "wsd_max": 4.5
+     },
+     "20261221": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": 2.0,
+      "tmax": 7.0,
+      "wsd_max": 4.3
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2691,28 +2729,29 @@
       "sky_max": 4.0,
       "tmin": 0.0,
       "tmax": 8.0,
-      "wsd_max": 4.4
+      "wsd_max": 4.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 0.0,
       "tmax": 5.0,
-      "wsd_max": 5.0
+      "wsd_max": 5.4
      },
      "20261220": {
+      "pcp": "5.0mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 3.0,
-      "wsd_max": 4.3
+      "tmin": -2.0,
+      "tmax": 4.0,
+      "wsd_max": 4.9
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
-      "tmax": 4.0,
-      "wsd_max": 3.4
+      "tmin": -1.0,
+      "tmax": 5.0,
+      "wsd_max": 4.1
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2734,28 +2773,28 @@
       "sky_max": 4.0,
       "tmin": 0.0,
       "tmax": 8.0,
-      "wsd_max": 4.8
+      "wsd_max": 4.7
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "tmin": -1.0,
       "tmax": 3.0,
-      "wsd_max": 5.7
+      "wsd_max": 5.5
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 4.7
+      "tmax": 3.0,
+      "wsd_max": 5.4
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 3.7
+      "wsd_max": 4.6
      },
      "20261222": {
       "pop_max": 0.0,
@@ -2777,34 +2816,35 @@
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 6.0,
-      "wsd_max": 4.2
+      "wsd_max": 3.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": -2.0,
       "tmax": 5.0,
-      "wsd_max": 2.3
+      "wsd_max": 2.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -2.0,
-      "tmax": 3.0,
-      "wsd_max": 2.7
+      "tmax": 4.0,
+      "wsd_max": 2.3
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 3.0,
+      "tmin": -2.0,
+      "tmax": 5.0,
       "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -4.0,
-      "tmax": -4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -2820,28 +2860,28 @@
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 8.0,
-      "wsd_max": 5.7
+      "wsd_max": 5.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": 0.0,
       "tmax": 3.0,
-      "wsd_max": 7.1
+      "wsd_max": 6.7
      },
      "20261220": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -2.0,
-      "tmax": 3.0,
+      "tmax": 4.0,
       "wsd_max": 6.4
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 0.0,
-      "tmax": 4.0,
-      "wsd_max": 4.0
+      "tmax": 5.0,
+      "wsd_max": 5.2
      },
      "20261222": {
       "pop_max": 10.0,
@@ -2865,7 +2905,7 @@
       "sse": "17:36",
       "tmin": -1.0,
       "tmax": 5.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.1
      },
      "20261219": {
       "pop_max": 30.0,
@@ -2873,37 +2913,35 @@
       "sre": "07:36",
       "sse": "17:36",
       "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 5.0
+      "tmax": 0.0,
+      "wsd_max": 4.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:37",
       "sse": "17:37",
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 1.0,
-      "wsd_max": 3.6
+      "wsd_max": 3.7
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:38",
       "sse": "17:38",
-      "tmin": -3.0,
+      "tmin": -5.0,
       "tmax": 2.0,
       "wsd_max": 2.2
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -2.0,
-      "tmax": -2.0,
+      "tmin": -1.0,
+      "tmax": -1.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:35",
-      "sse": "17:35"
      }
     }
    },
@@ -2919,8 +2957,8 @@
       "sre": "07:33",
       "sse": "17:33",
       "tmin": -7.0,
-      "tmax": -3.0,
-      "wsd_max": 4.5
+      "tmax": -2.0,
+      "wsd_max": 4.3
      },
      "20261219": {
       "pop_max": 30.0,
@@ -2929,36 +2967,34 @@
       "sse": "17:34",
       "tmin": -9.0,
       "tmax": -4.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:35",
       "sse": "17:35",
-      "tmin": -8.0,
+      "tmin": -9.0,
       "tmax": -4.0,
-      "wsd_max": 3.2
+      "wsd_max": 3.0
      },
      "20261221": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:35",
       "sse": "17:35",
-      "tmin": -8.0,
-      "tmax": -5.0,
-      "wsd_max": 2.3
+      "tmin": -9.0,
+      "tmax": -4.0,
+      "wsd_max": 2.1
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -9.0,
-      "tmax": -9.0,
+      "tmin": -8.0,
+      "tmax": -8.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:33",
-      "sse": "17:33"
      }
     }
    },
@@ -2971,30 +3007,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 3.1
+      "wsd_max": 3.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 1.0,
-      "wsd_max": 3.2
+      "wsd_max": 2.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 2.5
+      "sno": "1.0cm 미만",
+      "tmin": -5.0,
+      "tmax": 2.0,
+      "wsd_max": 2.0
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 1.3
+      "tmin": -4.0,
+      "tmax": 3.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3016,27 +3054,29 @@
       "sky_max": 4.0,
       "tmin": -2.0,
       "tmax": 5.0,
-      "wsd_max": 3.6
+      "wsd_max": 3.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -4.0,
       "tmax": 2.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 3.1
+      "sno": "1.0cm 미만",
+      "tmin": -4.0,
+      "tmax": 3.0,
+      "wsd_max": 2.9
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 2.0,
+      "tmax": 3.0,
       "wsd_max": 1.7
      },
      "20261222": {
@@ -3057,30 +3097,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": 0.0,
       "tmax": 5.0,
-      "wsd_max": 3.6
+      "wsd_max": 3.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -4.0,
       "tmax": 2.0,
-      "wsd_max": 4.0
+      "wsd_max": 3.6
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 2.7
+      "tmax": 2.0,
+      "wsd_max": 2.9
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 1.2
+      "wsd_max": 1.4
      },
      "20261222": {
       "pop_max": 10.0,
@@ -3102,28 +3144,28 @@
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 7.0,
-      "wsd_max": 5.4
+      "wsd_max": 5.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 4.0,
-      "wsd_max": 6.1
+      "wsd_max": 5.8
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -1.0,
-      "tmax": 4.0,
-      "wsd_max": 4.7
+      "tmax": 5.0,
+      "wsd_max": 4.6
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 2.7
+      "tmax": 6.0,
+      "wsd_max": 3.1
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3143,30 +3185,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -2.0,
       "tmax": 3.0,
-      "wsd_max": 4.2
+      "wsd_max": 4.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 1.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.4
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 3.0
+      "tmax": 2.0,
+      "wsd_max": 2.2
      },
      "20261221": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 1.6
+      "tmin": -5.0,
+      "tmax": 1.0,
+      "wsd_max": 1.4
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3186,30 +3230,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": 0.0,
       "tmax": 6.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 3.0,
-      "wsd_max": 4.7
+      "tmax": 2.0,
+      "wsd_max": 4.2
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -3.0,
       "tmax": 2.0,
-      "wsd_max": 3.7
+      "wsd_max": 3.8
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 2.5
+      "wsd_max": 2.8
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3231,28 +3277,30 @@
       "sky_max": 4.0,
       "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 3.7
+      "wsd_max": 3.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 3.3
+      "wsd_max": 3.1
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -3.0,
-      "tmax": 1.0,
-      "wsd_max": 3.3
+      "tmax": 2.0,
+      "wsd_max": 2.7
      },
      "20261221": {
-      "pop_max": 60.0,
+      "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 1.0,
-      "wsd_max": 2.1
+      "tmin": -4.0,
+      "tmax": 2.0,
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3273,29 +3321,31 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 3.3
+      "tmax": 3.0,
+      "wsd_max": 2.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 1.0,
-      "wsd_max": 2.9
+      "wsd_max": 2.6
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": 0.0,
-      "wsd_max": 3.0
+      "sno": "1.0cm 미만",
+      "tmin": -4.0,
+      "tmax": -1.0,
+      "wsd_max": 2.7
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -6.0,
-      "tmax": -1.0,
-      "wsd_max": 2.2
+      "tmax": 0.0,
+      "wsd_max": 1.7
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3315,30 +3365,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -3.0,
       "tmax": 2.0,
-      "wsd_max": 3.6
+      "wsd_max": 3.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -6.0,
       "tmax": 0.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -5.0,
-      "tmax": -2.0,
-      "wsd_max": 3.6
+      "tmax": -1.0,
+      "wsd_max": 3.3
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": -2.0,
-      "wsd_max": 2.8
+      "tmin": -6.0,
+      "tmax": -1.0,
+      "wsd_max": 2.1
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3358,30 +3410,32 @@
      "20261218": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -3.0,
-      "tmax": 3.0,
-      "wsd_max": 5.1
+      "tmin": -2.0,
+      "tmax": 4.0,
+      "wsd_max": 5.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -6.0,
       "tmax": 2.0,
       "wsd_max": 3.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -4.0,
       "tmax": 0.0,
-      "wsd_max": 4.9
+      "wsd_max": 4.4
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -4.0,
       "tmax": 0.0,
-      "wsd_max": 4.0
+      "wsd_max": 3.5
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3402,8 +3456,8 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -1.0,
-      "tmax": 9.0,
-      "wsd_max": 2.7
+      "tmax": 8.0,
+      "wsd_max": 3.0
      },
      "20261219": {
       "pop_max": 30.0,
@@ -3413,18 +3467,19 @@
       "wsd_max": 4.1
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -1.0,
-      "tmax": 3.0,
-      "wsd_max": 4.1
+      "tmax": 4.0,
+      "wsd_max": 4.4
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 3.6
+      "tmax": 6.0,
+      "wsd_max": 3.5
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3444,7 +3499,7 @@
      "20261218": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -2.0,
+      "tmin": -1.0,
       "tmax": 5.0,
       "wsd_max": 4.6
      },
@@ -3456,18 +3511,19 @@
       "wsd_max": 3.6
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -2.0,
-      "tmax": 2.0,
-      "wsd_max": 5.4
+      "tmax": 1.0,
+      "wsd_max": 4.7
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "tmin": -3.0,
       "tmax": 2.0,
-      "wsd_max": 4.2
+      "wsd_max": 3.8
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3489,34 +3545,36 @@
       "sky_max": 3.0,
       "tmin": -3.0,
       "tmax": 6.0,
-      "wsd_max": 3.3
+      "wsd_max": 3.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -4.0,
       "tmax": 3.0,
-      "wsd_max": 4.2
+      "wsd_max": 4.1
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -3.0,
-      "tmax": 0.0,
-      "wsd_max": 4.1
+      "tmax": 1.0,
+      "wsd_max": 3.9
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 1.0,
-      "wsd_max": 2.9
+      "tmax": 3.0,
+      "wsd_max": 2.6
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -4.0,
-      "tmax": -4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -3530,30 +3588,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "tmin": -1.0,
       "tmax": 3.0,
       "wsd_max": 3.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 2.0,
-      "wsd_max": 3.3
+      "wsd_max": 2.9
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 1.0,
-      "wsd_max": 3.0
+      "sno": "1.0cm 미만",
+      "tmin": -4.0,
+      "tmax": 2.0,
+      "wsd_max": 2.8
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 0.0,
-      "wsd_max": 1.8
+      "tmin": -5.0,
+      "tmax": 1.0,
+      "wsd_max": 1.5
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3575,34 +3635,36 @@
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 4.0,
-      "wsd_max": 5.0
+      "wsd_max": 5.1
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -4.0,
       "tmax": 3.0,
-      "wsd_max": 4.1
+      "wsd_max": 3.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -4.0,
-      "tmax": 0.0,
+      "tmax": 1.0,
       "wsd_max": 3.6
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 2.8
+      "tmin": -5.0,
+      "tmax": 2.0,
+      "wsd_max": 2.5
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -4.0,
-      "tmax": -4.0,
+      "tmin": -3.0,
+      "tmax": -3.0,
       "wsd_max": 1.0
      }
     }
@@ -3618,28 +3680,29 @@
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 9.0,
-      "wsd_max": 2.9
+      "wsd_max": 2.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "tmin": -1.0,
       "tmax": 6.0,
-      "wsd_max": 4.0
+      "wsd_max": 3.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 0.0,
       "tmax": 4.0,
-      "wsd_max": 4.5
+      "wsd_max": 4.2
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 3.3
+      "tmax": 6.0,
+      "wsd_max": 3.1
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3661,28 +3724,29 @@
       "sky_max": 4.0,
       "tmin": -3.0,
       "tmax": 10.0,
-      "wsd_max": 1.4
+      "wsd_max": 1.7
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 0.0,
       "tmax": 8.0,
-      "wsd_max": 3.7
+      "wsd_max": 2.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "tmin": 1.0,
       "tmax": 6.0,
-      "wsd_max": 4.6
+      "wsd_max": 4.5
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 0.0,
-      "tmax": 7.0,
-      "wsd_max": 3.5
+      "tmax": 8.0,
+      "wsd_max": 3.6
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3703,29 +3767,30 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 9.0,
-      "wsd_max": 3.8
+      "tmax": 10.0,
+      "wsd_max": 3.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 8.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 6.0,
-      "wsd_max": 5.3
+      "wsd_max": 5.4
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 1.0,
-      "tmax": 6.0,
-      "wsd_max": 4.4
+      "tmin": 2.0,
+      "tmax": 7.0,
+      "wsd_max": 4.8
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3747,28 +3812,29 @@
       "sky_max": 4.0,
       "tmin": 0.0,
       "tmax": 7.0,
-      "wsd_max": 3.6
+      "wsd_max": 3.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 5.0,
-      "wsd_max": 3.2
+      "wsd_max": 3.3
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
+      "tmin": 0.0,
       "tmax": 3.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.0
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 0.0,
-      "tmax": 3.0,
-      "wsd_max": 3.5
+      "tmax": 4.0,
+      "wsd_max": 2.9
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3790,28 +3856,30 @@
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 7.0,
-      "wsd_max": 4.2
+      "wsd_max": 4.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "tmin": -3.0,
       "tmax": 6.0,
-      "wsd_max": 4.0
+      "wsd_max": 3.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -2.0,
       "tmax": 4.0,
-      "wsd_max": 3.6
+      "wsd_max": 3.9
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 2.6
+      "tmax": 4.0,
+      "wsd_max": 2.4
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3833,27 +3901,28 @@
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 7.0,
-      "wsd_max": 3.1
+      "wsd_max": 2.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 4.0,
-      "wsd_max": 4.1
+      "wsd_max": 3.9
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -2.0,
       "tmax": 2.0,
-      "wsd_max": 3.9
+      "wsd_max": 4.0
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -1.0,
-      "tmax": 3.0,
+      "tmax": 4.0,
       "wsd_max": 3.4
      },
      "20261222": {
@@ -3876,28 +3945,29 @@
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 9.0,
-      "wsd_max": 3.1
+      "wsd_max": 2.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 9.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 8.1
+      "tmax": 8.0,
+      "wsd_max": 7.9
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 6.6
+      "tmin": 4.0,
+      "tmax": 8.0,
+      "wsd_max": 6.1
      },
      "20261222": {
       "pop_max": 0.0,
@@ -3917,7 +3987,7 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
+      "tmin": 1.0,
       "tmax": 10.0,
       "wsd_max": 3.3
      },
@@ -3926,27 +3996,28 @@
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 9.0,
-      "wsd_max": 3.1
+      "wsd_max": 3.0
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 7.0,
+      "tmax": 6.0,
       "wsd_max": 4.7
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 8.0,
-      "wsd_max": 3.8
+      "tmax": 9.0,
+      "wsd_max": 3.4
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": 0.0,
-      "tmax": 0.0,
+      "tmin": 1.0,
+      "tmax": 1.0,
       "wsd_max": 1.0
      }
     }
@@ -3962,9 +4033,9 @@
       "sky_max": 3.0,
       "sre": "07:29",
       "sse": "17:29",
-      "tmin": -3.0,
-      "tmax": 4.0,
-      "wsd_max": 6.6
+      "tmin": -2.0,
+      "tmax": 5.0,
+      "wsd_max": 6.8
      },
      "20261219": {
       "pop_max": 30.0,
@@ -3973,16 +4044,18 @@
       "sse": "17:30",
       "tmin": -4.0,
       "tmax": 3.0,
-      "wsd_max": 2.7
+      "wsd_max": 2.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:30",
       "sse": "17:30",
-      "tmin": -2.0,
+      "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.0
      },
      "20261221": {
       "pop_max": 60.0,
@@ -3990,19 +4063,15 @@
       "sre": "07:31",
       "sse": "17:31",
       "tmin": -2.0,
-      "tmax": 3.0,
-      "wsd_max": 1.9
+      "tmax": 4.0,
+      "wsd_max": 1.5
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -3.0,
-      "tmax": -3.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:29",
-      "sse": "17:29"
      }
     }
    },
@@ -4015,36 +4084,38 @@
      "20261218": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -3.0,
-      "tmax": 4.0,
-      "wsd_max": 6.6
+      "tmin": -2.0,
+      "tmax": 5.0,
+      "wsd_max": 6.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -4.0,
       "tmax": 3.0,
-      "wsd_max": 2.7
+      "wsd_max": 2.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "sno": "1.0cm 미만",
+      "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.0
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -2.0,
-      "tmax": 3.0,
-      "wsd_max": 1.9
+      "tmax": 4.0,
+      "wsd_max": 1.5
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -3.0,
-      "tmax": -3.0,
+      "tmin": -2.0,
+      "tmax": -2.0,
       "wsd_max": 1.0
      }
     }
@@ -4062,25 +4133,27 @@
       "sse": "17:34",
       "tmin": -6.0,
       "tmax": -2.0,
-      "wsd_max": 4.5
+      "wsd_max": 4.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "sre": "07:34",
       "sse": "17:34",
-      "tmin": -8.0,
+      "tmin": -9.0,
       "tmax": -3.0,
-      "wsd_max": 2.7
+      "wsd_max": 2.4
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "sre": "07:35",
       "sse": "17:35",
-      "tmin": -6.0,
-      "tmax": -1.0,
-      "wsd_max": 2.8
+      "tmin": -7.0,
+      "tmax": 0.0,
+      "wsd_max": 2.0
      },
      "20261221": {
       "pop_max": 30.0,
@@ -4088,53 +4161,6 @@
       "sre": "07:35",
       "sse": "17:35",
       "tmin": -7.0,
-      "tmax": -3.0,
-      "wsd_max": 1.0
-     },
-     "20261222": {
-      "pop_max": 0.0,
-      "sky_max": 1.0,
-      "tmin": -6.0,
-      "tmax": -6.0,
-      "wsd_max": 1.0
-     },
-     "20261217": {
-      "sre": "07:33",
-      "sse": "17:33"
-     }
-    }
-   },
-   {
-    "no": 108,
-    "name": "소백산(관리사무소)",
-    "station": "소백산(관리사무소)",
-    "alt": "439",
-    "days": {
-     "20261218": {
-      "pop_max": 30.0,
-      "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": -1.0,
-      "wsd_max": 4.7
-     },
-     "20261219": {
-      "pop_max": 30.0,
-      "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": -2.0,
-      "wsd_max": 2.7
-     },
-     "20261220": {
-      "pop_max": 60.0,
-      "sky_max": 4.0,
-      "tmin": -6.0,
-      "tmax": 1.0,
-      "wsd_max": 3.0
-     },
-     "20261221": {
-      "pop_max": 30.0,
-      "sky_max": 4.0,
-      "tmin": -5.0,
       "tmax": -2.0,
       "wsd_max": 1.0
      },
@@ -4148,6 +4174,51 @@
     }
    },
    {
+    "no": 108,
+    "name": "소백산(관리사무소)",
+    "station": "소백산(관리사무소)",
+    "alt": "439",
+    "days": {
+     "20261218": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -4.0,
+      "tmax": -1.0,
+      "wsd_max": 4.8
+     },
+     "20261219": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -8.0,
+      "tmax": -2.0,
+      "wsd_max": 2.7
+     },
+     "20261220": {
+      "pcp": "1.0mm 미만",
+      "pop_max": 60.0,
+      "sky_max": 4.0,
+      "sno": "1.0cm 미만",
+      "tmin": -6.0,
+      "tmax": 1.0,
+      "wsd_max": 2.0
+     },
+     "20261221": {
+      "pop_max": 30.0,
+      "sky_max": 4.0,
+      "tmin": -5.0,
+      "tmax": -1.0,
+      "wsd_max": 1.0
+     },
+     "20261222": {
+      "pop_max": 0.0,
+      "sky_max": 1.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
+      "wsd_max": 1.0
+     }
+    }
+   },
+   {
     "no": 109,
     "name": "청량산(정상)",
     "station": "청량산(정상)",
@@ -4156,30 +4227,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 4.9
+      "tmin": -2.0,
+      "tmax": 3.0,
+      "wsd_max": 4.6
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 2.0,
-      "wsd_max": 2.2
+      "tmin": -5.0,
+      "tmax": 3.0,
+      "wsd_max": 1.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -2.0,
-      "tmax": 1.0,
-      "wsd_max": 4.4
+      "tmax": 2.0,
+      "wsd_max": 4.3
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -5.0,
-      "tmax": 1.0,
-      "wsd_max": 2.0
+      "tmax": 2.0,
+      "wsd_max": 1.5
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4199,30 +4272,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -2.0,
       "tmax": 3.0,
-      "wsd_max": 5.0
+      "wsd_max": 5.1
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 1.0,
-      "wsd_max": 3.8
+      "wsd_max": 4.3
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 2.8
+      "sno": "1.0cm 미만",
+      "tmin": -5.0,
+      "tmax": 1.0,
+      "wsd_max": 2.3
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 1.6
+      "tmax": 2.0,
+      "wsd_max": 1.5
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4244,34 +4319,36 @@
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 4.0,
-      "wsd_max": 4.7
+      "wsd_max": 4.4
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 2.0,
       "wsd_max": 3.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 3.0
+      "sno": "1.0cm 미만",
+      "tmin": -5.0,
+      "tmax": 2.0,
+      "wsd_max": 2.9
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 1.3
+      "tmin": -3.0,
+      "tmax": 3.0,
+      "wsd_max": 1.4
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -5.0,
-      "tmax": -5.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
       "wsd_max": 1.0
      }
     }
@@ -4285,36 +4362,38 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 1.0,
-      "wsd_max": 5.1
+      "tmin": -3.0,
+      "tmax": 2.0,
+      "wsd_max": 5.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "tmin": -7.0,
       "tmax": 0.0,
-      "wsd_max": 3.6
+      "wsd_max": 3.4
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
-      "tmax": -2.0,
-      "wsd_max": 2.8
+      "sno": "1.0cm 미만",
+      "tmin": -6.0,
+      "tmax": -1.0,
+      "wsd_max": 2.6
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -4.0,
-      "tmax": -1.0,
-      "wsd_max": 1.9
+      "tmax": 0.0,
+      "wsd_max": 1.6
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -5.0,
-      "tmax": -5.0,
+      "tmin": -4.0,
+      "tmax": -4.0,
       "wsd_max": 1.0
      }
     }
@@ -4330,28 +4409,30 @@
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 4.0,
-      "wsd_max": 4.2
+      "wsd_max": 3.8
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 1.0,
       "wsd_max": 3.7
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": -1.0,
-      "wsd_max": 3.4
+      "sno": "1.0cm 미만",
+      "tmin": -5.0,
+      "tmax": 0.0,
+      "wsd_max": 3.1
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 2.6
+      "tmax": 1.0,
+      "wsd_max": 2.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4373,28 +4454,30 @@
       "sky_max": 3.0,
       "tmin": -2.0,
       "tmax": 6.0,
-      "wsd_max": 4.6
+      "wsd_max": 4.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -3.0,
+      "tmin": -4.0,
       "tmax": 4.0,
-      "wsd_max": 3.6
+      "wsd_max": 3.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -2.0,
       "tmax": 2.0,
-      "wsd_max": 4.6
+      "wsd_max": 4.2
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 3.8
+      "tmax": 3.0,
+      "wsd_max": 3.4
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4416,7 +4499,7 @@
       "sky_max": 4.0,
       "tmin": 4.0,
       "tmax": 5.0,
-      "wsd_max": 8.4
+      "wsd_max": 8.1
      },
      "20261219": {
       "pcp": "1.0mm 미만",
@@ -4427,24 +4510,25 @@
       "wsd_max": 7.9
      },
      "20261220": {
+      "pcp": "2.3mm",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 2.0,
-      "wsd_max": 9.9
+      "wsd_max": 9.6
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 2.0,
+      "tmin": 1.0,
       "tmax": 5.0,
-      "wsd_max": 5.8
+      "wsd_max": 5.6
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": 6.0,
-      "tmax": 6.0,
+      "tmin": 5.0,
+      "tmax": 5.0,
       "wsd_max": 1.0
      }
     }
@@ -4458,30 +4542,32 @@
      "20261218": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": 0.0,
-      "tmax": 5.0,
-      "wsd_max": 5.0
+      "tmin": 1.0,
+      "tmax": 6.0,
+      "wsd_max": 6.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
       "tmax": 5.0,
-      "wsd_max": 2.7
+      "wsd_max": 2.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": 0.0,
       "tmax": 3.0,
-      "wsd_max": 5.5
+      "wsd_max": 5.2
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -3.0,
       "tmax": 4.0,
-      "wsd_max": 2.8
+      "wsd_max": 2.3
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4510,21 +4596,23 @@
       "sky_max": 4.0,
       "tmin": -2.0,
       "tmax": 5.0,
-      "wsd_max": 4.1
+      "wsd_max": 3.9
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "sno": "1.0cm 미만",
+      "tmin": -1.0,
       "tmax": 4.0,
-      "wsd_max": 7.2
+      "wsd_max": 6.6
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": 0.0,
+      "tmin": 1.0,
       "tmax": 5.0,
-      "wsd_max": 4.6
+      "wsd_max": 4.3
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4546,9 +4634,9 @@
       "sky_max": 4.0,
       "sre": "07:32",
       "sse": "17:32",
-      "tmin": -4.0,
-      "tmax": 2.0,
-      "wsd_max": 4.0
+      "tmin": -3.0,
+      "tmax": 3.0,
+      "wsd_max": 3.8
      },
      "20261219": {
       "pcp": "1.0mm 미만",
@@ -4559,16 +4647,18 @@
       "sse": "17:32",
       "tmin": -6.0,
       "tmax": -1.0,
-      "wsd_max": 4.9
+      "wsd_max": 5.3
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0~5.0cm",
       "sre": "07:33",
       "sse": "17:33",
       "tmin": -6.0,
       "tmax": -4.0,
-      "wsd_max": 5.4
+      "wsd_max": 5.0
      },
      "20261221": {
       "pop_max": 60.0,
@@ -4576,19 +4666,15 @@
       "sre": "07:33",
       "sse": "17:33",
       "tmin": -7.0,
-      "tmax": -3.0,
-      "wsd_max": 4.7
+      "tmax": -2.0,
+      "wsd_max": 4.5
      },
      "20261222": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -6.0,
+      "tmax": -6.0,
       "wsd_max": 2.0
-     },
-     "20261217": {
-      "sre": "07:31",
-      "sse": "17:31"
      }
     }
    },
@@ -4601,36 +4687,36 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
-      "tmax": -3.0,
-      "wsd_max": 4.2
+      "tmin": -9.0,
+      "tmax": -4.0,
+      "wsd_max": 4.1
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -13.0,
-      "tmax": -5.0,
-      "wsd_max": 2.8
+      "tmax": -4.0,
+      "wsd_max": 3.2
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -10.0,
+      "tmin": -11.0,
       "tmax": 0.0,
-      "wsd_max": 3.3
+      "wsd_max": 2.7
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
       "tmin": -10.0,
-      "tmax": -3.0,
-      "wsd_max": 1.3
+      "tmax": -2.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -4645,35 +4731,35 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -13.0,
-      "tmax": -6.0,
-      "wsd_max": 3.9
+      "tmax": -7.0,
+      "wsd_max": 3.3
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -16.0,
       "tmax": -7.0,
-      "wsd_max": 2.2
+      "wsd_max": 2.6
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -13.0,
-      "tmax": -3.0,
-      "wsd_max": 3.1
+      "tmin": -14.0,
+      "tmax": -2.0,
+      "wsd_max": 2.6
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -13.0,
+      "tmin": -14.0,
       "tmax": -5.0,
       "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -10.0,
-      "tmax": -10.0,
+      "tmin": -9.0,
+      "tmax": -9.0,
       "wsd_max": 1.0
      }
     }
@@ -4687,30 +4773,30 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -5.0,
+      "tmin": -4.0,
       "tmax": 1.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -7.0,
-      "tmax": -1.0,
-      "wsd_max": 3.6
+      "tmax": 0.0,
+      "wsd_max": 4.0
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -6.0,
+      "tmin": -8.0,
       "tmax": 3.0,
-      "wsd_max": 2.6
+      "wsd_max": 2.3
      },
      "20261221": {
       "pop_max": 10.0,
       "sky_max": 1.0,
       "tmin": -6.0,
-      "tmax": 2.0,
-      "wsd_max": 1.4
+      "tmax": 1.0,
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4732,34 +4818,34 @@
       "sky_max": 4.0,
       "tmin": -6.0,
       "tmax": -1.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.1
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -9.0,
       "tmax": -3.0,
-      "wsd_max": 3.8
+      "wsd_max": 4.3
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
+      "tmin": -8.0,
       "tmax": 2.0,
-      "wsd_max": 3.0
+      "wsd_max": 2.3
      },
      "20261221": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -7.0,
       "tmax": -1.0,
-      "wsd_max": 1.5
+      "wsd_max": 1.4
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -6.0,
-      "tmax": -6.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -4773,36 +4859,36 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -7.0,
-      "tmax": -1.0,
-      "wsd_max": 3.6
+      "tmin": -6.0,
+      "tmax": -2.0,
+      "wsd_max": 3.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -9.0,
       "tmax": -3.0,
-      "wsd_max": 3.1
+      "wsd_max": 3.6
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -8.0,
-      "tmax": 1.0,
-      "wsd_max": 2.5
+      "tmin": -9.0,
+      "tmax": 2.0,
+      "wsd_max": 2.0
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
-      "tmin": -7.0,
+      "tmin": -8.0,
       "tmax": -2.0,
-      "wsd_max": 1.2
+      "wsd_max": 1.0
      },
      "20261222": {
       "pop_max": 0.0,
       "sky_max": 1.0,
-      "tmin": -7.0,
-      "tmax": -7.0,
+      "tmin": -5.0,
+      "tmax": -5.0,
       "wsd_max": 1.0
      }
     }
@@ -4817,29 +4903,29 @@
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 3.0,
-      "wsd_max": 3.2
+      "tmax": 4.0,
+      "wsd_max": 2.9
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -4.0,
       "tmax": 2.0,
-      "wsd_max": 3.3
+      "wsd_max": 3.5
      },
      "20261220": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
+      "tmin": -5.0,
       "tmax": 4.0,
-      "wsd_max": 1.8
+      "wsd_max": 2.2
      },
      "20261221": {
       "pop_max": 20.0,
       "sky_max": 3.0,
       "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 1.4
+      "wsd_max": 1.1
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4859,30 +4945,32 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": -2.0,
+      "tmin": -1.0,
       "tmax": 6.0,
-      "wsd_max": 4.3
+      "wsd_max": 4.0
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -4.0,
       "tmax": 4.0,
-      "wsd_max": 3.4
+      "wsd_max": 3.0
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
+      "sno": "1.0cm 미만",
       "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 3.0
+      "tmax": 3.0,
+      "wsd_max": 2.6
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -3.0,
-      "tmax": 2.0,
-      "wsd_max": 1.6
+      "tmax": 4.0,
+      "wsd_max": 1.5
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4904,28 +4992,30 @@
       "sky_max": 3.0,
       "tmin": -3.0,
       "tmax": 3.0,
-      "wsd_max": 4.9
+      "wsd_max": 5.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": -6.0,
       "tmax": 2.0,
-      "wsd_max": 3.9
+      "wsd_max": 3.8
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -4.0,
-      "tmax": 0.0,
-      "wsd_max": 5.2
+      "sno": "1.0cm 미만",
+      "tmin": -5.0,
+      "tmax": -1.0,
+      "wsd_max": 4.7
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -5.0,
       "tmax": 0.0,
-      "wsd_max": 4.4
+      "wsd_max": 3.8
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4954,21 +5044,22 @@
       "sky_max": 4.0,
       "tmin": -2.0,
       "tmax": 6.0,
-      "wsd_max": 3.3
+      "wsd_max": 3.0
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
-      "tmin": -1.0,
-      "tmax": 4.0,
-      "wsd_max": 5.6
+      "tmin": 0.0,
+      "tmax": 3.0,
+      "wsd_max": 4.9
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": -1.0,
       "tmax": 5.0,
-      "wsd_max": 4.9
+      "wsd_max": 3.8
      },
      "20261222": {
       "pop_max": 0.0,
@@ -4990,28 +5081,29 @@
       "sky_max": 4.0,
       "tmin": 1.0,
       "tmax": 10.0,
-      "wsd_max": 3.8
+      "wsd_max": 3.5
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 9.0,
-      "wsd_max": 4.9
+      "wsd_max": 5.5
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
-      "tmax": 6.0,
+      "tmax": 7.0,
       "wsd_max": 6.3
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 5.8
+      "tmax": 8.0,
+      "wsd_max": 6.0
      },
      "20261222": {
       "pop_max": 0.0,
@@ -5031,30 +5123,31 @@
      "20261218": {
       "pop_max": 30.0,
       "sky_max": 4.0,
-      "tmin": 4.0,
+      "tmin": 3.0,
       "tmax": 9.0,
-      "wsd_max": 5.4
+      "wsd_max": 5.2
      },
      "20261219": {
       "pop_max": 30.0,
       "sky_max": 4.0,
       "tmin": 3.0,
       "tmax": 8.0,
-      "wsd_max": 6.6
+      "wsd_max": 7.1
      },
      "20261220": {
+      "pcp": "1.0mm 미만",
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 2.0,
       "tmax": 6.0,
-      "wsd_max": 8.2
+      "wsd_max": 8.3
      },
      "20261221": {
       "pop_max": 60.0,
       "sky_max": 4.0,
       "tmin": 3.0,
-      "tmax": 7.0,
-      "wsd_max": 7.6
+      "tmax": 8.0,
+      "wsd_max": 7.9
      },
      "20261222": {
       "pop_max": 0.0,
