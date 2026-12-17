@@ -157,11 +157,26 @@ def write_post(outdir, D):
     """카드와 캡션을 쓴다. 숫자는 전부 예보에서 나온 것만 쓴다."""
     sa, su, best = D['sa'], D['su'], D['day']
     sat, sun = D['sat'], D['sun']
-    hit = _photo(['겨울', '설경', '능선'])
+    # 표지는 그 주말 예보에 나온 한국 산의 사진이어야 한다(58-1절: 글의 주인공).
+    # 일반 낱말('겨울','설경')로만 고르면 알프스·밴쿠버 사진이 한국 산 예보 표지로 나간다(12-18 실제로 그랬다).
+    # 그래서 산 이름이 파일 경로에 들어 있는 사진만 받는다.
+    names = [r[0].split('(')[0] for r in (D.get('cold') or []) + (D.get('warm') or [])]
+    names += ['설악산', '태백산', '덕유산', '한라산', '지리산', '소백산', '오대산', '북한산']
+    hit = None
+    for nm in names:
+        h = _photo([nm, 'winter', '설경', '겨울'])
+        if h and nm in str(h[1]):
+            hit = tuple(h) + (nm,)   # 찍힌 산 이름을 크레딧 앞에 밝힌다
+            break
     rel, cred = ('', '')
     if hit:
         rel = os.path.relpath(hit[1], outdir)
-        cred = hit[0] if isinstance(hit[0], str) else ''
+        # pick_photo 는 (점수, 경로, 크레딧)을 준다. 예전엔 hit[0](점수)를 크레딧으로 읽어
+        # CC BY-SA 사진에 저작자 표시가 빠졌다(51절).
+        cred = hit[2] if len(hit) > 2 and isinstance(hit[2], str) else ''
+        cred = re.sub(r'^사진\s*', '', cred)
+        if len(hit) > 3 and cred:
+            cred = '%s · %s' % (hit[3], cred)
 
     import paper
     head = paper.HEAD
@@ -200,6 +215,8 @@ def write_post(outdir, D):
                 % sub_sun) if wet_sun == 0 else ('%d곳 중 %d곳에 비나 눈이 예보돼 있습니다.'
                                                  % (su['n'], wet_sun))
 
+    one = (f"이번 주말은 {best}{where}이 낫습니다 — 비·눈 예보 지점이 "
+           f"토 {wet_sat}곳, 일 {wet_sun}곳입니다")
     cards = f'''<div class="card" id="s1">
   {'<img src="%s" style="position:absolute;left:0;top:0;width:1080px;height:640px;object-fit:cover">' % rel if rel else ''}
   <div class="m sans mast" style="top:690px">SANKIT<i>산킷</i></div>
@@ -219,8 +236,10 @@ def write_post(outdir, D):
   <div class="m sans kicker" style="top:176px">{best} 기준</div>
   <div class="m h2" style="top:218px;font-size:60px">가장 추운 곳과<br>가장 따뜻한 곳</div>
   <div class="m" style="top:420px">{tbl(D['cold'])}<div style="height:34px"></div>{tbl(D['warm'])}</div>
-  <div class="m rule" style="top:1090px;opacity:.14"></div>
-  <div class="m lede" style="top:1140px">해는 {D['sse'] or '17시대'}에 집니다. 돌아올 시각부터 정하십시오.</div>
+  <div class="m rule" style="top:980px;opacity:.14"></div>
+  <div class="m sans kicker" style="top:1120px">산킷 한 줄</div>
+  <div class="m lede" style="top:1160px;opacity:1">{one}.</div>
+  <div class="m lede" style="top:1010px">해는 {D['sse'] or '17시대'}에 집니다. 돌아올 시각부터 정하십시오.</div>
   <div class="foot sans"><span>주말 정상 날씨</span><span>기상청 산악예보</span></div>
 </div>
 '''
@@ -241,11 +260,13 @@ def write_post(outdir, D):
         f"{best} 기준으로 가장 추운 곳은 {cold_s}이고, 가장 따뜻한 곳은 {warm_s}입니다.\n\n"
         f"해는 {D['sse'] or '17시대'}에 집니다. 마감 시각이 아니라 돌아올 시각부터 "
         f"정하고 출발 시각을 거꾸로 잡으십시오.\n\n"
+        f"산킷 한 줄: {one}.\n\n"
         f"어디로 가시나요 — 댓글로 알려 주시면 그 산 예보를 더 찾아 드리겠습니다.\n\n"
         f"출처: 기상청 산악예보(정상부) {D['base'][4:6]}.{D['base'][6:8]} 발표\n"
         + (f"사진: {cred}\n" if cred else '')
         + "\n#주말산행 #겨울산행 #산악예보 #등산 #설악산 #지리산")
     json.dump({'type': 'weekly', 'role': 'broad', 'format': 'A', 'hook': 'number',
+               'one_line': one,
                'series': '주말 정상 날씨', 'region': '국내', 'caption': cap,
                'tags': [], 'card_tags': {},
                '보낼 사람': '이번 주말 산에 갈지 말지 정하는 사람에게 — 어느 날 어디가 나은지 숫자로',
@@ -259,10 +280,11 @@ def next_no():
     import glob
     ns = []
     for f in glob.glob(os.path.join(ROOT, 'queue/*/slot*/kit.html')):
-        m = re.search(r'class="lab">KIT (\d+)', open(f, encoding='utf-8').read())
-        if m:
+        # 옛 틀(class="lab">KIT 0NN)과 종이 틀(<span>KIT 0NN</span>) 모두 센다.
+        # 옛 정규식은 종이 틀을 못 읽어 12-18 주말 글이 이미 쓴 번호(98)를 받았다.
+        for m in re.finditer(r'KIT (\d{2,3})\b', open(f, encoding='utf-8').read()):
             ns.append(int(m.group(1)))
-    return (max(ns) + 1) if ns else 1
+    return '%03d' % ((max(ns) + 1) if ns else 1)
 
 
 if __name__ == '__main__':
