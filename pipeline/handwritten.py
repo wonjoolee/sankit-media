@@ -30,9 +30,8 @@ FLAGS = {'🇰🇷': '한국', '🇺🇸': '미국', '🇬🇧': '영국', '🇩
 BRAND = {
     'sankit': dict(
         name='산킷', mark='SANKIT', handle='@sankitmag',
-        hello=['안녕하세요', '산킷입니다'],
-        intro=lambda d: [f'{d.month}월 {d.day}일 {WD[d.weekday()]}요일 아침,',
-                         '오늘은 소식을 편지로 전해 볼게요'],
+        hello=['안녕하세요', '산킷 인스타그램 담당자입니다'],
+        intro=lambda d: [f'{d.month}월 {d.day}일 {WD[d.weekday()]}요일, 오늘의 소식입니다'],
         close=lambda d: (['주말 산행 계획 세우실 때', '저장해 두고 꺼내 보세요'] if d.weekday() == 4 else
                          ['산에 가시기 전에', '공식 공지 한 번만 더 확인하시고'] if d.weekday() in (5, 6) else
                          ['오늘도 추운 아침이에요', '산에 가시는 분들은 공식 공지']) + (
@@ -42,13 +41,16 @@ BRAND = {
         doodle='mountain'),
     'mukit': dict(
         name='뮤킷', mark='MUKIT', handle='@mukitmag',
-        hello=['안녕하세요', '뮤킷입니다'],
-        intro=lambda d: [f'{d.month}월 {d.day}일 {WD[d.weekday()]}요일 아침,',
-                         '오늘은 소리 소식을 편지로 전해 볼게요'],
+        hello=['안녕하세요', '뮤킷 인스타그램 담당자입니다'],
+        intro=lambda d: [f'{d.month}월 {d.day}일 {WD[d.weekday()]}요일, 오늘의 소리 소식입니다'],
         close=lambda d: (['주말에 들을 공연 고르실 때', '저장해 두고 꺼내 보세요'] if d.weekday() == 4 else
                          ['오늘도 좋은 소리', '많이 들으시는 하루 되세요']),
         sign='뮤킷 드림', sec={}, first_sec='', doodle='note'),
 }
+
+LETTER2 = ['갑작스러운 편지에 많이 놀라실 것 같아 조심스럽지만,',
+           '제 손으로 직접 여러분께 전하고 싶은',
+           '좋은 소식이 있어 이렇게 펜을 듭니다']
 
 DOODLE = {
     'mountain': '<svg class="dd" viewBox="0 0 90 46" width="90" height="46"><path d="M3 42 L26 12 L37 26 L52 6 L86 42" fill="none" stroke="#1b1b1d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 15 L52 6 L58 14" fill="none" stroke="#1b1b1d" stroke-width="2.4" stroke-linecap="round"/></svg>',
@@ -85,6 +87,8 @@ def clean(line):
 
 def blocks(lines, d0, b, for_reel=False):
     out = [('p', l) for l in b['hello']] + [('gap', '')]
+    # 운영자 지시 2026-12-17: 둘째 문단까지 제로그램 편지 그대로
+    out += [('p', l) for l in LETTER2] + [('gap', '')]
     out += [('p', l) for l in b['intro'](d0)] + [('gap', '')]
     if b['first_sec'] and lines and not lines[0].startswith('## '):
         out.append(('sec', b['first_sec']))
@@ -97,8 +101,9 @@ def blocks(lines, d0, b, for_reel=False):
         n += 1
         out.append(('item', f'<span class="n">{n}.</span>{clean(l)}'))
     out.append(('gap', ''))
-    out += [('p', l) for l in b['close'](d0)]
-    out.append(('sign', b['sign'] + ' ' + DOODLE[b['doodle']]))
+    # 맺음말과 서명은 한 덩어리 — 장이 넘어가도 갈라지지 않는다
+    out.append(('close', '<br>'.join(b['close'](d0)) +
+                '<div class="sign">' + b['sign'] + ' ' + DOODLE[b['doodle']] + '</div>'))
     return out
 
 
@@ -118,6 +123,8 @@ body{{background:#999;width:{W + 80}px;padding:40px}}
     word-break:keep-all;overflow-wrap:break-word}}
 .bd div{{margin:0}}
 .p,.item,.sec,.sign{{transform-origin:left center}}
+.p,.close{{white-space:nowrap}}
+.close{{line-height:1.5}}
 .gap{{height:{int(fs * .62)}px}}
 .item{{padding-left:1.15em;text-indent:-1.15em;margin:0 0 {int(fs * .2)}px}}
 .n{{display:inline-block;width:1.15em;text-indent:0}}
@@ -144,6 +151,11 @@ async function run(){{
 const ms=document.createElement('div');ms.style.cssText='position:absolute;left:-9999px;font-family:"Nanum Pen Script"';
 ms.innerHTML=BL.map(x=>x[1]).join(' ')+' 0123456789.,·—';document.body.appendChild(ms);
 await document.fonts.ready;await new Promise(r=>setTimeout(r,300));await document.fonts.ready;ms.remove();
+// 편지 문장(.p)은 줄을 바꾸지 않는다 — 가장 긴 줄이 들어가도록 글씨 크기를 맞춘다
+{{const t=page();const tp=t.parentNode;BL.filter(x=>x[0]==='p').forEach(([k,h],i)=>t.appendChild(mk(k,h,i)));
+ let f=parseFloat(getComputedStyle(t).fontSize);
+ while([...t.children].some(c=>c.scrollWidth>t.clientWidth)&&f>30){{f-=1;t.style.fontSize=f+'px'}}
+ document.styleSheets[0].insertRule('.bd{{font-size:'+f+'px !important}}',document.styleSheets[0].cssRules.length);tp.remove()}}
 if(MODE==='pages'){{
   let bd=page();
   BL.forEach(([k,h],i)=>{{
@@ -167,7 +179,7 @@ if(MODE==='pages'){{
     BL.slice(0,s).forEach(([k,h],i)=>bd.appendChild(mk(k,h,i)))}}
   // 마지막 장면이 넘치면 모든 장면의 글씨를 조금씩 줄인다
   const last=document.getElementById('f'+BL.length).querySelector('.bd');let fs=parseFloat(getComputedStyle(last).fontSize);
-  while(last.scrollHeight>last.clientHeight+1&&fs>34){{fs-=2;document.querySelectorAll('.bd').forEach(b=>b.style.fontSize=fs+'px')}}
+  while(last.scrollHeight>last.clientHeight+1&&fs>30){{fs-=2;document.querySelectorAll('.bd').forEach(b=>b.style.setProperty('font-size',fs+'px','important'))}}
 }}
 document.title='ready:'+document.querySelectorAll('.pg').length;
 }}
@@ -245,7 +257,7 @@ def make_reel(frames, out, rb):
     kinds = ['start'] + [k for k, _ in rb if k != 'gap']
     hold = []
     for k in kinds:
-        hold.append(1.2 if k == 'start' else 2.4 if k == 'item' else 3.4 if k == 'sign' else 1.5)
+        hold.append(1.2 if k == 'start' else 2.4 if k == 'item' else 3.6 if k == 'close' else 1.5)
     hold[-1] += 1.6
     T = 0.85                                  # 한 단락이 쓰이는 시간
     args = ['ffmpeg', '-v', 'error', '-y']
