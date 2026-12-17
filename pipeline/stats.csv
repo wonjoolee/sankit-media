@@ -192,22 +192,22 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-14,slot1,reel,산킷 뉴스 12월 14일 월요일 ⛰️,,broad,E,,7,0,,,,08:01
 2026-12-14,slot2,carousel,상판이 스테인리스인 스키가 있습니다,gear,deep,A,statement,5,0,,,,12:10
 2026-12-14,slot2,reel,상판이 스테인리스인 스키가 있습니다,gear,deep,A,statement,4,0,,,,12:10
-2026-12-14,slot3,carousel,"내일, 산불통제가 끝납니다",guide,broad,A,number,18,0,,,,21:01
+2026-12-14,slot3,carousel,"내일, 산불통제가 끝납니다",guide,broad,A,number,19,0,,,,21:01
 2026-12-14,slot3,reel,"내일, 산불통제가 끝납니다",guide,broad,A,number,15,0,,,,21:01
-2026-12-14,slot4,carousel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,11,0,,,,10:02
+2026-12-14,slot4,carousel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,12,0,,,,10:02
 2026-12-14,slot4,reel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,7,0,,,,10:02
-2026-12-15,slot2,carousel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,7,0,,,,21:06
+2026-12-15,slot2,carousel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,8,0,,,,21:06
 2026-12-15,slot2,reel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,10,0,,,,21:06
-2026-12-15,slot4,carousel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,10,0,,,,20:18
+2026-12-15,slot4,carousel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,11,0,,,,20:18
 2026-12-15,slot4,reel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,8,0,,,,20:18
 2026-12-16,slot1,carousel,산킷 뉴스 12월 16일 수요일 ⛰️,,broad,E,,7,0,,,,08:02
 2026-12-16,slot1,reel,산킷 뉴스 12월 16일 수요일 ⛰️,,broad,E,,5,0,,,,08:02
-2026-12-16,slot2,carousel,"아이젠 두고 왔다면, 국립공원에서 빌린다 (KIT 097)",guide,broad,E,number,10,0,,,,12:11
-2026-12-16,slot2,reel,"아이젠 두고 왔다면, 국립공원에서 빌린다 (KIT 097)",guide,broad,E,number,4,0,,,,12:11
-2026-12-16,slot4,carousel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,13,0,,,,10:01
+2026-12-16,slot2,carousel,"아이젠 두고 왔다면, 국립공원에서 빌린다 (KIT 097)",guide,broad,E,number,11,0,,,,12:11
+2026-12-16,slot2,reel,"아이젠 두고 왔다면, 국립공원에서 빌린다 (KIT 097)",guide,broad,E,number,5,0,,,,12:11
+2026-12-16,slot4,carousel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,14,0,,,,10:01
 2026-12-16,slot4,reel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,4,0,,,,10:01
-2026-12-17,slot1,carousel,산킷 뉴스 12월 17일 목요일 ⛰️,,broad,E,,2,0,,,,08:00
-2026-12-17,slot1,reel,산킷 뉴스 12월 17일 목요일 ⛰️,,broad,E,,3,0,,,,08:00
-2026-12-17,slot2,carousel,"눈이 줄어든 게 아니라, 눈 쌓이는 곳이 좁아졌습니다 (KIT 098)",article,broad,A,statement,0,0,,,,12:13
-2026-12-17,slot4,carousel,"설악산 -4도, 장산 10도",weather,broad,A,statement,2,0,,,,10:00
-2026-12-17,slot4,reel,"설악산 -4도, 장산 10도",weather,broad,A,statement,1,0,,,,10:00
+2026-12-17,slot1,carousel,산킷 뉴스 12월 17일 목요일 ⛰️,,broad,E,,6,0,,,,08:00
+2026-12-17,slot1,reel,산킷 뉴스 12월 17일 목요일 ⛰️,,broad,E,,6,0,,,,08:00
+2026-12-17,slot2,carousel,"눈이 줄어든 게 아니라, 눈 쌓이는 곳이 좁아졌습니다 (KIT 098)",article,broad,A,statement,3,0,,,,12:13
+2026-12-17,slot4,carousel,"설악산 -4도, 장산 10도",weather,broad,A,statement,5,0,,,,10:00
+2026-12-17,slot4,reel,"설악산 -4도, 장산 10도",weather,broad,A,statement,2,0,,,,10:00
