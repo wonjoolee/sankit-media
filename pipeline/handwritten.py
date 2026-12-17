@@ -118,7 +118,7 @@ body{{background:#999;width:{W + 80}px;padding:40px}}
 .pg{{width:{W}px;height:{H}px;position:relative;overflow:hidden;margin-bottom:40px;
     background:#fdfcf9;
     background-image:radial-gradient(rgba(0,0,0,.018) 1px,transparent 1px);background-size:5px 5px}}
-.bd{{position:absolute;left:108px;right:96px;top:{top}px;bottom:{bottom}px;overflow:hidden;
+.bd{{position:absolute;left:108px;right:66px;padding-right:30px;top:{top}px;bottom:{bottom}px;overflow:hidden;
     font-family:'Nanum Pen Script';color:#1b1b1d;font-size:{fs}px;line-height:1.34;letter-spacing:.5px;
     word-break:keep-all;overflow-wrap:break-word}}
 .bd div{{margin:0}}
@@ -133,16 +133,38 @@ body{{background:#999;width:{W + 80}px;padding:40px}}
 .sec::before{{content:'— '}}.sec::after{{content:' —'}}
 .sign{{margin-top:{int(fs * .3)}px;padding-left:38%;white-space:nowrap}}
 .dd{{vertical-align:-6px;margin-left:10px}}
-u{{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;
-   text-decoration-color:rgba(27,27,29,.75)}}
+u{{text-decoration:none;padding-bottom:6px;background-repeat:no-repeat;background-position:0 100%;background-size:100% 12px}}
+u.u0{{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'><path d='M1 7 C 20 5, 45 8, 70 6 S 95 5, 99 7' fill='none' stroke='%231b1b1d' stroke-opacity='.8' stroke-width='1.7' stroke-linecap='round' vector-effect='non-scaling-stroke'/></svg>")}}
+u.u1{{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'><path d='M2 6 C 25 8, 50 4, 75 7 S 92 8, 98 5' fill='none' stroke='%231b1b1d' stroke-opacity='.8' stroke-width='1.9' stroke-linecap='round' vector-effect='non-scaling-stroke'/></svg>")}}
+u.u2{{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 12' preserveAspectRatio='none'><path d='M0 8 C 30 6, 55 7, 80 5 L 99 4' fill='none' stroke='%231b1b1d' stroke-opacity='.8' stroke-width='1.6' stroke-linecap='round' vector-effect='non-scaling-stroke'/></svg>")}}
+.w{{display:inline-block;white-space:nowrap;text-indent:0}}
+.c{{display:inline-block;text-indent:0}}
+.bd{{text-shadow:0 0 .6px rgba(27,27,29,.55)}}
 .ft{{position:absolute;left:108px;right:96px;bottom:{max(40, bottom - 92)}px;display:flex;justify-content:space-between;
      font:500 19px/1 'DejaVu Sans Mono',monospace;letter-spacing:3px;color:#9a978f}}
 </style></head><body><div id="root"></div>
 <script>
 const BL={data}, MODE="{mode}", MARK="{b['mark']}", HANDLE="{b['handle']}", DT="{d0.month:02d}.{d0.day:02d}";
 function rnd(i){{const x=Math.sin(i*99.13+7.7)*43758.5453;return x-Math.floor(x)}}
-function mk(k,h,i){{const d=document.createElement('div');d.className=k;d.innerHTML=h;
-  if(k!=='gap'){{d.style.transform=`rotate(${{((rnd(i)-.5)*.7).toFixed(2)}}deg) translateX(${{((rnd(i+3)-.5)*8).toFixed(1)}}px)`}}return d}}
+// 글자마다 조금씩 다르게 — 기울기·높이·크기·잉크 농도 (같은 날은 같은 모양)
+let SEED=1;function r2(){{SEED=(SEED*16807)%2147483647;return SEED/2147483647}}
+function inkify(root,i){{SEED=1000+i*7919;
+  const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const ns=[];while(tw.nextNode())ns.push(tw.currentNode);
+  ns.forEach(n=>{{if(n.parentNode.closest&&n.parentNode.closest('svg'))return;
+    const f=document.createDocumentFragment();
+    n.nodeValue.split(/( )/).forEach(w=>{{if(w===' '||w===''){{f.appendChild(document.createTextNode(w));return}}
+      const ws=document.createElement('span');ws.className='w';
+      [...w].forEach(ch=>{{const c=document.createElement('span');c.className='c';c.textContent=ch;
+        const rot=(r2()-.5)*5, y=(r2()-.5)*3.2, sc=.95+r2()*.1, op=.82+r2()*.18;
+        c.style.transform=`translateY(${{y.toFixed(1)}}px) rotate(${{rot.toFixed(1)}}deg) scale(${{sc.toFixed(2)}})`;
+        c.style.opacity=op.toFixed(2);
+        if(r2()<.12)c.style.marginLeft=((r2()-.4)*3).toFixed(1)+'px';
+        ws.appendChild(c)}});f.appendChild(ws)}});
+    n.parentNode.replaceChild(f,n)}});
+  root.querySelectorAll('u').forEach((u,j)=>u.className='u'+((i+j)%3));
+  return root}}
+function mk(k,h,i){{const d=document.createElement('div');d.className=k;d.innerHTML=h;inkify(d,i);
+  if(k!=='gap'){{d.style.transform=`rotate(${{((rnd(i)-.5)*1.3).toFixed(2)}}deg) translateX(${{(4+rnd(i+3)*12).toFixed(1)}}px)`}}return d}}
 const root=document.getElementById('root');
 function page(){{const p=document.createElement('div');p.className='pg';
   p.innerHTML='<div class="bd"></div><div class="ft"><span>'+MARK+' · NEWS '+DT+'</span><span class="pn"></span></div>';
