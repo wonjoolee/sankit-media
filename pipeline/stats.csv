@@ -202,7 +202,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-15,slot4,reel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,8,0,,,,20:18
 2026-12-16,slot1,carousel,산킷 뉴스 12월 16일 수요일 ⛰️,,broad,E,,7,0,,,,08:02
 2026-12-16,slot1,reel,산킷 뉴스 12월 16일 수요일 ⛰️,,broad,E,,5,0,,,,08:02
-2026-12-16,slot2,carousel,"아이젠 두고 왔다면, 국립공원에서 빌린다 (KIT 097)",guide,broad,E,number,12,0,,,,12:11
+2026-12-16,slot2,carousel,"아이젠 두고 왔다면, 국립공원에서 빌린다 (KIT 097)",guide,broad,E,number,13,0,,,,12:11
 2026-12-16,slot2,reel,"아이젠 두고 왔다면, 국립공원에서 빌린다 (KIT 097)",guide,broad,E,number,5,0,,,,12:11
 2026-12-16,slot4,carousel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,15,0,,,,10:01
 2026-12-16,slot4,reel,오늘 산에 내리는 건 눈이 아니라 비입니다,weather,broad,A,statement,4,0,,,,10:01
@@ -215,7 +215,6 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-18,slot1,carousel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,1,0,,,,08:01
 2026-12-18,slot1,reel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,1,0,,,,08:01
 2026-12-18,slot2,carousel,두루미 보러 철원 15km를 걷습니다 (KIT 100),guide,broad,E,statement,2,0,,,,12:12
-2026-12-18,slot3,carousel,"12.19~20 주말, 토요일입니다",weekly,broad,A,number,1,0,,,,21:00
-2026-12-18,slot3,reel,"12.19~20 주말, 토요일입니다",weekly,broad,A,number,0,0,,,,21:00
+2026-12-18,slot3,carousel,"12.19~20 주말, 토요일입니다",weekly,broad,A,number,1,0,,,,21:02
 2026-12-18,slot4,carousel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,3,0,,,,10:01
 2026-12-18,slot4,reel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,5,0,,,,10:01
