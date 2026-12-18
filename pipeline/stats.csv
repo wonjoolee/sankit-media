@@ -103,10 +103,10 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-25,slot2,carousel,KIT 016 · SANKIT GUIDE,,broad,E,,,,,,,13:46
 2026-11-25,slot2,reel,KIT 016 · SANKIT GUIDE,,broad,E,,,,,,,13:46
 2026-11-25,slot3,carousel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,,,,,,21:50
-2026-11-25,slot3,reel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,29,0,,,,21:50
+2026-11-25,slot3,reel,"출발 전 5분, 타이어부터 (KIT 069)",,broad,E,,,,,,,21:50
 2026-11-25,slot4,carousel,산킷 뉴스 11월 25일 수요일 ⛰️,,broad,E,,,,,,,08:19
 2026-11-26,slot1,carousel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,,,,,,09:38
-2026-11-26,slot1,reel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,7,0,,,,09:38
+2026-11-26,slot1,reel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,,,,,,09:38
 2026-11-26,slot2,carousel,KIT 020 · SANKIT GUIDE,,broad,E,,,,,,,12:57
 2026-11-26,slot2,reel,KIT 020 · SANKIT GUIDE,,broad,E,,4,0,,,,12:57
 2026-11-26,slot3,carousel,두꺼운 양말이 더 따뜻하지 않습니다 (KIT 071),,broad,E,,15,1,,,,20:42
@@ -211,8 +211,10 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-17,slot2,carousel,"눈이 줄어든 게 아니라, 눈 쌓이는 곳이 좁아졌습니다 (KIT 098)",article,broad,A,statement,6,0,,,,12:13
 2026-12-17,slot4,carousel,"설악산 -4도, 장산 10도",weather,broad,A,statement,7,0,,,,10:00
 2026-12-17,slot4,reel,"설악산 -4도, 장산 10도",weather,broad,A,statement,3,0,,,,10:00
-2026-12-17,slot6,carousel,산킷 인스타그램 담당자의 편지 ✉️,,broad,E,,3,0,,,,19:28
-2026-12-18,slot1,carousel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,0,0,,,,08:01
-2026-12-18,slot1,reel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,0,0,,,,08:01
-2026-12-18,slot4,carousel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,2,0,,,,10:01
-2026-12-18,slot4,reel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,0,0,,,,10:01
+2026-12-17,slot6,carousel,산킷 인스타그램 담당자의 편지 ✉️,,broad,E,,4,0,,,,19:28
+2026-12-18,slot1,carousel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,1,0,,,,08:01
+2026-12-18,slot1,reel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,1,0,,,,08:01
+2026-12-18,slot2,carousel,두루미 보러 철원 15km를 걷습니다 (KIT 100),guide,broad,E,statement,0,0,,,,12:10
+2026-12-18,slot2,reel,두루미 보러 철원 15km를 걷습니다 (KIT 100),guide,broad,E,statement,0,0,,,,12:10
+2026-12-18,slot4,carousel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,3,0,,,,10:01
+2026-12-18,slot4,reel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,2,0,,,,10:01
