@@ -109,9 +109,9 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-26,slot1,reel,산킷 뉴스 11월 26일 목요일 ⛰️,,broad,E,,,,,,,09:38
 2026-11-26,slot2,carousel,KIT 020 · SANKIT GUIDE,,broad,E,,,,,,,12:57
 2026-11-26,slot2,reel,KIT 020 · SANKIT GUIDE,,broad,E,,,,,,,12:57
-2026-11-26,slot3,carousel,두꺼운 양말이 더 따뜻하지 않습니다 (KIT 071),,broad,E,,15,1,,,,20:42
+2026-11-26,slot3,carousel,두꺼운 양말이 더 따뜻하지 않습니다 (KIT 071),,broad,E,,,,,,,20:42
 2026-11-26,slot4,carousel,"올해 마지막 캠핑 페스티벌, 할인은 오늘까지 (KIT 070)",,broad,E,,,,,,,09:41
-2026-11-26,slot5,carousel,"고카프, 내일 10시에 엽니다 — 그리고 정정합니다 (KIT 073)",,broad,E,,13,0,,,,16:03
+2026-11-26,slot5,carousel,"고카프, 내일 10시에 엽니다 — 그리고 정정합니다 (KIT 073)",,broad,E,,,,,,,16:03
 2026-11-27,slot1,carousel,산킷 뉴스 11월 27일 금요일 ⛰️,,broad,E,,,,,,,07:29
 2026-11-27,slot1,reel,산킷 뉴스 11월 27일 금요일 ⛰️,,broad,E,,9,0,,,,07:29
 2026-11-27,slot2,carousel,"이번 토요일, 세계 스키장이 한꺼번에 엽니다 (KIT 075)",,broad,C,,,,,,,12:10
@@ -182,7 +182,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-11,slot5,reel,한국 슬로프엔 몇 mm가 맞나 (KIT 093),product,broad,A,question,4,0,,,,21:25
 2026-12-12,slot1,carousel,산킷 뉴스 12월 12일 토요일 ⛰️,,broad,E,,3,0,,,,08:00
 2026-12-12,slot1,reel,산킷 뉴스 12월 12일 토요일 ⛰️,,broad,E,,4,0,,,,08:00
-2026-12-12,slot4,carousel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,19,0,,,,11:31
+2026-12-12,slot4,carousel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,20,0,,,,11:31
 2026-12-12,slot4,reel,"설악산 -2도, 금정산 13도",weather,broad,A,statement,17,0,,,,11:31
 2026-12-13,slot1,carousel,산킷 뉴스 12월 13일 일요일 ⛰️,,broad,E,,9,0,,,,08:01
 2026-12-13,slot1,reel,산킷 뉴스 12월 13일 일요일 ⛰️,,broad,E,,4,0,,,,08:01
@@ -214,6 +214,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-17,slot6,carousel,산킷 인스타그램 담당자의 편지 ✉️,,broad,E,,4,0,,,,19:28
 2026-12-18,slot1,carousel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,1,0,,,,08:01
 2026-12-18,slot1,reel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,1,0,,,,08:01
-2026-12-18,slot2,carousel,두루미 보러 철원 15km를 걷습니다 (KIT 100),guide,broad,E,statement,1,0,,,,12:12
+2026-12-18,slot2,carousel,두루미 보러 철원 15km를 걷습니다 (KIT 100),guide,broad,E,statement,2,0,,,,12:12
+2026-12-18,slot3,carousel,"12.19~20 주말, 토요일입니다",weekly,broad,A,number,1,0,,,,21:00
+2026-12-18,slot3,reel,"12.19~20 주말, 토요일입니다",weekly,broad,A,number,0,0,,,,21:00
 2026-12-18,slot4,carousel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,3,0,,,,10:01
-2026-12-18,slot4,reel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,4,0,,,,10:01
+2026-12-18,slot4,reel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,5,0,,,,10:01
