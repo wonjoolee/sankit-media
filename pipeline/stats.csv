@@ -122,7 +122,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-11-29,slot1,reel,산킷 뉴스 11월 29일 일요일 ⛰️,,broad,E,,,,,,,07:29
 2026-11-29,slot5,carousel,"설악산 정상은 -8℃, 월출산 들머리는 +3℃였습니다 (KIT 077)",,broad,E,,,,,,,17:59
 2026-11-30,slot1,carousel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,,,,,,08:00
-2026-11-30,slot1,reel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,7,0,,,,08:00
+2026-11-30,slot1,reel,산킷 뉴스 11월 30일 월요일 ⛰️,,broad,E,,,,,,,08:00
 2026-11-30,slot2,carousel,"흘림골, 이제 예약 없이 걷는다 (KIT 078)",guide,broad,E,contrast,32,0,,,,22:38
 2026-12-01,slot1,carousel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,19,0,,,,21:00
 2026-12-01,slot1,reel,산킷 뉴스 12월 1일 화요일 ⛰️,,broad,E,,6,0,,,,21:00
@@ -211,14 +211,14 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-17,slot2,carousel,"눈이 줄어든 게 아니라, 눈 쌓이는 곳이 좁아졌습니다 (KIT 098)",article,broad,A,statement,7,0,,,,12:13
 2026-12-17,slot4,carousel,"설악산 -4도, 장산 10도",weather,broad,A,statement,8,0,,,,10:00
 2026-12-17,slot4,reel,"설악산 -4도, 장산 10도",weather,broad,A,statement,3,0,,,,10:00
-2026-12-17,slot6,carousel,산킷 인스타그램 담당자의 편지 ✉️,,broad,E,,5,0,,,,19:28
-2026-12-18,slot1,carousel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,4,0,,,,08:01
+2026-12-17,slot6,carousel,산킷 인스타그램 담당자의 편지 ✉️,,broad,E,,6,0,,,,19:28
+2026-12-18,slot1,carousel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,5,0,,,,08:01
 2026-12-18,slot1,reel,산킷 뉴스 12월 18일 금요일 ⛰️,,broad,E,,2,0,,,,08:01
-2026-12-18,slot2,carousel,두루미 보러 철원 15km를 걷습니다 (KIT 100),guide,broad,E,statement,3,0,,,,12:12
-2026-12-18,slot3,carousel,"12.19~20 주말, 토요일입니다",weekly,broad,A,number,7,0,,,,21:02
-2026-12-18,slot4,carousel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,4,0,,,,10:01
+2026-12-18,slot2,carousel,두루미 보러 철원 15km를 걷습니다 (KIT 100),guide,broad,E,statement,4,0,,,,12:12
+2026-12-18,slot3,carousel,"12.19~20 주말, 토요일입니다",weekly,broad,A,number,8,0,,,,21:02
+2026-12-18,slot4,carousel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,5,0,,,,10:01
 2026-12-18,slot4,reel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,5,0,,,,10:01
-2026-12-19,slot1,carousel,산킷 뉴스 12월 19일 토요일 ⛰️,,broad,E,,0,0,,,,08:00
+2026-12-19,slot1,carousel,산킷 뉴스 12월 19일 토요일 ⛰️,,broad,E,,1,0,,,,08:00
 2026-12-19,slot1,reel,산킷 뉴스 12월 19일 토요일 ⛰️,,broad,E,,3,0,,,,08:00
-2026-12-19,slot4,carousel,"설악산 -6도, 봉명산 9도",weather,broad,A,statement,0,0,,,,10:00
+2026-12-19,slot4,carousel,"설악산 -6도, 봉명산 9도",weather,broad,A,statement,1,0,,,,10:00
 2026-12-19,slot4,reel,"설악산 -6도, 봉명산 9도",weather,broad,A,statement,3,0,,,,10:00
