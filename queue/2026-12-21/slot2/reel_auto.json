@@ -1,0 +1,21 @@
+{
+ "mode": "own",
+ "credit": "PHOTO · Sadopaul · CC BY 4.0 · Wikimedia Commons",
+ "scenes": [
+  {
+   "img": "/home/runner/work/sankit-media/sankit-media/assets/commons/한라산_signpost_at_the_top_of_hallasan_2025_01.jpg",
+   "sec": 5.5,
+   "kick": "SANKIT · KIT 101",
+   "lines": [
+    "새해 첫날 한라산은 새벽",
+    "1시에 열린다"
+   ]
+  },
+  {
+   "img": "/home/runner/work/sankit-media/sankit-media/assets/commons/한라산_설경_snowy_view_of_hallasan_baekrokdam.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  }
+ ]
+}
