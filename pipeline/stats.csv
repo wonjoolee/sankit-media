@@ -129,8 +129,8 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-01,slot2,carousel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,,,,,,22:25
 2026-12-01,slot2,reel,체르마트에서 스키 타고 이탈리아까지 넘어간다 (KIT 080),guide,broad,E,place,,,,,,22:25
 2026-12-02,slot1,carousel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,,,,,,08:12
-2026-12-02,slot1,reel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,7,0,,,,08:12
-2026-12-02,slot2,carousel,"미국 650달러 재킷, 한국에선 아직 안 보인다 (KIT 081)",product,narrow,A,number,12,0,,,,12:17
+2026-12-02,slot1,reel,산킷 뉴스 12월 2일 수요일 ⛰️,,broad,E,,,,,,,08:12
+2026-12-02,slot2,carousel,"미국 650달러 재킷, 한국에선 아직 안 보인다 (KIT 081)",product,narrow,A,number,,,,,,12:17
 2026-12-02,slot3,carousel,브라질 선수가 1위로 비버크릭에 간다 (KIT 082),news,broad,C,number,11,0,,,,21:08
 2026-12-03,slot1,carousel,산킷 뉴스 12월 3일 목요일 ⛰️,,broad,E,,,,,,,08:08
 2026-12-03,slot1,reel,산킷 뉴스 12월 3일 목요일 ⛰️,,broad,E,,8,0,,,,08:08
@@ -224,8 +224,10 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-19,slot4,reel,"설악산 -6도, 봉명산 9도",weather,broad,A,statement,4,0,,,,10:00
 2026-12-20,slot1,carousel,산킷 뉴스 12월 20일 일요일 ⛰️,,broad,E,,4,0,,,,08:01
 2026-12-20,slot1,reel,산킷 뉴스 12월 20일 일요일 ⛰️,,broad,E,,1,0,,,,08:01
-2026-12-20,slot4,carousel,"설악산 -6도, 봉명산 8도",weather,broad,A,statement,5,0,,,,10:02
+2026-12-20,slot4,carousel,"설악산 -6도, 봉명산 8도",weather,broad,A,statement,6,0,,,,10:02
 2026-12-21,slot2,carousel,새해 첫날 한라산은 새벽 1시에 열린다 (KIT 101),guide,broad,E,number,14,1,,,,12:16
 2026-12-21,slot2,reel,새해 첫날 한라산은 새벽 1시에 열린다 (KIT 101),guide,broad,E,number,6,0,,,,12:16
 2026-12-21,slot4,carousel,정상 10곳 중 8곳이 영하입니다,weather,broad,A,statement,4,0,,,,10:02
 2026-12-21,slot4,reel,정상 10곳 중 8곳이 영하입니다,weather,broad,A,statement,10,0,,,,10:02
+2026-12-22,slot1,carousel,산킷 뉴스 12월 22일 화요일 ⛰️,,broad,E,,0,0,,,,08:01
+2026-12-22,slot1,reel,산킷 뉴스 12월 22일 화요일 ⛰️,,broad,E,,0,0,,,,08:01
