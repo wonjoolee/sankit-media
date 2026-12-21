@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T00:34:50.335938+09:00",
+ "fetched_at": "2026-12-21T18:08:45.428801+09:00",
  "data": [
   {
    "title": "가경 터미널시장",
@@ -513,6 +513,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "간월산",
+   "addr1": "울산광역시 울주군 상북면 간월산길 614",
+   "areacode": "",
+   "contentid": "128213",
+   "contenttypeid": "12"
+  },
+  {
    "title": "간절곶",
    "addr1": "울산광역시 울주군 서생면 간절곶1길 39-2",
    "areacode": "",
@@ -566,6 +573,13 @@
    "addr1": "전남광주통합특별시 광산구 사암로383번길 25 (하남동)",
    "areacode": "",
    "contentid": "4158945",
+   "contenttypeid": "39"
+  },
+  {
+   "title": "갈비구락부",
+   "addr1": "울산광역시 울주군 삼남읍 남상평2길 34-12",
+   "areacode": "",
+   "contentid": "719757",
    "contenttypeid": "39"
   },
   {
@@ -3502,6 +3516,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "경주 재매정",
+   "addr1": "경상북도 경주시 교동",
+   "areacode": "",
+   "contentid": "250266",
+   "contenttypeid": "12"
+  },
+  {
    "title": "경주 중앙시장",
    "addr1": "경상북도 경주시 금성로 295",
    "areacode": "",
@@ -4902,6 +4923,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "고창청보리밭 축제",
+   "addr1": "전북특별자치도 고창군 공음면 학원농장길 150",
+   "areacode": "",
+   "contentid": "511801",
+   "contenttypeid": "15"
+  },
+  {
    "title": "고창풍천장어금정",
    "addr1": "서울특별시 종로구 대학로2길 38 (종로5가)",
    "areacode": "",
@@ -5285,6 +5313,13 @@
    "areacode": "",
    "contentid": "2647687",
    "contenttypeid": "28"
+  },
+  {
+   "title": "골든비즈니스호텔",
+   "addr1": "경상남도 진주시 에나로 101 (충무공동)",
+   "areacode": "",
+   "contentid": "3081232",
+   "contenttypeid": "32"
   },
   {
    "title": "골든튤립 호텔 남강",
@@ -18986,6 +19021,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "동촌유원지",
+   "addr1": "대구광역시 동구 효목동",
+   "areacode": "",
+   "contentid": "126128",
+   "contenttypeid": "12"
+  },
+  {
    "title": "동축산(염포전망대)",
    "addr1": "울산광역시 북구 염포동 산50",
    "areacode": "",
@@ -20736,6 +20778,13 @@
    "contenttypeid": "12"
   },
   {
+   "title": "라이즈오토그래프컬렉션",
+   "addr1": "서울특별시 마포구 양화로 130 (서교동)",
+   "areacode": "",
+   "contentid": "2905416",
+   "contenttypeid": "32"
+  },
+  {
    "title": "라이크 슬로우 비트",
    "addr1": "전남광주통합특별시 해남군 북일면 오소재로 174-20",
    "areacode": "",
@@ -20951,55 +21000,6 @@
    "areacode": "",
    "contentid": "2924673",
    "contenttypeid": "39"
-  },
-  {
-   "title": "랄프로렌 현대백화점 미아점",
-   "addr1": "서울특별시 성북구 동소문로 315 (길음동)",
-   "areacode": "",
-   "contentid": "3305890",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "랄프로렌칠드런 신세계백화점 타임스퀘어점",
-   "addr1": "서울특별시 영등포구 영중로 9 (영등포동4가)",
-   "areacode": "",
-   "contentid": "3305549",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "랑방 현대프리미엄아울렛 김포점",
-   "addr1": "경기도 김포시 고촌읍 아라육로152번길 100",
-   "areacode": "",
-   "contentid": "2910635",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "랑방컬렉션 현대프리미엄아울렛 김포점",
-   "addr1": "경기도 김포시 고촌읍 아라육로152번길 100",
-   "areacode": "",
-   "contentid": "2908230",
-   "contenttypeid": "38"
-  },
-  {
-   "title": "래미안 갤러리",
-   "addr1": "서울특별시 송파구 충민로 17 (문정동)",
-   "areacode": "",
-   "contentid": "1845434",
-   "contenttypeid": "14"
-  },
-  {
-   "title": "래원",
-   "addr1": "강원특별자치도 강릉시 동부시장길 9 (옥천동)",
-   "areacode": "",
-   "contentid": "3533850",
-   "contenttypeid": "39"
-  },
-  {
-   "title": "래핑차일드 현대백화점 미아점",
-   "addr1": "서울특별시 성북구 동소문로 315 (길음동)",
-   "areacode": "",
-   "contentid": "3305851",
-   "contenttypeid": "38"
   }
  ]
 }
