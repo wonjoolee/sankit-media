@@ -11,6 +11,18 @@ WD = ['월','화','수','목','금','토','일']
 
 # 2026-11-28 운영자 지시: 뉴스 배경을 매일 다르게 — 운영자 드라이브의 산·스키장 사진(assets/news_bg).
 # 날짜로 고르므로 같은 날은 같은 사진, 다음 날은 다음 사진(사진 수만큼 돌고 반복).
+def _bright(path, floor=115):
+    """2026-12-22: 어두운 배경은 그림자 덮개(shade)까지 얹히면 표지의 55% 이상이 검게 돼
+    post_check(58절)에 걸린다. 12-21 뉴스가 bg27(평균 밝기 91)로 하루 종일 보류돼 못 나갔다.
+    원본 평균 밝기가 floor 아래인 사진은 뉴스 배경으로 쓰지 않는다."""
+    try:
+        from PIL import Image
+        h = Image.open(path).convert('L').resize((200, 250)).histogram()
+        return sum(i * c for i, c in enumerate(h)) / float(sum(h)) >= floor
+    except Exception:
+        return True
+
+
 def pick_bg(d0, outdir, lead=''):
     """표지 배경. 머리기사에 산 이름이 있으면 그 산 사진을 쓴다 (EDITORIAL 58-1).
 
@@ -25,7 +37,7 @@ def pick_bg(d0, outdir, lead=''):
             for ko in sorted(KO2EN, key=len, reverse=True):
                 if ko in lead:
                     hit = epp.pick_photo([ko, '겨울'])
-                    if hit:
+                    if hit and _bright(hit[1]):
                         return os.path.relpath(hit[1], outdir)
                     break
         except Exception as e:
@@ -42,6 +54,7 @@ def pick_bg(d0, outdir, lead=''):
             bgs = _w or bgs
         except Exception as e:
             print('news_bg 색인 읽기 실패:', e)
+    bgs = [b for b in bgs if _bright(b)] or bgs
     if not bgs:
         return None
     return os.path.relpath(bgs[d0.toordinal() % len(bgs)], outdir)
