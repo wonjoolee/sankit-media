@@ -233,4 +233,4 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-22,slot1,reel,산킷 뉴스 12월 22일 화요일 ⛰️,,broad,E,,2,0,,,,08:01
 2026-12-22,slot2,carousel,"국립공원 도장 96개, 여권은 5천 원 (KIT 102)",guide,broad,E,number,0,0,,,,12:13
 2026-12-22,slot4,carousel,오늘 정상 평균 3도,weather,broad,A,statement,3,0,,,,10:01
-2026-12-22,slot4,reel,오늘 정상 평균 3도,weather,broad,A,statement,2,0,,,,10:01
+2026-12-22,slot4,reel,오늘 정상 평균 3도,weather,broad,A,statement,3,0,,,,10:01
