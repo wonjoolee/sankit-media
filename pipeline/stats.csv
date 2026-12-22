@@ -198,7 +198,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-14,slot4,reel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,7,0,,,,10:02
 2026-12-15,slot2,carousel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,12,0,,,,21:06
 2026-12-15,slot2,reel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,10,0,,,,21:06
-2026-12-15,slot4,carousel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,15,0,,,,20:18
+2026-12-15,slot4,carousel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,17,0,,,,20:18
 2026-12-15,slot4,reel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,8,0,,,,20:18
 2026-12-16,slot1,carousel,산킷 뉴스 12월 16일 수요일 ⛰️,,broad,E,,9,0,,,,08:02
 2026-12-16,slot1,reel,산킷 뉴스 12월 16일 수요일 ⛰️,,broad,E,,5,0,,,,08:02
@@ -217,7 +217,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-18,slot2,carousel,두루미 보러 철원 15km를 걷습니다 (KIT 100),guide,broad,E,statement,5,0,,,,12:12
 2026-12-18,slot3,carousel,"12.19~20 주말, 토요일입니다",weekly,broad,A,number,11,0,,,,21:02
 2026-12-18,slot4,carousel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,6,0,,,,10:01
-2026-12-18,slot4,reel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,8,0,,,,10:01
+2026-12-18,slot4,reel,"한계령 -7도, 팔영산 10도",weather,broad,A,statement,9,0,,,,10:01
 2026-12-19,slot1,carousel,산킷 뉴스 12월 19일 토요일 ⛰️,,broad,E,,2,0,,,,08:00
 2026-12-19,slot1,reel,산킷 뉴스 12월 19일 토요일 ⛰️,,broad,E,,4,0,,,,08:00
 2026-12-19,slot4,carousel,"설악산 -6도, 봉명산 9도",weather,broad,A,statement,3,0,,,,10:00
@@ -227,10 +227,10 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-20,slot4,carousel,"설악산 -6도, 봉명산 8도",weather,broad,A,statement,6,0,,,,10:02
 2026-12-21,slot2,carousel,새해 첫날 한라산은 새벽 1시에 열린다 (KIT 101),guide,broad,E,number,15,1,,,,12:16
 2026-12-21,slot2,reel,새해 첫날 한라산은 새벽 1시에 열린다 (KIT 101),guide,broad,E,number,6,0,,,,12:16
-2026-12-21,slot4,carousel,정상 10곳 중 8곳이 영하입니다,weather,broad,A,statement,4,0,,,,10:02
+2026-12-21,slot4,carousel,정상 10곳 중 8곳이 영하입니다,weather,broad,A,statement,5,0,,,,10:02
 2026-12-21,slot4,reel,정상 10곳 중 8곳이 영하입니다,weather,broad,A,statement,10,0,,,,10:02
 2026-12-22,slot1,carousel,산킷 뉴스 12월 22일 화요일 ⛰️,,broad,E,,2,0,,,,08:01
 2026-12-22,slot1,reel,산킷 뉴스 12월 22일 화요일 ⛰️,,broad,E,,2,0,,,,08:01
-2026-12-22,slot2,carousel,"국립공원 도장 96개, 여권은 5천 원 (KIT 102)",guide,broad,E,number,0,0,,,,12:13
-2026-12-22,slot4,carousel,오늘 정상 평균 3도,weather,broad,A,statement,4,0,,,,10:01
-2026-12-22,slot4,reel,오늘 정상 평균 3도,weather,broad,A,statement,3,0,,,,10:01
+2026-12-22,slot2,carousel,"국립공원 도장 96개, 여권은 5천 원 (KIT 102)",guide,broad,E,number,2,0,,,,12:13
+2026-12-22,slot4,carousel,오늘 정상 평균 3도,weather,broad,A,statement,6,0,,,,10:01
+2026-12-22,slot4,reel,오늘 정상 평균 3도,weather,broad,A,statement,4,0,,,,10:01
