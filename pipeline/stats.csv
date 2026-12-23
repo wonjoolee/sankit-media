@@ -236,7 +236,6 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-22,slot4,reel,오늘 정상 평균 3도,weather,broad,A,statement,6,0,,,,10:01
 2026-12-23,slot1,carousel,산킷 뉴스 12월 23일 수요일 ⛰️,,broad,E,,2,0,,,,08:01
 2026-12-23,slot1,reel,산킷 뉴스 12월 23일 수요일 ⛰️,,broad,E,,2,0,,,,08:01
-2026-12-23,slot2,carousel,"한강 눈썰매장, 31일에 엽니다 (KIT 103)",guide,broad,E,number,1,0,,,,12:10
-2026-12-23,slot2,reel,"한강 눈썰매장, 31일에 엽니다 (KIT 103)",guide,broad,E,number,1,0,,,,12:10
+2026-12-23,slot2,carousel,"한강 눈썰매장, 31일에 엽니다 (KIT 103)",guide,broad,E,number,1,0,,,,12:13
 2026-12-23,slot4,carousel,오늘 정상 평균 5도,weather,broad,A,statement,1,0,,,,10:01
 2026-12-23,slot4,reel,오늘 정상 평균 5도,weather,broad,A,statement,1,0,,,,10:01
