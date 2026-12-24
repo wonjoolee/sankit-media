@@ -241,8 +241,10 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-23,slot4,reel,오늘 정상 평균 5도,weather,broad,A,statement,5,0,,,,10:01
 2026-12-24,slot1,carousel,산킷 뉴스 12월 24일 목요일 ⛰️,,broad,E,,1,0,,,,08:01
 2026-12-24,slot1,reel,산킷 뉴스 12월 24일 목요일 ⛰️,,broad,E,,3,0,,,,08:01
-2026-12-24,slot2,carousel,"크리스마스 주말, 산 셋 축제 셋 (이번 주 산킷 #4)",weekly,broad,E,number,3,0,,,,12:14
+2026-12-24,slot2,carousel,"크리스마스 주말, 산 셋 축제 셋 (이번 주 산킷 #4)",weekly,broad,E,number,4,0,,,,12:14
 2026-12-24,slot4,carousel,"설악산 -2도, 월출산 12도",weather,broad,A,statement,4,0,,,,10:00
 2026-12-24,slot4,reel,"설악산 -2도, 월출산 12도",weather,broad,A,statement,7,0,,,,10:00
 2026-12-24,slot5,carousel,걷지 않고 보는 새해 첫 해,guide,broad,E,statement,1,0,,,,18:01
-2026-12-24,slot5,reel,걷지 않고 보는 새해 첫 해,guide,broad,E,statement,4,0,,,,18:01
+2026-12-24,slot5,reel,걷지 않고 보는 새해 첫 해,guide,broad,E,statement,5,0,,,,18:01
+2026-12-25,slot1,carousel,산킷 뉴스 12월 25일 금요일 ⛰️,,broad,E,,1,0,,,,08:01
+2026-12-25,slot1,reel,산킷 뉴스 12월 25일 금요일 ⛰️,,broad,E,,0,0,,,,08:01
