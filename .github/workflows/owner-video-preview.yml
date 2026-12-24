@@ -1,0 +1,73 @@
+name: SANKIT owner video preview
+
+# 운영자 허락(2026-12-24)을 받아 드라이브(링크 공개)의 스키 영상을 줄인 뒤 암호화해 아티팩트로만 넘긴다.
+# 저장소가 공개라 확인 전에는 커밋하지 않는다. 위치 정보는 지우고, 파일 ID 는 로그에서 가린다.
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "이름:파일ID, 쉼표로 구분"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: 받기, 줄이기, 암호화
+        run: |
+          set -e
+          FILES=$(jq -r .inputs.files "$GITHUB_EVENT_PATH")
+          IFS=',' read -ra A <<< "$FILES"
+          for x in "${A[@]}"; do echo "::add-mask::${x#*:}"; done
+          pip install -q gdown
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          mkdir -p raw out
+          N=0
+          for x in "${A[@]}"; do
+            NAME="${x%%:*}"; ID="${x#*:}"
+            [[ "$NAME" =~ ^[A-Za-z0-9_]+$ && "$ID" =~ ^[A-Za-z0-9_-]+$ ]] || { echo "::error::형식 오류"; exit 1; }
+            gdown "$ID" -O "raw/$NAME.mov" --no-cookies -q >/dev/null 2>&1 || { echo "::warning::받지 못함 $NAME"; continue; }
+            if ffmpeg -v error -y -i "raw/$NAME.mov" -t 30 -map 0:v:0 -map '0:a:0?' -map_metadata -1 \
+              -vf "scale='if(gt(iw,ih),-2,1080)':'if(gt(iw,ih),1080,-2)',fps=30,format=yuv420p" \
+              -c:v libx264 -crf 21 -preset veryfast -c:a aac -b:a 128k -movflags +faststart "out/$NAME.mp4" </dev/null
+            then N=$((N+1)); else echo "::warning::변환 실패 $NAME"; rm -f "out/$NAME.mp4"; fi
+            rm -f "raw/$NAME.mov"
+          done
+          [ "$N" -gt 0 ] || { echo "::error::한 개도 받지 못했다"; exit 1; }
+          echo "받은 영상 $N개"
+          cat > cert.pem <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIEEzCCAnugAwIBAgIUQcgI1f7tiZimu+kSPMEbU9VfKc0wDQYJKoZIhvcNAQEL
+          BQAwGTEXMBUGA1UEAwwOc2Fua2l0LXByZXZpZXcwHhcNMjYxMjI0MDI1MjIwWhcN
+          MjcwMTIzMDI1MjIwWjAZMRcwFQYDVQQDDA5zYW5raXQtcHJldmlldzCCAaIwDQYJ
+          KoZIhvcNAQEBBQADggGPADCCAYoCggGBAKAWDnLlETIDyf/6KqgzaabPL1RTbUPB
+          wTu1R2DbJu1Q7zyf1tqJF22jTo5tZLlvWIbIgpe9f4k2zfVpYWjbcJ9njGyO3pFL
+          izBkTRNQ/BIxsbEv7gaX8jEoI28HTQlK/CcXGlv1eff/fwW3eKhsQ+Zw9Fooal24
+          g6ib3lBSTf7mJwjH0GuhIxhmVyjjVJL8Q8eBR3DwdGVIyzVef2cBMvFJFynfBEHb
+          h1pRqoG6hJhf0kfbrHUtRMerB1hxAMsVlQ2EKQFYHfjT7CkzaKxT44j6SdPW/t5J
+          Oi4YNfxJIowWmkkih3h94Bp4kZCi0DEUDSNpMGdJuj+JPRNlH/KygIX8v5DB3LFr
+          195QBDC/XhFjj+uPAaF7vbEu0jZ+jtDmyRWxtKJSHshJ8XEamtvScIwK5XW1eJIR
+          pzUz8FpukMsP/6Jyhs/GPQBF2L1oNTvnPCDKW1/DD+82/8vBTja0AdWarAvenPIc
+          C/pVeMTBgsWULH/AgEAVpHWfEAWTzYa03QIDAQABo1MwUTAdBgNVHQ4EFgQU7HJ1
+          y7Dcxh44ejRnibCgNoaDRIgwHwYDVR0jBBgwFoAU7HJ1y7Dcxh44ejRnibCgNoaD
+          RIgwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAYEAjKVFPbJCoPNG
+          2LRXM/E2HAhA12stKB0fizuNUb1R/EkrYpI9cs6N+kVx/V9PEINC1NPwebXXUhe2
+          g+DXbHMNAhVJupgu4Qcmc4ltKcEoDZ2gKN41+S9ppIjJoTLkXd0PmJcPVzWPImP4
+          xRd7pNfnjzF+c6ExSND7Vd3Xh/PiblnfY9loJZA+Dfi/EW5KPefpqupZoylUlGiy
+          8ychH6AiW4btll+8qngIDEaNTyVA81kAVUI1G8fBZhww4rxfAfu2KAhGrcQuQnrK
+          BxEtAswg4kfRktspHQm1LeTcobOIXDhosbz0nZSkbAJV2esvY90e0iqUhQyks/68
+          ib972YPs3Xiz6g+3JrV0uToT+QPeOWmI2AfMVMEGp8LCKH59PXa6tW7H4Ly7fd90
+          JHW71650LAyvXTJVNVRNDuxBkuM5okabdh/kqw8J+2XQQeEwTZg2qBAk12Xwco7c
+          V0n9OQbdFnBu7OUCIMefL53Z8oWoEDKRSt5B4q7nZQ9Uacic/H3f
+          -----END CERTIFICATE-----
+          CERT
+          tar cf - out | openssl cms -encrypt -binary -stream -aes256 -outform DER -out clips.cms cert.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clips
+          path: clips.cms
+          retention-days: 1
