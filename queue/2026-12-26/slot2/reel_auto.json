@@ -1,0 +1,34 @@
+{
+ "mode": "own",
+ "credit": "PHOTO · SANKIT  ·  @SANKITMAG",
+ "scenes": [
+  {
+   "img": "/home/claude/sankit-media/assets/owner/score/score_winter_ski_wall.jpg",
+   "sec": 5.5,
+   "kick": "SANKIT · SANKIT",
+   "lines": [
+    "요즘 스키 얼마일까요,",
+    "강남 에스코어에",
+    "다녀왔습니다"
+   ]
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/owner/score/score_winter_freeride.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/owner/score/score_winter_premium.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/owner/score/score_winter_boa.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  }
+ ]
+}
