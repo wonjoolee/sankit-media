@@ -21,6 +21,8 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import peaks
 KST = datetime.timezone(datetime.timedelta(hours=9))
 WD = '월화수목금토일'
 
@@ -62,9 +64,9 @@ def rows_for(d, day):
     out = []
     for m in d.get('mountains', []):
         w = (m.get('days') or {}).get(day)
-        if not w or w.get('tmax') is None:
+        if not w or w.get('tmax') is None or not peaks.is_peak(m['name']):
             continue
-        out.append((re.sub(r'\(.*?\)', '', m['name']).strip(), m.get('alt'), w))
+        out.append((peaks.label(m['name']), m.get('alt'), w))
     return out
 
 

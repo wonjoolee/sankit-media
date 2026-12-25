@@ -12,12 +12,12 @@
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import news_seen
+import news_seen, relevance
 from datetime import date, datetime, timedelta, timezone
 
 WX_N, ETC_N = 3, 7
 SOURCES = {}           # 업계 줄 → 출처 (장부 기록용)
-OVERSEAS_MIN = 4         # 업계 7줄 중 해외 최소 줄 수 (2026-11-27)      # 한 장에 싣는 날씨 줄 / 업계·행사 줄 수 (3:7)
+OVERSEAS_MAX = 2        # 해외는 한국 독자에게 쓸모 있을 때만, 많아야 둘 (2026-12-24)
 
 SKI = ['용평','하이원','휘닉스','비발디파크','알펜시아','웰리힐리','무주덕유산',
        '곤지암','지산','엘리시안강촌','오크밸리','오투']
@@ -237,16 +237,19 @@ def build(d0):
             print('   이미 나간 소식 — 뺀다:', _bare(x)[:50], file=sys.stderr)
         for r in rows:
             SOURCES[r['내용']] = r.get('출처', '')
-        # 2026-11-27 운영자 지시: 해외 소식을 뉴스의 주 통로로 쓴다.
-        # 최신순으로 정렬하고(같은 줄이 매일 맨 위에 남지 않게), 업계 줄 중 해외(🇰🇷·🚫 아닌 줄)를
-        # 최소 OVERSEAS_MIN 개 앞세운다. 해외 줄은 수집 후 3일까지만 싣는다(신선도).
         rows.sort(key=lambda r: r['수집일'], reverse=True)
         dom = [r for r in rows if r['내용'].startswith(('🇰🇷', '🚫'))]
         ovs = [r for r in rows if not r['내용'].startswith(('🇰🇷', '🚫'))
                and (date.fromisoformat(r['수집일']) + timedelta(days=3)) >= d0]
-        room = ETC_N - len(urgent)
-        n_ovs = min(len(ovs), max(OVERSEAS_MIN, room - len(dom)))
-        industry = [r['내용'] for r in ovs[:n_ovs]] + [r['내용'] for r in dom]
+        # 2026-12-24 운영자: 유타 리프트권이 한국 사람에게 무슨 뉴스인가 (EDITORIAL 73).
+        # 국내를 먼저, 쓸모 순으로. 해외는 relevance 를 통과한 것만 뒤에 붙인다.
+        # 통제·개장 소식은 며칠이면 낡는다 — 국내도 수집 후 4일까지만
+        dom = [r for r in dom if relevance.score(r['내용']) > 0
+               and (date.fromisoformat(r['수집일']) + timedelta(days=4)) >= d0]
+        dom.sort(key=lambda r: relevance.score(r['내용']), reverse=True)
+        ovs = [r for r in ovs if relevance.overseas_ok(r['내용'])][:OVERSEAS_MAX]
+        _room = max(0, ETC_N - len(urgent) - len(ovs))
+        industry = [r['내용'] for r in dom][:_room] + [r['내용'] for r in ovs]
     except FileNotFoundError:
         pass
 
@@ -290,7 +293,11 @@ def feed_fill(d0, n, have=()):
     cand = [r for r in feed if r.get('지역') == '한국' and lo <= (r.get('발행일') or '') <= d0.isoformat()]
     cand.sort(key=lambda r: (rank.get(r.get('분야'), 3), r.get('발행일', '')), reverse=False)
     cand.sort(key=lambda r: r.get('발행일', ''), reverse=True)
-    cand.sort(key=lambda r: rank.get(r.get('분야'), 3))
+    # 잘린 제목('…새로 ...')과 자전거·홍보는 빼고, 쓸모 순으로 (EDITORIAL 73)
+    cand = [r for r in cand if r.get('분야') != '자전거'
+            and not r['제목'].rstrip().endswith(('...', '…'))
+            and relevance.score('🇰🇷 ' + r['제목']) >= 6]
+    cand.sort(key=lambda r: relevance.score('🇰🇷 ' + r['제목']), reverse=True)
     out, seen = [], {news_seen.key(h) for h in have}
     grams = [{h[i:i+2] for i in range(len(h) - 1)} for h in (_re.sub(r'<[^>]+>', '', x) for x in have)]
     for r in cand:

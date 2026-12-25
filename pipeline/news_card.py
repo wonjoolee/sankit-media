@@ -6,6 +6,8 @@
 """
 import glob, json, os, re, sys
 from datetime import date
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import relevance
 
 WD = ['월','화','수','목','금','토','일']
 
@@ -23,6 +25,9 @@ def _bright(path, floor=115):
         return True
 
 
+BG_CREDIT = {'s': '배경 ⓒ SANKIT'}
+
+
 def pick_bg(d0, outdir, lead=''):
     """표지 배경. 머리기사에 산 이름이 있으면 그 산 사진을 쓴다 (EDITORIAL 58-1).
 
@@ -37,7 +42,9 @@ def pick_bg(d0, outdir, lead=''):
             for ko in sorted(KO2EN, key=len, reverse=True):
                 if ko in lead:
                     hit = epp.pick_photo([ko, '겨울'])
-                    if hit and _bright(hit[1]):
+                    # 산 이름이 파일 경로에 있는 사진만 — '겨울' 낱말로 엉뚱한 숲이 잡혔다 (2026-12-25)
+                    if hit and ko in str(hit[1]) and _bright(hit[1]):
+                        BG_CREDIT['s'] = hit[2]     # 커먼즈 사진에 'ⓒ SANKIT' 이 붙던 오류
                         return os.path.relpath(hit[1], outdir)
                     break
         except Exception as e:
@@ -81,27 +88,9 @@ def lead_line(lines):
     if not body:
         return '', ''
 
-    def score(l):
-        """국내 소식과 '가서 할 수 있는 일'을 앞세운다.
-
-        2026-12-14: 처음엔 낱말만 보고 골라서 '고자, 비버크릭 여자 슈퍼G 우승'
-        이 머리기사가 됐다. 한국 독자의 계획을 바꾸지 않는 소식이다.
-        같은 날 목록에 '제주 한라산 눈꽃버스 12.19 첫 출발'이 있었다."""
-        sc = 0
-        if '🇰🇷' in l:
-            sc += 10                      # 국내 소식
-        if re.search(r'\d{1,2}\.\d{1,2}', l):
-            sc += 6                       # 날짜가 박혀 있다 = 가서 할 수 있다
-        if any(k in l for k in ('개장', '첫 출발', '운행 시작', '열어', '개통', '예약',
-                                '무료', '셔틀', '버스', '축제')):
-            sc += 5                       # 독자가 움직일 수 있는 일
-        if any(k in l for k in ('확보', '바뀐', '인수', '매각', '중단', '폐지')):
-            sc += 3                       # 업계 변화
-        if any(k in l for k in ('기온', '℃', '예보', '최저', '최고')):
-            sc -= 4                       # 날씨는 둘째 장에서 본다
-        return sc
-
-    pick = max(body, key=score)
+    # 2026-12-24: 국내 소식만 표지에 오른다. '날짜+무료'(11점)가 '국내'(10점)를 이겨
+    # 유타 리프트권이 표지가 됐다. 쓸 만한 국내 소식이 없으면 날씨 줄로 물러선다.
+    pick = relevance.lead(lines) or body[0]
     t = re.sub(r'<[^>]+>', '', pick)
     t = re.sub(r'^[^\w가-힣]+', '', t).strip()
     if ' — ' in t:
@@ -110,22 +99,19 @@ def lead_line(lines):
     return t, ''
 
 
-SEASON_WORDS = ('눈', '설', '스키', '겨울', '산행', '등산', '한파', '빙', '결빙', '적설',
-                '정상', '산불', '국립공원', '리조트', '슬로프', '아이젠', '동계')
-
-
 def pick_one_line(lines):
-    """산킷 한 줄 — 나열 중에서 오늘 하나를 고르는 것이 편집부의 판단이다(지침서 3절).
-    산킷은 계절의 매거진이므로 계절에 닿는 줄을 먼저 고른다."""
+    """산킷 한 줄 — 표지와 같은 소식을 고른다."""
     body = [l for l in lines if not l.startswith('## ')]
-    sec = lines.index('## 업계 · 행사') + 1 if '## 업계 · 행사' in lines else 0
-    etc = [l for l in lines[sec:] if not l.startswith('## ')]
-    kr = [l for l in etc if l.startswith(('🇰🇷', '🚫'))]
-    s_kr = [l for l in kr if any(w in l for w in SEASON_WORDS)]
-    s_any = [l for l in body if any(w in l for w in SEASON_WORDS)]
-    pick = (s_kr or s_any or kr or etc or body or [''])[0]
-    pick = re.sub(r'^[^가-힣A-Za-z0-9]+', '', pick).strip()
-    return pick
+    pick = relevance.lead(lines) or (body or [''])[0]
+    return re.sub(r'^[^가-힣A-Za-z0-9]+', '', relevance.bare(pick)).strip()
+
+
+# 표지는 사진을 살린다 — 글자 뒤만 어둡게 (2026-12-24, 격자에서 뉴스 칸이 검은 덩어리였다)
+COVER_CSS = """
+#s1 .shade{background:linear-gradient(180deg,rgba(14,16,15,.62) 0,rgba(14,16,15,.42) 210px,rgba(14,16,15,.05) 330px,rgba(14,16,15,.05) 620px,rgba(14,16,15,.62) 960px,rgba(14,16,15,.74) 100%)}
+#s1 .lead{word-break:keep-all}
+#s2 .shade{background:linear-gradient(180deg,rgba(14,16,15,.66) 0,rgba(14,16,15,.80) 420px,rgba(14,16,15,.84) 100%)}
+"""
 
 
 def main(outdir, d0, story=False):
@@ -182,7 +168,7 @@ u{{text-decoration:none;font-weight:900;color:#141615}}
       letter-spacing:-3px;line-height:1.14}}
 .leadsub{{position:absolute;left:56px;right:56px;bottom:150px;font-size:34px;font-weight:700;
       letter-spacing:-1px;line-height:1.3;opacity:.82}}
-{extra_css}</style></head><body>
+{extra_css}{COVER_CSS if bg and not story else ''}</style></head><body>
 <div class="card{' photo' if bg else ''}" id="s1">{bg_html}
   <div class="wm">SANKIT<i>산킷</i></div>
   <div class="kit mono">NEWS</div>
@@ -190,7 +176,7 @@ u{{text-decoration:none;font-weight:900;color:#141615}}
   <div class="kick" style="top:{176 if not story else 344}px">{d0.month}월 {d0.day}일 {WD[d0.weekday()]}요일 · 스키장 날씨와 업계 소식</div>
   <div class="lead">{_lead}</div>
   <div class="leadsub">{_leadsub}</div>
-  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>오늘의 소식 {_cnt}건</span></div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>{BG_CREDIT['s'] if bg else f'오늘의 소식 {_cnt}건'}</span></div>
 </div>
 
 <div class="card{' photo' if bg else ''}" id="s2">{bg_html}
@@ -201,7 +187,7 @@ u{{text-decoration:none;font-weight:900;color:#141615}}
   <div class="head" style="top:{216 if not story else 384}px">{d0.month}월 {d0.day}일<em>{WD[d0.weekday()]}요일</em></div>
   <div class="rule" style="top:{350 if not story else 512}px;height:2px"></div>
   <div class="list">{''.join(rows)}</div>
-  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>기상청 단기예보 {when} 발표 기준 · 출발 전 공식 공지 확인{' · 배경 ⓒ SANKIT' if bg else ''}</span></div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>기상청 단기예보 {when} 발표 기준 · 출발 전 공식 공지 확인</span></div>
 </div>
 {'' if story else f"""
 <div class="card" id="s3">

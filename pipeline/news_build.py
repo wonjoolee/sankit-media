@@ -98,8 +98,8 @@ def main(outdir, d0):
     hit = [k for k in KNOWN if any(k in l for l in wx + etc)][:5]
     tags = ' '.join(BASE_TAGS + [f"#{k}" for k in hit])
 
-    cap = (f"{head}\n{wx[0].split(' ',1)[-1] if wx else '오늘의 산과 스키장'}\n\n"
-           "산킷이 매일 아침 모으는 스키장 날씨와 국내외 업계 소식입니다.\n\n"
+    cap = (f"{head}\n{news_card.pick_one_line(lines)}\n\n"
+           "이번 주에 갈 곳을 정할 때 쓸 소식만 모았습니다.\n\n"
            + "\n\n".join(wx) + "\n\n"
            + "— 업계 · 행사 —\n\n" + "\n\n".join(etc) + "\n\n"
            "날씨 숫자는 기상청 단기예보를 그대로 옮긴 것입니다. "
@@ -118,13 +118,7 @@ def main(outdir, d0):
 
     # 산킷 한 줄 — 나열 중에서 오늘 하나를 고르는 것이 편집부의 판단이다(지침서 3절).
     # 산킷은 계절의 매거진이다(지침서 1절) — 계절에 닿는 줄을 먼저 고른다.
-    _SEASON = ('눈', '설', '스키', '겨울', '산행', '등산', '한파', '빙', '결빙', '적설',
-               '정상', '산불', '국립공원', '리조트', '슬로프', '아이젠', '동계')
-    _kr = [l for l in etc if l.startswith(('🇰🇷', '🚫'))]
-    _season_kr = [l for l in _kr if any(w in l for w in _SEASON)]
-    _season_any = [l for l in (etc + wx) if any(w in l for w in _SEASON)]
-    _pick = (_season_kr or _season_any or _kr or etc or wx or [''])[0]
-    _pick = re.sub(r'^[^가-힣A-Za-z0-9]+', '', _pick).split(' — ')[0].strip()
+    _pick = news_card.pick_one_line(lines).split(' — ')[0].strip()
     one_line = f"오늘 하나만 본다면 이 줄입니다. {_pick}" if _pick else None
 
     json.dump({"caption": cap, "tags": [], "role": "broad", "format": "E", "one_line": one_line},

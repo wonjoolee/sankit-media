@@ -19,6 +19,9 @@
 """
 import glob, json, math, os, re, subprocess, sys, datetime, random
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import peaks
+
 KST = datetime.timezone(datetime.timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PHOTO_DIRS = ('assets/owner', 'assets/press', 'assets/library', 'assets/commons')
@@ -132,7 +135,7 @@ def recent_covers(days=7):
     (2026-12-13: 눈 덮인 설악산 한 장이 이틀 연속 표지로 나갈 뻔했다)."""
     out = set()
     today = datetime.datetime.now(KST).date()
-    for i in range(1, days + 1):
+    for i in range(0, days + 1):     # 오늘 다른 자리가 쓴 사진도 피한다 (2026-12-25)
         d = (today - datetime.timedelta(days=i)).strftime('%Y-%m-%d')
         for h in glob.glob(f'queue/{d}/slot*/kit.html'):
             try:
@@ -211,8 +214,8 @@ def _angle(rows, prev_sub, prev_tag=None):
     if spread >= 14:
         _cold = min(rows, key=lambda r: r[2]['tmax'])
         _warm = max(rows, key=lambda r: r[2]['tmax'])
-        _cn = re.sub(r'\(.*?\)', '', _cold[0]).strip()
-        _wn = re.sub(r'\(.*?\)', '', _warm[0]).strip()
+        _cn = peaks.label(_cold[0])
+        _wn = peaks.label(_warm[0])
         c.append(('남북차',
                   f'{_cn} {_cold[2]["tmax"]:.0f}도,<br>{_wn} {_warm[2]["tmax"]:.0f}도',
                   f'같은 날인데 {spread:.0f}도 벌어집니다. 어디로 가느냐가 옷차림을 바꿉니다.'))
@@ -247,8 +250,12 @@ def main():
     # 재료: 오늘 산악예보
     mw = json.load(open('data/latest/mountain_weather.json', encoding='utf-8'))['data']
     ms = mw['mountains']
-    dy = sorted({k for x in ms for k in x['days']})[0]
-    rows = [(x['name'], round(float(x['alt'])), x['days'][dy]) for x in ms if dy in x['days']]
+    # 2026-12-25 사고: 첫 날짜를 오늘로 여겨 어제 값(설악산 -2도)이 오늘 글로 나갔다. 실제는 -17도.
+    # 오늘 날짜의 예보가 없으면 만들지 않는다.
+    dy = day.replace('-', '')
+    if sum(1 for x in ms if (x['days'].get(dy) or {}).get('tmin') is not None) < 50:
+        print(f'::error::{day} 산악예보가 없다 — 어제 값으로 만들지 않는다'); return 0
+    rows = [(x['name'], round(float(x['alt'])), x['days'][dy]) for x in ms if dy in x['days'] and peaks.is_peak(x['name'])]
     rows = [r for r in rows if r[2].get('tmax') is not None]
     cold = sorted(rows, key=lambda r: r[2]['tmax'])[:5]
     warm = sorted(rows, key=lambda r: -r[2]['tmax'])[:3]
@@ -303,8 +310,10 @@ def main():
     head = tmpl[:tmpl.index('<div class="card cover"')]
     rel = '../../../' + photo
     def _n(x):                      # 지점 이름에서 (정상)·(관리사무소) 를 뗀다
-        return re.sub(r"\(.*?\)", "", x).strip()
+        return peaks.label(x)
 
+    warm_head = ('남쪽은<br>아직 가을입니다' if warm[0][2]['tmax'] >= 8 else
+                 '그나마<br>덜 추운 곳' if warm[0][2]['tmax'] > -3 else '어디로 가도<br>영하입니다')
     cards = f'''<div class="card cover" id="s1">
   <img class="bg" src="{rel}"><div class="scrim"></div>
   <div class="wm">SANKIT<i>산킷</i></div>
@@ -316,20 +325,20 @@ def main():
 
 <div class="card dark" id="s2">
   <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 02/05</div>
-  <div class="kick" style="top:200px">가장 추운 정상 다섯</div>
+  <div class="kick" style="top:200px">낮 최고기온이 가장 낮은 정상 다섯</div>
   <div class="head" style="top:244px;right:56px;font-size:58px">오늘 춥게<br>걷고 싶다면</div>
   <div class="tbl" style="top:460px">
-    {''.join(f'<div class="r"><b>{n[:16]}</b><span>{a:,}m · {w["tmax"]:.0f}℃</span></div>' for n, a, w in cold)}
+    {''.join(f'<div class="r"><b>{_n(n)[:16]}</b><span>{a:,}m · {w["tmax"]:.0f}℃</span></div>' for n, a, w in cold)}
   </div>
   <div class="foot"><span class="mono">SANKIT</span><span>기상청 산악예보</span></div>
 </div>
 
 <div class="card" id="s3">
   <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 03/05</div>
-  <div class="kick" style="top:200px">가장 따뜻한 정상</div>
-  <div class="head" style="top:244px;right:56px;font-size:58px">남쪽은<br>아직 가을입니다</div>
+  <div class="kick" style="top:200px">낮 최고기온이 가장 높은 정상</div>
+  <div class="head" style="top:244px;right:56px;font-size:58px">{warm_head}</div>
   <div class="tbl" style="top:460px">
-    {''.join(f'<div class="r"><b>{n[:16]}</b><span>{a:,}m · {w["tmax"]:.0f}℃</span></div>' for n, a, w in warm)}
+    {''.join(f'<div class="r"><b>{_n(n)[:16]}</b><span>{a:,}m · {w["tmax"]:.0f}℃</span></div>' for n, a, w in warm)}
   </div>
   <div class="call" style="left:56px;right:56px;top:980px;font-size:30px;line-height:1.55">
     {lead}<br><br>정상 기온이 <b>{cold[0][2]['tmax']:.0f}℃부터 {warm[0][2]['tmax']:.0f}℃까지</b> 벌어집니다.
@@ -339,7 +348,7 @@ def main():
 
 <div class="card dark" id="s4">
   <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 04/05</div>
-  <div class="kick" style="top:200px">가장 추운 정상 기준</div>
+  <div class="kick" style="top:200px">가장 추운 정상, 낮 기준</div>
   <div class="head" style="top:244px;right:56px;font-size:58px">체감 {feels:.0f}도,<br>해는 {ss}</div>
   <div class="tbl" style="top:450px">
     <div class="r"><b>입는다</b><span></span></div>
@@ -354,7 +363,7 @@ def main():
   <div class="wm">SANKIT<i>산킷</i></div><div class="kit mono">오늘의 산 · 05/05</div>
   <div class="kick" style="top:470px">산킷 한 줄</div>
   <div class="head" style="top:520px;left:56px;right:56px;font-size:52px;line-height:1.38">
-    {_n(cold[0][0])} 정상이 {cold[0][2]['tmax']:.0f}℃.<br>{(kit_list[0].split(' — ')[0].strip() if kit_list else '헤드랜턴')} 하나는<br>배낭에 넣고 출발하십시오.
+    {_n(cold[0][0])} 정상은 낮에도 {cold[0][2]['tmax']:.0f}℃.<br>{(kit_list[0].split(' — ')[0].strip() if kit_list else '헤드랜턴')} 하나는<br>배낭에 넣고 출발하십시오.
   </div>
   <div class="call" style="left:56px;right:56px;top:1130px;font-size:26px;line-height:1.55;opacity:.72">
     계절이 바뀌는 곳을 매일 아침 8시에 한 장으로.
@@ -368,17 +377,17 @@ def main():
            f"{', '.join(_n(n) for n, _, _ in cold[:3])} 등 "
            f"기상청 산악예보 전국 정상부 {len(rows)}곳, {dy[4:6]}월 {dy[6:]}일 기준\n\n"
            f"{lead}\n\n"
-           f"가장 추운 정상은 {_n(cold[0][0])} {cold[0][1]:,}m 로 {cold[0][2]['tmax']:.0f}℃입니다. "
-           f"가장 따뜻한 {_n(warm[0][0])} 정상은 {warm[0][2]['tmax']:.0f}℃입니다. "
+           f"가장 추운 정상은 {_n(cold[0][0])} {cold[0][1]:,}m 로 새벽 최저 {cold[0][2]['tmin']:.0f}℃, 낮 최고 {cold[0][2]['tmax']:.0f}℃입니다. "
+           f"가장 따뜻한 {_n(warm[0][0])} 정상은 낮 최고 {warm[0][2]['tmax']:.0f}℃입니다. "
            f"같은 날 같은 나라인데 정상 기온이 그만큼 벌어집니다.\n\n"
-           f"가장 추운 정상 기준 체감온도는 {feels:.0f}℃입니다. 해는 {ss}에 집니다.\n\n"
+           f"가장 추운 정상의 낮 체감온도는 {feels:.0f}℃입니다. 해는 {ss}에 집니다.\n\n"
            f"입는다\n" + ''.join(f'· {x}\n' for x in dress_list) + "\n"
            f"챙긴다\n" + ''.join(f'· {x}\n' for x in kit_list) + "\n"
            f"출처: 기상청 산악예보(정상부) {dy[4:6]}.{dy[6:]} 발표, 체감온도는 기상청 공식, 일몰은 서울 기준\n"
            f"{cred}\n\n#겨울산행 #산악날씨 #등산")
     # 산킷 한 줄 — 오늘 숫자에서 나오는 행동 결론 하나 (지침서 5·6절)
     _kit1 = kit_list[0].split(' — ')[0].strip() if kit_list else '헤드랜턴'
-    one_line = (f"{_n(cold[0][0])} 정상이 {cold[0][2]['tmax']:.0f}℃입니다. "
+    one_line = (f"{_n(cold[0][0])} 정상은 낮에도 {cold[0][2]['tmax']:.0f}℃입니다. "
                 f"{_kit1} 하나는 배낭에 넣고 출발하십시오")
 
     json.dump({"type": "weather", "role": "broad", "format": "A", "hook": "statement",
