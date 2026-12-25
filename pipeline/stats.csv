@@ -248,8 +248,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-24,slot5,reel,걷지 않고 보는 새해 첫 해,guide,broad,E,statement,7,0,,,,18:01
 2026-12-25,slot1,carousel,산킷 뉴스 12월 25일 금요일 ⛰️,,broad,E,,1,0,,,,08:01
 2026-12-25,slot1,reel,산킷 뉴스 12월 25일 금요일 ⛰️,,broad,E,,1,1,,,,08:01
-2026-12-25,slot2,carousel,"곤지암 스키장, 내일 문 엽니다 (KIT 105)",guide,broad,E,number,0,0,,,,12:10
-2026-12-25,slot2,reel,"곤지암 스키장, 내일 문 엽니다 (KIT 105)",guide,broad,E,number,0,0,,,,12:10
+2026-12-25,slot2,carousel,"곤지암 스키장, 내일 문 엽니다 (KIT 105)",guide,broad,E,number,0,0,,,,12:13
 2026-12-25,slot4,carousel,"설악산 -2도, 월출산 12도",weather,broad,A,statement,0,0,,,,10:01
 2026-12-25,slot4,reel,"설악산 -2도, 월출산 12도",weather,broad,A,statement,0,0,,,,10:01
 2026-12-25,slot5,carousel,"메리 크리스마스, 밀라노의 스키 트리",editor,broad,E,statement,3,1,,,,10:15
