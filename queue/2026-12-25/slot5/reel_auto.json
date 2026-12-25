@@ -1,0 +1,33 @@
+{
+ "mode": "own",
+ "credit": "PHOTO · SANKIT  ·  @SANKITMAG",
+ "scenes": [
+  {
+   "img": "/home/claude/sankit-media/assets/owner/italy/milano_ski_tree_winter_6725.jpg",
+   "sec": 5.5,
+   "kick": "SANKIT · SANKIT",
+   "lines": [
+    "메리 크리스마스,",
+    "밀라노의 스키 트리"
+   ]
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/owner/italy/milano_ski_tree_winter_0640.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/owner/italy/milano_ski_tree_winter_0641.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/owner/italy/milano_ski_tree_winter_0646.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  }
+ ]
+}
