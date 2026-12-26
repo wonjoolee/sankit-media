@@ -19,3 +19,4 @@
 - [2026-12-26T00:55] @leemaj7: 😍  (https://www.instagram.com/p/DhVAaOlD0Rt/)
 - [2026-12-26T01:36] @sankitmag: 😍😍😍  (https://www.instagram.com/p/DhZHygzDZw8/)
 - [2026-12-26T01:36] @elephant.31237675: 네 곳의 일출 시각을 위도·경도로 직접 계산하셨다니 대단하네요! 대구가 서울보다 12분 먼저라는 점도 신기해요 ⛰️ 해돋이 전 헤드랜턴 챙기라는 팁도 좋습니다!  (https://www.instagram.com/p/Dg9_flTAFZ1/)
+- [2026-12-26T05:10] @leemaj7: 😍😍  (https://www.instagram.com/reel/DhZH0zkyZ4O/)
