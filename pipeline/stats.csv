@@ -258,5 +258,5 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-26,slot1,reel,산킷 뉴스 12월 26일 토요일 ⛰️,,broad,E,,0,0,,,,08:01
 2026-12-26,slot2,carousel,"요즘 스키 얼마일까요, 강남 에스코어에 다녀왔습니다",editor,broad,E,question,1,1,,,,09:58
 2026-12-26,slot2,reel,"요즘 스키 얼마일까요, 강남 에스코어에 다녀왔습니다",editor,broad,E,question,0,0,,,,09:58
-2026-12-26,slot4,carousel,정상 110곳 중 106곳이 영하입니다,weather,broad,A,statement,0,0,,,,10:03
-2026-12-26,slot4,reel,정상 110곳 중 106곳이 영하입니다,weather,broad,A,statement,0,0,,,,10:03
+2026-12-26,slot4,carousel,정상 110곳 중 106곳이 영하입니다,weather,broad,A,statement,2,0,,,,10:03
+2026-12-26,slot4,reel,정상 110곳 중 106곳이 영하입니다,weather,broad,A,statement,2,0,,,,10:03
