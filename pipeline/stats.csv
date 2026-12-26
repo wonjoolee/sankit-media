@@ -196,7 +196,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-14,slot3,reel,"내일, 산불통제가 끝납니다",guide,broad,A,number,16,0,,,,21:01
 2026-12-14,slot4,carousel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,15,0,,,,10:02
 2026-12-14,slot4,reel,"설악산 -5도, 지리산 11도",weather,broad,A,statement,7,0,,,,10:02
-2026-12-15,slot2,carousel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,12,0,,,,21:06
+2026-12-15,slot2,carousel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,13,1,,,,21:06
 2026-12-15,slot2,reel,"새해 첫 해, 산에서 보는 4곳 (KIT 096)",guide,broad,E,number,10,0,,,,21:06
 2026-12-15,slot4,carousel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,18,0,,,,20:18
 2026-12-15,slot4,reel,"설악산 -5도, 선운산 10도",weather,broad,A,statement,8,0,,,,20:18
@@ -256,7 +256,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-25,slot5,reel,"메리 크리스마스, 밀라노의 스키 트리",editor,broad,E,statement,10,2,,,,10:15
 2026-12-26,slot1,carousel,산킷 뉴스 12월 26일 토요일 ⛰️,,broad,E,,0,0,,,,08:01
 2026-12-26,slot1,reel,산킷 뉴스 12월 26일 토요일 ⛰️,,broad,E,,0,0,,,,08:01
-2026-12-26,slot2,carousel,"요즘 스키 얼마일까요, 강남 에스코어에 다녀왔습니다",editor,broad,E,question,0,0,,,,09:58
+2026-12-26,slot2,carousel,"요즘 스키 얼마일까요, 강남 에스코어에 다녀왔습니다",editor,broad,E,question,1,1,,,,09:58
 2026-12-26,slot2,reel,"요즘 스키 얼마일까요, 강남 에스코어에 다녀왔습니다",editor,broad,E,question,0,0,,,,09:58
 2026-12-26,slot4,carousel,정상 110곳 중 106곳이 영하입니다,weather,broad,A,statement,0,0,,,,10:03
 2026-12-26,slot4,reel,정상 110곳 중 106곳이 영하입니다,weather,broad,A,statement,0,0,,,,10:03
