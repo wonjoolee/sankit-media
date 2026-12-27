@@ -16,7 +16,8 @@ fc-list | grep -qi "Noto Color Emoji" || NEED="$NEED fonts-noto-color-emoji"
 command -v ffmpeg >/dev/null          || NEED="$NEED ffmpeg"
 if [ -n "$NEED" ]; then
   for i in 1 2 3; do
-    sudo apt-get update -qq && sudo apt-get install -y -qq $NEED && break
+    # 2026-12-28: apt 가 07:26부터 40분 멈춰 뉴스가 막혔다(43절) — 한 번에 5분까지만 기다린다
+    timeout 300 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq $NEED && break
     echo "   설치 실패 ($i/3):$NEED"; sleep 20
   done
 fi
