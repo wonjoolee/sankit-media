@@ -1,8 +1,7 @@
 {
  "slot": 1,
- "posted_at": "2026-12-28T08:12:19+09:00",
+ "posted_at": "2026-12-28T08:18:44.116131+09:00",
+ "carousel_id": "18118187828245035",
  "carousel_url": "https://www.instagram.com/p/DheFJtWCanA/",
- "reel_url": "https://www.instagram.com/reel/DheFMFeq4Ld/",
- "story_id": "18121751078334245",
- "note": "publish 52184802796 가 게시 후 기록 푸시 실패(세션 제작 slot1과 충돌) — 제작 세션이 로그에서 옮겨 적음. 게시된 카드는 publish 백스톱이 만든 판"
+ "carousel_note": "already live (found in recent media) - not reposted"
 }
