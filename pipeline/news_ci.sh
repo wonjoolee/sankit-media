@@ -31,8 +31,9 @@ python -c "import PIL; print('   pillow', PIL.__version__)"
 
 echo "[3] playwright + chromium"
 npm i -s playwright@1.56.1
-npx -y playwright@1.56.1 install --with-deps chromium \
-  || { echo "   --with-deps 실패(러너 OS 변경?) - 의존성 없이 다시"; npx -y playwright@1.56.1 install chromium; }
+# 2026-12-29: 「뉴스 제작」이 이틀 연속 16분 넘게 멈췄다 — --with-deps 가 apt 를 부르는데 제한 시간이 없었다
+timeout 420 npx -y playwright@1.56.1 install --with-deps chromium \
+  || { echo "   --with-deps 실패·시간 초과 - 의존성 없이 다시"; timeout 300 npx -y playwright@1.56.1 install chromium; }
 node -e "require('playwright').chromium.executablePath()" && echo "   ok"
 
 echo "[4] ffmpeg"
