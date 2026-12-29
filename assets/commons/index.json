@@ -5658,10 +5658,10 @@
  },
  "alpine_skis_2020_01_12_alpine_skiing_at_the_2020_winter_youth_olympics_w.jpg": {
   "query": "alpine skis",
-  "page": "File:2020-01-12 Alpine Skiing at the 2020 Winter Youth Olympics – Women's Giant Slalom – 2nd run (Martin Rulsch) 247.jpg",
+  "page": "File:2020-01-12 Alpine Skiing at the 2020 Winter Youth Olympics – Women's Giant Slalom – 2nd run (Martin Rulsch) 162.jpg",
   "author": "Martin Rulsch, Wikimedia Commons",
   "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File%3A2020-01-12%20Alpine%20Skiing%20at%20the%202020%20Winter%20Youth%20Olympics%20%E2%80%93%20Women%27s%20Giant%20Slalom%20%E2%80%93%202nd%20run%20%28Martin%20Rulsch%29%20247.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File%3A2020-01-12%20Alpine%20Skiing%20at%20the%202020%20Winter%20Youth%20Olympics%20%E2%80%93%20Women%27s%20Giant%20Slalom%20%E2%80%93%202nd%20run%20%28Martin%20Rulsch%29%20162.jpg",
   "credit": "사진 Martin Rulsch, Wikimedia Commons · CC BY-SA 4.0 · Wikimedia Commons"
  },
  "alpine_skis_2020_01_14_alpine_skiing_at_the_2020_winter_youth_olympics_w.jpg": {
@@ -5695,5 +5695,13 @@
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File%3AKillngton%20Superstar%20World%20Cup%20Slalom%20Nov%202023.jpg",
   "credit": "사진 Shea Hunter Belsky · CC BY-SA 4.0 · Wikimedia Commons"
+ },
+ "gyeryongsan_mountain_korea_刷毛目釘彫三島風茶碗_朝陽.jpg": {
+  "query": "Gyeryongsan mountain Korea 계룡산",
+  "page": "File:刷毛目釘彫三島風茶碗「朝陽」.png",
+  "author": "Rosanjin",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File%3A%E5%88%B7%E6%AF%9B%E7%9B%AE%E9%87%98%E5%BD%AB%E4%B8%89%E5%B3%B6%E9%A2%A8%E8%8C%B6%E7%A2%97%E3%80%8C%E6%9C%9D%E9%99%BD%E3%80%8D.png",
+  "credit": "사진 Rosanjin · Public domain · Wikimedia Commons"
  }
 }
