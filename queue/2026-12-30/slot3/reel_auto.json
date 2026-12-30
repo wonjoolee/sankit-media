@@ -1,0 +1,32 @@
+{
+ "mode": "press",
+ "credit": "PHOTO · Atomic  ·  @SANKITMAG",
+ "scenes": [
+  {
+   "img": "/home/claude/sankit-media/assets/press/atomic_bent_decode_26.jpg",
+   "sec": 5.5,
+   "kick": "SANKIT · KIT 109",
+   "lines": [
+    "부딪히라고 만든 스키"
+   ]
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/press/atomic_bent_decode_28.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/press/atomic_bent_decode_6.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  },
+  {
+   "img": "/home/claude/sankit-media/assets/press/atomic_bent_decode_4.jpg",
+   "sec": 5.5,
+   "kick": "",
+   "lines": []
+  }
+ ]
+}
