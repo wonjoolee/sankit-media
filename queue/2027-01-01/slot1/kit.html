@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:'Noto Sans CJK KR','Noto Sans CJK JP','Noto Color Emoji',sans-serif;padding:40px;width:1160px}
+.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4F2EC;color:#141615}
+.mono{font-family:'DejaVu Sans Mono',monospace}
+.wm{position:absolute;left:56px;top:56px;font-size:30px;font-weight:900;letter-spacing:10px}
+.wm i{font-style:normal;font-weight:300;letter-spacing:4px;margin-left:10px;font-size:.55em;vertical-align:middle}
+.kit{position:absolute;right:56px;top:62px;font-size:20px;letter-spacing:3px}
+.rule{position:absolute;left:56px;right:56px;height:3px;background:#141615}
+.kick{position:absolute;left:56px;font-size:22px;letter-spacing:3px;color:#8a5521;font-weight:700}
+.head{position:absolute;left:56px;font-weight:800;letter-spacing:-2px;line-height:1.1;font-size:78px}
+.head em{font-style:normal;font-size:46px;font-weight:800;letter-spacing:-1px;margin-left:12px}
+.list{position:absolute;left:56px;right:52px;top:398px;bottom:118px;display:flex;flex-direction:column;justify-content:space-between}
+.sec{display:flex;align-items:center;gap:14px;font-size:19px;letter-spacing:4px;color:#8a5521;font-weight:700;margin:2px 0 -2px}
+.sec span::after{content:'';display:inline-block;vertical-align:middle;width:760px;height:2px;background:#d8d3c6;margin-left:14px}
+.nr{display:flex;align-items:flex-start;gap:4px;font-weight:700;line-height:1.36;letter-spacing:-1px;font-size:30px}
+.no{flex:0 0 58px;font-size:.72em;font-weight:700;letter-spacing:1px;color:#8a5521;padding-top:.3em}
+u{text-decoration:none;font-weight:900;color:#141615}
+.foot{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;
+      font-size:19px;letter-spacing:2px;color:#666;border-top:2px solid #141615;padding-top:16px}
+.lead{position:absolute;left:56px;right:56px;bottom:230px;font-size:76px;font-weight:900;
+      letter-spacing:-3px;line-height:1.14}
+.leadsub{position:absolute;left:56px;right:56px;bottom:150px;font-size:34px;font-weight:700;
+      letter-spacing:-1px;line-height:1.3;opacity:.82}
+
+.card.photo{background:#141615;color:#F4F2EC}
+.card.photo .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card.photo .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,15,.12) 0%,rgba(14,16,15,.32) 330px,rgba(14,16,15,.76) 430px,rgba(14,16,15,.82) 100%)}
+.card.photo .rule{background:#F4F2EC}
+.card.photo .kick,.card.photo .sec,.card.photo .no{color:#F2C94C}
+.card.photo .sec span::after{background:rgba(244,242,236,.28)}
+.card.photo u{color:#fff}
+.card.photo .head,.card.photo .wm,.card.photo .kit{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.card.photo .foot{color:rgba(244,242,236,.75);border-top-color:#F4F2EC}
+
+#s1 .shade{background:linear-gradient(180deg,rgba(14,16,15,.62) 0,rgba(14,16,15,.42) 210px,rgba(14,16,15,.05) 330px,rgba(14,16,15,.05) 620px,rgba(14,16,15,.62) 960px,rgba(14,16,15,.74) 100%)}
+#s1 .lead{word-break:keep-all}
+#s2 .shade{background:linear-gradient(180deg,rgba(14,16,15,.66) 0,rgba(14,16,15,.80) 420px,rgba(14,16,15,.84) 100%)}
+</style></head><body>
+<div class="card photo" id="s1"><img class="bgimg" src="../../../assets/news_bg/bg15.jpg"><div class="shade"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="rule" style="top:132px"></div>
+  <div class="kick" style="top:176px">1월 1일 금요일 · 스키장 날씨와 업계 소식</div>
+  <div class="lead">홍천 비발디파크 12.31 22시 30분 카운트다운 쇼</div>
+  <div class="leadsub">횃불스키, 1.1 0시 5분 불꽃쇼(슬로프 광장)</div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>배경 ⓒ SANKIT</span></div>
+</div>
+
+<div class="card photo" id="s2"><img class="bgimg" src="../../../assets/news_bg/bg15.jpg"><div class="shade"></div>
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="rule" style="top:132px"></div>
+  <div class="kick" style="top:176px">스키장 날씨 · 국내외 업계 소식</div>
+  <div class="head" style="top:216px">1월 1일<em>금요일</em></div>
+  <div class="rule" style="top:350px;height:2px"></div>
+  <div class="list"><div class="nr"><span class="no mono">01</span><span>🎿 오늘 스키장 최저 <u>-21℃</u> 용평, 최고 <u>-7℃</u> 지산</span></div><div class="nr"><span class="no mono">02</span><span>🥶 오늘 가장 추운 산 정상 — 설악산 1708m <u>-22℃</u>, 오대산 <u>-21℃</u></span></div><div class="nr"><span class="no mono">03</span><span>🌧️ 낮에도 영하라 제설 가능한 스키장 <u>12곳</u> — 용평 · 하이원 · 휘닉스 · 비발디파크</span></div><div class="sec"><span class="mono">업계 · 행사</span></div><div class="nr"><span class="no mono">04</span><span>🇰🇷 홍천 비발디파크 <u>12.31</u> 22시 30분 카운트다운 쇼 — 횃불스키, 1.1 0시 5분 불꽃쇼(슬로프 광장)</span></div><div class="nr"><span class="no mono">05</span><span>🇰🇷 정선 하이원 1.1 하이원탑 해맞이 — 대북 퍼포먼스, 선착순 <u>400</u>명 포춘쿠키, 떡국 2,027그릇 나눔(불꽃쇼 12.31·1.1·1.2)</span></div><div class="nr"><span class="no mono">06</span><span>🇰🇷 양산 천성산 원효암 주차장 해맞이 — 천성대 일출 <u>7시 26분</u>쯤, 강풍·혹한이면 천성대 이동 제한</span></div><div class="nr"><span class="no mono">07</span><span>🇰🇷 1.1 해맞이 행사 취소 잇따라 — 울진·울릉·청송·경산도, 기상청은 충남 서해안·전라·제주 빼고 대부분 구름 사이로 해 볼 수 있다고 전망</span></div><div class="nr"><span class="no mono">08</span><span>🇰🇷 경주 문무대왕릉 신년해룡축제 전면 취소 — 1.1 초속 <u>13</u>m 바람·체감 영하 16도 예보, 전야제·공연·떡국 나눔 없음</span></div><div class="nr"><span class="no mono">09</span><span>🇰🇷 양평군, 올해 주요 등산로 <u>20</u>km 정비 마쳐</span></div><div class="nr"><span class="no mono">10</span><span>🇰🇷 덕유산국립공원, 드론 등 초경량비행장치 운용과 불법·무질서 행위 집중 단속</span></div></div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>기상청 단기예보 23시 발표 기준 · 출발 전 공식 공지 확인</span></div>
+</div>
+
+<div class="card" id="s3">
+  <div class="wm">SANKIT<i>산킷</i></div>
+  <div class="kit mono">NEWS</div>
+  <div class="kick" style="top:470px">산킷 한 줄</div>
+  <div class="lead" style="top:530px;bottom:auto;font-size:54px;line-height:1.34">오늘 하나만 본다면<br>이 줄입니다.</div>
+  <div class="leadsub" style="bottom:560px;font-size:32px;opacity:1">홍천 비발디파크 12.31 22시 30분 카운트다운 쇼 — 횃불스키, 1.1 0시 5분 불꽃쇼(슬로프 광장)</div>
+  <div class="foot"><span class="mono">SANKIT · NEWS</span><span>sankitmag</span></div>
+</div>
+</body></html>
