@@ -282,5 +282,7 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2026-12-30,slot4,reel,오늘 정상 평균 4도,weather,broad,A,statement,5,0,,,,10:01
 2026-12-31,slot1,carousel,산킷 뉴스 12월 31일 목요일 ⛰️,,broad,E,,6,0,,,,08:01
 2026-12-31,slot1,reel,산킷 뉴스 12월 31일 목요일 ⛰️,,broad,E,,3,0,,,,08:01
-2026-12-31,slot2,carousel,"한라산 새해 산행, 결국 취소됐습니다 (KIT 110)",guide,broad,E,statement,24,0,,,,12:14
-2026-12-31,slot4,carousel,"설악산 -4도, 장산 10도",weather,broad,A,statement,2,0,,,,10:08
+2026-12-31,slot2,carousel,"한라산 새해 산행, 결국 취소됐습니다 (KIT 110)",guide,broad,E,statement,25,0,,,,12:14
+2026-12-31,slot4,carousel,"설악산 -4도, 장산 10도",weather,broad,A,statement,3,0,,,,10:08
+2027-01-01,slot1,carousel,산킷 뉴스 1월 1일 금요일 ⛰️,,broad,E,,0,0,,,,08:07
+2027-01-01,slot1,reel,산킷 뉴스 1월 1일 금요일 ⛰️,,broad,E,,0,0,,,,08:07
