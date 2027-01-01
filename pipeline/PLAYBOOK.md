@@ -216,7 +216,8 @@ SANKIT MAGAZINE(@sankitmag) — "SKI · HIKE · OUTDOOR / 안목과 취향으로
 
 ## 브랜드·수입사 지도 재조사 (2026-11-10)
 - research/brand_map.csv를 87개로 넓히고 '국내 홈페이지' 열을 추가했다. 국내 인스타 계정이 적힌 브랜드는 8곳 → 40곳.
-- **태그해도 되는 계정:** 상태에 '확인' 또는 '인스타 표시 이름 확인'이 적힌 계정(예: @patagoniakorea, @thenorthface_kr, @blackdiamondkr, @mammut_kr, @fjallraven_korea, @rab_korea_official, @goldwin_korea, @descente_kr, @fischer_sports_kr, @volkl_marker_dalbello_kr, @hoka_kr, @coros_kr, @columbia_kr, @millet_korea, @kor.andwander, @lasportiva__korea, @keenkorea, @merrell_korea, @snowpeakkorea, @burtonkorea, @phenix_kr, @spyder_korea, @dynafit_kr, @outdoork2, @nepaofficial, @blackyak.official, @kovea.official, @cotopaxikorea).
+- **태그해도 되는 계정:** 상태에 '확인' 또는 '인스타 표시 이름 확인'이 적힌 계정(예: @patagoniakorea, @thenorthface_kr, @blackdiamondkr, @mammut_kr, @fjallraven_korea, @rab_korea_official, @goldwin_korea, @descente_kr, @fischer_sports_kr, @volkl_marker_dalbello_kr, @hoka_kr, @coros_kr, @columbia_kr, @millet_korea, @kor.andwander, @lasportiva__korea, @keenkorea, @merrell_korea, @snowpeakkorea, @burtonkorea, @phenix_kr, @spyder_korea, @dynafit_kr, @outdoork2, @nepaofficial, @blackyak.official, @kovea.official, @cotopaxikorea, 에이치2컴퍼니 계정 @nordica_korea, @blizzard_tecnica_kr, @uvexkorea, @reusch_korea, @uyn_korea, @thermickorea, @zuica_kr — 운영자 확인 2026-12-31).
+- **@hoka_kr 태그 보류(2027-01-01):** HOKA 한국 총판이 2027.1.1 조이웍스 → 이랜드로 바뀌었다. 한국 공식몰에서 계정 링크를 확인하기 전에는 태그하지 않고 캡션에 '국내 유통: 이랜드(2027.1~)'만 적는다. 뉴발란스(2027.1 한국 법인 직진출)·브룩스(직영 전환 발표)도 한국 계정 확인 전 태그하지 않는다.
 - **태그하지 않는 것:** '확인 필요'·'후보'·'추정'이 붙은 계정(HEAD 두 계정, Zerogram 등)과 '(한국 계정 못 찾음)'. 이 경우 캡션에 수입사 이름만 적는다.
 - 수입사 이름이 '(확인 필요)'인 브랜드는 캡션에 수입사를 단정해 쓰지 않는다("국내 공식 계정 @xxx 기준"으로 쓴다).
 - 새로 확인된 운영사: 마운틴하드웨어 = 넬슨스포츠(2026 하반기), 예티 = 웍스아웃(2026 가을), 아솔로 = 오픈프로덕트, 써코니·새티스파이 = 조이웍스, 써클스포츠웨어 = 키네틱웍스, 몬츄라·루디프로젝트 = 밀레.
