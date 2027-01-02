@@ -289,6 +289,6 @@ date,slot,kind,title,type,role,format,hook,likes,comments,saved,reach,shares,pos
 2027-01-01,slot4,carousel,정상 110곳 중 102곳이 영하입니다,weather,broad,A,statement,3,0,,,,10:01
 2027-01-01,slot4,reel,정상 110곳 중 102곳이 영하입니다,weather,broad,A,statement,5,0,,,,10:01
 2027-01-02,slot1,carousel,산킷 뉴스 1월 2일 토요일 ⛰️,,broad,E,,2,0,,,,08:00
-2027-01-02,slot1,reel,산킷 뉴스 1월 2일 토요일 ⛰️,,broad,E,,2,0,,,,08:00
+2027-01-02,slot1,reel,산킷 뉴스 1월 2일 토요일 ⛰️,,broad,E,,3,0,,,,08:00
 2027-01-02,slot4,carousel,"설악산 -14도, 팔영산 4도",weather,broad,A,statement,4,0,,,,10:01
-2027-01-02,slot4,reel,"설악산 -14도, 팔영산 4도",weather,broad,A,statement,4,0,,,,10:01
+2027-01-02,slot4,reel,"설악산 -14도, 팔영산 4도",weather,broad,A,statement,5,0,,,,10:01
